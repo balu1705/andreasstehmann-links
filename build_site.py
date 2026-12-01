@@ -938,7 +938,7 @@ def generate_topic_world_card(topic: dict) -> str:
 
     image_html = f'''
     <div class="topic-card__image-wrapper">
-        <a href="/themen/{slug}/" class="topic-card__image-link">
+        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__image-link">
             <img src="{hi_res_url}" alt="{name}" class="topic-card__image" loading="lazy" width="400" height="300">
             <span class="topic-card__overlay">
                 <span class="topic-card__cta">Mehr entdecken →</span>
@@ -951,14 +951,14 @@ def generate_topic_world_card(topic: dict) -> str:
     {image_html}
     <div class="topic-card__content">
         <h3 class="topic-card__title">
-            <a href="/themen/{slug}/">{name}</a>
+            <a href="/andreasstehmann-links/themen/{slug}/">{name}</a>
         </h3>
         <p class="topic-card__description">{description}</p>
         <div class="topic-card__meta">
             <span class="topic-card__count">{niche_count} Kategorien</span>
             <span class="topic-card__count">{product_count} Produkte</span>
         </div>
-        <a href="/themen/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
+        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
 </article>'''
 
@@ -1136,7 +1136,7 @@ def generate_newsletter_section(context: str = "homepage") -> str:
                     <input type="email" id="newsletter-email" name="email" class="newsletter-form__input" placeholder="deine@email.de" required autocomplete="email" aria-describedby="newsletter-privacy">
                 </div>
                 <button type="submit" class="btn btn--primary btn--large newsletter-form__submit">{lm["cta"]}</button>
-                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/datenschutz/">Datenschutz</a></p>
+                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></p>
             </form>
             <p class="newsletter-card__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen.</p>
         </div>
@@ -1151,7 +1151,7 @@ def generate_footer() -> str:
     <div class="container">
         <div class="footer-grid">
             <div class="footer-column footer-column--brand">
-                <a href="/" class="footer-logo" aria-label="Startseite">
+                <a href="/andreasstehmann-links/" class="footer-logo" aria-label="Startseite">
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -1170,30 +1170,30 @@ def generate_footer() -> str:
             <nav class="footer-column" aria-label="Navigation">
                 <h3 class="footer-column__title">Entdecken</h3>
                 <ul class="footer-links">
-                    <li><a href="/themen/">Themenwelten</a></li>
-                    <li><a href="/saison/">Saisonale Highlights</a></li>
-                    <li><a href="/geschenke/">Geschenkfinder</a></li>
-                    <li><a href="/checklisten/">Situative Checklisten</a></li>
-                    <li><a href="/ratgeber/">Kaufratgeber</a></li>
+                    <li><a href="/andreasstehmann-links/themen/">Themenwelten</a></li>
+                    <li><a href="/andreasstehmann-links/saison/">Saisonale Highlights</a></li>
+                    <li><a href="/andreasstehmann-links/geschenke/">Geschenkfinder</a></li>
+                    <li><a href="/andreasstehmann-links/checklisten/">Situative Checklisten</a></li>
+                    <li><a href="/andreasstehmann-links/ratgeber/">Kaufratgeber</a></li>
                 </ul>
             </nav>
 
             <nav class="footer-column" aria-label="Service">
                 <h3 class="footer-column__title">Service</h3>
                 <ul class="footer-links">
-                    <li><a href="/ueber-uns/">Über uns</a></li>
-                    <li><a href="/kontakt/">Kontakt</a></li>
-                    <li><a href="/newsletter/">Newsletter</a></li>
-                    <li><a href="/faq/">Häufige Fragen</a></li>
+                    <li><a href="/andreasstehmann-links/ueber-uns/">Über uns</a></li>
+                    <li><a href="/andreasstehmann-links/kontakt/">Kontakt</a></li>
+                    <li><a href="/andreasstehmann-links/newsletter/">Newsletter</a></li>
+                    <li><a href="/andreasstehmann-links/faq/">Häufige Fragen</a></li>
                 </ul>
             </nav>
 
             <nav class="footer-column" aria-label="Rechtliches">
                 <h3 class="footer-column__title">Rechtliches</h3>
                 <ul class="footer-links">
-                    <li><a href="/impressum/">Impressum</a></li>
-                    <li><a href="/datenschutz/">Datenschutz</a></li>
-                    <li><a href="/affiliate-hinweis/">Affiliate-Hinweis</a></li>
+                    <li><a href="/andreasstehmann-links/impressum/">Impressum</a></li>
+                    <li><a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></li>
+                    <li><a href="/andreasstehmann-links/affiliate-hinweis/">Affiliate-Hinweis</a></li>
                 </ul>
             </nav>
         </div>
@@ -1212,7 +1212,7 @@ def generate_navigation() -> str:
 <header class="site-header" role="banner">
     <div class="container">
         <nav class="main-nav" aria-label="Hauptnavigation">
-            <a href="/" class="main-nav__logo" aria-label="Startseite">
+            <a href="/andreasstehmann-links/" class="main-nav__logo" aria-label="Startseite">
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                     <path d="M2 17l10 5 10-5"/>
@@ -1235,14 +1235,14 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
-                            <a href="/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
-                            <a href="/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
-                            <a href="/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
-                            <a href="/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
-                            <a href="/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
+                            <a href="/andreasstehmann-links/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
+                            <a href="/andreasstehmann-links/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
+                            <a href="/andreasstehmann-links/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
+                            <a href="/andreasstehmann-links/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
+                            <a href="/andreasstehmann-links/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
+                            <a href="/andreasstehmann-links/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
                             <div class="main-nav__dropdown-divider"></div>
-                            <a href="/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
+                            <a href="/andreasstehmann-links/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
                         </div>
                     </li>
 
@@ -1254,12 +1254,12 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
-                            <a href="/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
-                            <a href="/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
-                            <a href="/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
+                            <a href="/andreasstehmann-links/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
+                            <a href="/andreasstehmann-links/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
+                            <a href="/andreasstehmann-links/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
+                            <a href="/andreasstehmann-links/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
                             <div class="main-nav__dropdown-divider"></div>
-                            <a href="/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
+                            <a href="/andreasstehmann-links/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
                         </div>
                     </li>
 
@@ -1271,19 +1271,19 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
-                            <a href="/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
+                            <a href="/andreasstehmann-links/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
+                            <a href="/andreasstehmann-links/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
                         </div>
                     </li>
 
                     <li class="main-nav__item">
-                        <a href="/ratgeber/" class="main-nav__link">Ratgeber</a>
+                        <a href="/andreasstehmann-links/ratgeber/" class="main-nav__link">Ratgeber</a>
                     </li>
                 </ul>
 
                 <div class="main-nav__actions">
-                    <a href="/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
-                    <a href="/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
+                    <a href="/andreasstehmann-links/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
+                    <a href="/andreasstehmann-links/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <circle cx="11" cy="11" r="8"/>
                             <path d="M21 21l-4.35-4.35"/>
@@ -1324,10 +1324,10 @@ def generate_homepage_hero(featured_products: list = None) -> str:
             <h1 id="hero-title" class="hero__title">Gute Produkte. Ehrlich ausgewählt. Für deinen Alltag.</h1>
             <p class="hero__description">Wir recherchieren, testen und kuratieren Empfehlungen für Wohnen, Küche, Technik, Beauty, Fitness und mehr. Keine Werbung, keine gefälschten Bewertungen – nur Produkte, die halten, was sie versprechen.</p>
             <div class="hero__cta-group">
-                <a href="/themen/" class="btn btn--primary btn--large hero__cta">Themenwelten entdecken</a>
-                <a href="/ratgeber/" class="btn btn--outline btn--large hero__cta">Kaufratgeber lesen</a>
+                <a href="/andreasstehmann-links/themen/" class="btn btn--primary btn--large hero__cta">Themenwelten entdecken</a>
+                <a href="/andreasstehmann-links/ratgeber/" class="btn btn--outline btn--large hero__cta">Kaufratgeber lesen</a>
             </div>
-            <p class="hero__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen. <a href="/newsletter/">Jetzt kostenlos abonnieren</a></p>
+            <p class="hero__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen. <a href="/andreasstehmann-links/newsletter/">Jetzt kostenlos abonnieren</a></p>
         </div>
     </div>
     <div class="hero__scroll" aria-hidden="true">
@@ -1353,7 +1353,7 @@ def generate_homepage_topic_worlds(topics: list) -> str:
             {cards}
         </div>
         <div class="section-footer">
-            <a href="/themen/" class="btn btn--outline btn--large">Alle Themenwelten anzeigen →</a>
+            <a href="/andreasstehmann-links/themen/" class="btn btn--outline btn--large">Alle Themenwelten anzeigen →</a>
         </div>
     </div>
 </section>'''
@@ -1381,7 +1381,7 @@ def generate_homepage_seasonal_teaser(seasons: list) -> str:
             </div>
             <h3 class="season-teaser__title">{data['title']}</h3>
             <p class="season-teaser__description">{data['desc']}</p>
-            <a href="/saison/{season}/" class="season-teaser__link">Entdecken →</a>
+            <a href="/andreasstehmann-links/saison/{season}/" class="season-teaser__link">Entdecken →</a>
         </article>'''
 
     return f'''
@@ -1416,7 +1416,7 @@ def generate_homepage_featured_products(products: list) -> str:
             {cards}
         </div>
         <div class="section-footer">
-            <a href="/themen/" class="btn btn--outline btn--large">Mehr Empfehlungen entdecken →</a>
+            <a href="/andreasstehmann-links/themen/" class="btn btn--outline btn--large">Mehr Empfehlungen entdecken →</a>
         </div>
     </div>
 </section>'''
@@ -1471,7 +1471,7 @@ def generate_guide_card(guide: dict) -> str:
 
     image_html = f'''
     <div class="guide-card__image-wrapper">
-        <a href="/ratgeber/{slug}/" class="guide-card__image-link">
+        <a href="/andreasstehmann-links/ratgeber/{slug}/" class="guide-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="guide-card__image" loading="lazy" width="400" height="250">
         </a>
     </div>''' if hi_res_url else '<div class="guide-card__image-wrapper guide-card__image-wrapper--placeholder"></div>'
@@ -1492,10 +1492,10 @@ def generate_guide_card(guide: dict) -> str:
     <div class="guide-card__content">
         {meta_html}
         <h2 class="guide-card__title">
-            <a href="/ratgeber/{slug}/">{title}</a>
+            <a href="/andreasstehmann-links/ratgeber/{slug}/">{title}</a>
         </h2>
         <p class="guide-card__excerpt">{excerpt}</p>
-        <a href="/ratgeber/{slug}/" class="guide-card__link">Ratgeber lesen →</a>
+        <a href="/andreasstehmann-links/ratgeber/{slug}/" class="guide-card__link">Ratgeber lesen →</a>
     </div>
 </article>'''
 
@@ -1513,7 +1513,7 @@ def generate_kaufberatung_card(kaufberatung: dict) -> str:
 
     image_html = f'''
     <div class="kb-card__image-wrapper">
-        <a href="/kaufberatung/{slug}/" class="kb-card__image-link">
+        <a href="/andreasstehmann-links/kaufberatung/{slug}/" class="kb-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="kb-card__image" loading="lazy" width="400" height="250">
         </a>
     </div>''' if hi_res_url else '<div class="kb-card__image-wrapper kb-card__image-wrapper--placeholder"></div>'
@@ -1523,14 +1523,14 @@ def generate_kaufberatung_card(kaufberatung: dict) -> str:
     {image_html}
     <div class="kb-card__content">
         <h2 class="kb-card__title">
-            <a href="/kaufberatung/{slug}/">{title}</a>
+            <a href="/andreasstehmann-links/kaufberatung/{slug}/">{title}</a>
         </h2>
         <p class="kb-card__description">{description}</p>
         <div class="kb-card__meta">
             <span class="kb-card__meta-item">{product_count} Produkte verglichen</span>
             <span class="kb-card__meta-item">{len(niches)} Kategorien</span>
         </div>
-        <a href="/kaufberatung/{slug}/" class="kb-card__link">Kaufberatung lesen →</a>
+        <a href="/andreasstehmann-links/kaufberatung/{slug}/" class="kb-card__link">Kaufberatung lesen →</a>
     </div>
 </article>'''
 
@@ -1548,7 +1548,7 @@ def generate_gift_finder_card(occasion: str, data: dict) -> str:
 
     image_html = f'''
     <div class="gift-card__image-wrapper">
-        <a href="/geschenke/{occasion}/" class="gift-card__image-link">
+        <a href="/andreasstehmann-links/geschenke/{occasion}/" class="gift-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="gift-card__image" loading="lazy" width="400" height="300">
         </a>
     </div>''' if hi_res_url else '<div class="gift-card__image-wrapper gift-card__image-wrapper--placeholder"></div>'
@@ -1558,14 +1558,14 @@ def generate_gift_finder_card(occasion: str, data: dict) -> str:
     {image_html}
     <div class="gift-card__content">
         <h3 class="gift-card__title">
-            <a href="/geschenke/{occasion}/">{title}</a>
+            <a href="/andreasstehmann-links/geschenke/{occasion}/">{title}</a>
         </h3>
         <p class="gift-card__description">{description}</p>
         <div class="gift-card__meta">
             <span class="gift-card__count">{total_categories} Kategorien</span>
             <span class="gift-card__count">{total_products} Geschenkideen</span>
         </div>
-        <a href="/geschenke/{occasion}/" class="gift-card__link">Geschenke finden →</a>
+        <a href="/andreasstehmann-links/geschenke/{occasion}/" class="gift-card__link">Geschenke finden →</a>
     </div>
 </article>'''
 
@@ -1582,7 +1582,7 @@ def generate_situational_list_card(situation: str, data: dict) -> str:
 
     image_html = f'''
     <div class="situational-card__image-wrapper">
-        <a href="/checklisten/{situation}/" class="situational-card__image-link">
+        <a href="/andreasstehmann-links/checklisten/{situation}/" class="situational-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="situational-card__image" loading="lazy" width="400" height="300">
         </a>
     </div>''' if hi_res_url else '<div class="situational-card__image-wrapper situational-card__image-wrapper--placeholder"></div>'
@@ -1592,14 +1592,14 @@ def generate_situational_list_card(situation: str, data: dict) -> str:
     {image_html}
     <div class="situational-card__content">
         <h3 class="situational-card__title">
-            <a href="/checklisten/{situation}/">{title}</a>
+            <a href="/andreasstehmann-links/checklisten/{situation}/">{title}</a>
         </h3>
         <p class="situational-card__description">{description}</p>
         <div class="situational-card__meta">
             <span class="situational-card__count">{len(niches)} Kategorien</span>
             <span class="situational-card__count">{total_products} Produkte</span>
         </div>
-        <a href="/checklisten/{situation}/" class="situational-card__link">Checkliste ansehen →</a>
+        <a href="/andreasstehmann-links/checklisten/{situation}/" class="situational-card__link">Checkliste ansehen →</a>
     </div>
 </article>'''
 
@@ -1629,7 +1629,7 @@ def generate_homepage_new(topics: list, seasonal_products: dict, featured_produc
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="andreasstehmann-links | Gute Produkte. Ehrlich ausgewählt.">
@@ -1655,7 +1655,7 @@ def generate_homepage_new(topics: list, seasonal_products: dict, featured_produc
         {newsletter}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -1731,7 +1731,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/themen/{slug}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{name} | andreasstehmann-links">
@@ -1766,7 +1766,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -1805,7 +1805,7 @@ def generate_seasonal_page_new(season: str, data: dict, products: list) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/saison/{season}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | andreasstehmann-links">
@@ -1821,7 +1821,7 @@ def generate_seasonal_page_new(season: str, data: dict, products: list) -> str:
         {generate_newsletter_section("seasonal")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -1894,7 +1894,7 @@ def generate_gift_finder_page_new(occasion: str, data: dict, products_by_categor
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/geschenke/{occasion}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | Geschenkfinder">
@@ -1921,7 +1921,7 @@ def generate_gift_finder_page_new(occasion: str, data: dict, products_by_categor
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -1999,7 +1999,7 @@ def generate_situational_list_page_new(situation: str, data: dict, products_by_n
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/checklisten/{situation}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | Checkliste">
@@ -2025,7 +2025,7 @@ def generate_situational_list_page_new(situation: str, data: dict, products_by_n
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -2104,7 +2104,7 @@ def generate_guide_page_new(guide: dict, content: str) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/ratgeber/{slug}/">
     <meta property="og:type" content="article">
     <meta property="og:title" content="{title} | Ratgeber">
@@ -2161,7 +2161,7 @@ def generate_guide_page_new(guide: dict, content: str) -> str:
         </article>
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -2214,7 +2214,7 @@ def generate_kaufberatung_page_new(kb: dict, comparison_table: str) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/kaufberatung/{slug}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | Kaufberatung">
@@ -2234,7 +2234,7 @@ def generate_kaufberatung_page_new(kb: dict, comparison_table: str) -> str:
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -2462,7 +2462,7 @@ def generate_gift_guide_pages(output_path, all_products):
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/geschenke/">
 </head>
 <body>
@@ -2476,7 +2476,7 @@ def generate_gift_guide_pages(output_path, all_products):
         </section>
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body></html>'''
     
     (output_path / 'index.html').write_text(page_html, encoding='utf-8')
@@ -2487,8 +2487,8 @@ def generate_blog_index(all_products):
     blog_slugs = [slug for slug, products in all_products.items() if products]
     cards = ''.join(
         f'<article class="guide-card"><div class="guide-content"><span class="guide-category">{NICHE_NAMES.get(slug, slug.replace("-", " ").title())}</span>'
-        f'<h3><a href="/blog/{slug}/">{NICHE_NAMES.get(slug, slug.replace("-", " ").title())}</a></h3>'
-        f'<a href="/blog/{slug}/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article>'
+        f'<h3><a href="/andreasstehmann-links/blog/{slug}/">{NICHE_NAMES.get(slug, slug.replace("-", " ").title())}</a></h3>'
+        f'<a href="/andreasstehmann-links/blog/{slug}/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article>'
         for slug in blog_slugs[:20]
     )
     
@@ -2502,7 +2502,7 @@ def generate_blog_index(all_products):
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog & Ratgeber | andreasstehmann-links</title>
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
     {nav}
@@ -2518,7 +2518,7 @@ def generate_blog_index(all_products):
         </section>
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -2550,7 +2550,7 @@ def generate_season_overview_page(output_path):
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/saison/">
 </head>
 <body>
@@ -2564,7 +2564,7 @@ def generate_season_overview_page(output_path):
         </section>
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body></html>'''
     
     (output_path / 'index.html').write_text(page_html, encoding='utf-8')
@@ -2596,7 +2596,7 @@ def generate_situational_overview_page(output_path):
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/checklisten/">
 </head>
 <body>
@@ -2610,7 +2610,7 @@ def generate_situational_overview_page(output_path):
         </section>
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body></html>'''
     
     (output_path / 'index.html').write_text(page_html, encoding='utf-8')
@@ -2709,7 +2709,7 @@ def generate_topic_world_page_new(topic_data, niche_cards):
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/themen/{topic_data['slug']}/">
 </head>
 <body>
@@ -2726,7 +2726,7 @@ def generate_topic_world_page_new(topic_data, niche_cards):
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -5349,7 +5349,7 @@ def generate_topic_world_card(topic: dict) -> str:
 
     image_html = f'''
     <div class="topic-card__image-wrapper">
-        <a href="/themen/{slug}/" class="topic-card__image-link">
+        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__image-link">
             <img src="{hi_res_url}" alt="{name}" class="topic-card__image" loading="lazy" width="400" height="300">
             <span class="topic-card__overlay">
                 <span class="topic-card__cta">Mehr entdecken →</span>
@@ -5362,14 +5362,14 @@ def generate_topic_world_card(topic: dict) -> str:
     {image_html}
     <div class="topic-card__content">
         <h3 class="topic-card__title">
-            <a href="/themen/{slug}/">{name}</a>
+            <a href="/andreasstehmann-links/themen/{slug}/">{name}</a>
         </h3>
         <p class="topic-card__description">{description}</p>
         <div class="topic-card__meta">
             <span class="topic-card__count">{niche_count} Kategorien</span>
             <span class="topic-card__count">{product_count} Produkte</span>
         </div>
-        <a href="/themen/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
+        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
 </article>'''
 
@@ -5543,7 +5543,7 @@ def generate_newsletter_section(context: str = "homepage") -> str:
                     <input type="email" id="newsletter-email" name="email" class="newsletter-form__input" placeholder="deine@email.de" required autocomplete="email" aria-describedby="newsletter-privacy">
                 </div>
                 <button type="submit" class="btn btn--primary btn--large newsletter-form__submit">{lm["cta"]}</button>
-                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/datenschutz/">Datenschutz</a></p>
+                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></p>
             </form>
             <p class="newsletter-card__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen.</p>
         </div>
@@ -5557,7 +5557,7 @@ def generate_footer() -> str:
     <div class="container">
         <div class="footer-grid">
             <div class="footer-column footer-column--brand">
-                <a href="/" class="footer-logo" aria-label="Startseite">
+                <a href="/andreasstehmann-links/" class="footer-logo" aria-label="Startseite">
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -5576,30 +5576,30 @@ def generate_footer() -> str:
             <nav class="footer-column" aria-label="Navigation">
                 <h3 class="footer-column__title">Entdecken</h3>
                 <ul class="footer-links">
-                    <li><a href="/themen/">Themenwelten</a></li>
-                    <li><a href="/saison/">Saisonale Highlights</a></li>
-                    <li><a href="/geschenke/">Geschenkfinder</a></li>
-                    <li><a href="/checklisten/">Situative Checklisten</a></li>
-                    <li><a href="/ratgeber/">Kaufratgeber</a></li>
+                    <li><a href="/andreasstehmann-links/themen/">Themenwelten</a></li>
+                    <li><a href="/andreasstehmann-links/saison/">Saisonale Highlights</a></li>
+                    <li><a href="/andreasstehmann-links/geschenke/">Geschenkfinder</a></li>
+                    <li><a href="/andreasstehmann-links/checklisten/">Situative Checklisten</a></li>
+                    <li><a href="/andreasstehmann-links/ratgeber/">Kaufratgeber</a></li>
                 </ul>
             </nav>
 
             <nav class="footer-column" aria-label="Service">
                 <h3 class="footer-column__title">Service</h3>
                 <ul class="footer-links">
-                    <li><a href="/ueber-uns/">Über uns</a></li>
-                    <li><a href="/kontakt/">Kontakt</a></li>
-                    <li><a href="/newsletter/">Newsletter</a></li>
-                    <li><a href="/faq/">Häufige Fragen</a></li>
+                    <li><a href="/andreasstehmann-links/ueber-uns/">Über uns</a></li>
+                    <li><a href="/andreasstehmann-links/kontakt/">Kontakt</a></li>
+                    <li><a href="/andreasstehmann-links/newsletter/">Newsletter</a></li>
+                    <li><a href="/andreasstehmann-links/faq/">Häufige Fragen</a></li>
                 </ul>
             </nav>
 
             <nav class="footer-column" aria-label="Rechtliches">
                 <h3 class="footer-column__title">Rechtliches</h3>
                 <ul class="footer-links">
-                    <li><a href="/impressum/">Impressum</a></li>
-                    <li><a href="/datenschutz/">Datenschutz</a></li>
-                    <li><a href="/affiliate-hinweis/">Affiliate-Hinweis</a></li>
+                    <li><a href="/andreasstehmann-links/impressum/">Impressum</a></li>
+                    <li><a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></li>
+                    <li><a href="/andreasstehmann-links/affiliate-hinweis/">Affiliate-Hinweis</a></li>
                 </ul>
             </nav>
         </div>
@@ -5617,7 +5617,7 @@ def generate_navigation() -> str:
 <header class="site-header" role="banner">
     <div class="container">
         <nav class="main-nav" aria-label="Hauptnavigation">
-            <a href="/" class="main-nav__logo" aria-label="Startseite">
+            <a href="/andreasstehmann-links/" class="main-nav__logo" aria-label="Startseite">
                 <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                     <path d="M2 17l10 5 10-5"/>
@@ -5640,14 +5640,14 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
-                            <a href="/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
-                            <a href="/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
-                            <a href="/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
-                            <a href="/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
-                            <a href="/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
+                            <a href="/andreasstehmann-links/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
+                            <a href="/andreasstehmann-links/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
+                            <a href="/andreasstehmann-links/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
+                            <a href="/andreasstehmann-links/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
+                            <a href="/andreasstehmann-links/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
+                            <a href="/andreasstehmann-links/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
                             <div class="main-nav__dropdown-divider"></div>
-                            <a href="/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
+                            <a href="/andreasstehmann-links/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
                         </div>
                     </li>
 
@@ -5659,12 +5659,12 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
-                            <a href="/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
-                            <a href="/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
-                            <a href="/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
+                            <a href="/andreasstehmann-links/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
+                            <a href="/andreasstehmann-links/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
+                            <a href="/andreasstehmann-links/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
+                            <a href="/andreasstehmann-links/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
                             <div class="main-nav__dropdown-divider"></div>
-                            <a href="/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
+                            <a href="/andreasstehmann-links/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
                         </div>
                     </li>
 
@@ -5676,19 +5676,19 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
-                            <a href="/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
+                            <a href="/andreasstehmann-links/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
+                            <a href="/andreasstehmann-links/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
                         </div>
                     </li>
 
                     <li class="main-nav__item">
-                        <a href="/ratgeber/" class="main-nav__link">Ratgeber</a>
+                        <a href="/andreasstehmann-links/ratgeber/" class="main-nav__link">Ratgeber</a>
                     </li>
                 </ul>
 
                 <div class="main-nav__actions">
-                    <a href="/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
-                    <a href="/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
+                    <a href="/andreasstehmann-links/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
+                    <a href="/andreasstehmann-links/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                             <circle cx="11" cy="11" r="8"/>
                             <path d="M21 21l-4.35-4.35"/>
@@ -5728,10 +5728,10 @@ def generate_homepage_hero(featured_products: list = None) -> str:
             <h1 id="hero-title" class="hero__title">Gute Produkte. Ehrlich ausgewählt. Für deinen Alltag.</h1>
             <p class="hero__description">Wir recherchieren, testen und kuratieren Empfehlungen für Wohnen, Küche, Technik, Beauty, Fitness und mehr. Keine Werbung, keine gefälschten Bewertungen – nur Produkte, die halten, was sie versprechen.</p>
             <div class="hero__cta-group">
-                <a href="/themen/" class="btn btn--primary btn--large hero__cta">Themenwelten entdecken</a>
-                <a href="/ratgeber/" class="btn btn--outline btn--large hero__cta">Kaufratgeber lesen</a>
+                <a href="/andreasstehmann-links/themen/" class="btn btn--primary btn--large hero__cta">Themenwelten entdecken</a>
+                <a href="/andreasstehmann-links/ratgeber/" class="btn btn--outline btn--large hero__cta">Kaufratgeber lesen</a>
             </div>
-            <p class="hero__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen. <a href="/newsletter/">Jetzt kostenlos abonnieren</a></p>
+            <p class="hero__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen. <a href="/andreasstehmann-links/newsletter/">Jetzt kostenlos abonnieren</a></p>
         </div>
     </div>
     <div class="hero__scroll" aria-hidden="true">
@@ -5756,7 +5756,7 @@ def generate_homepage_topic_worlds(topics: list) -> str:
             {cards}
         </div>
         <div class="section-footer">
-            <a href="/themen/" class="btn btn--outline btn--large">Alle Themenwelten anzeigen →</a>
+            <a href="/andreasstehmann-links/themen/" class="btn btn--outline btn--large">Alle Themenwelten anzeigen →</a>
         </div>
     </div>
 </section>'''
@@ -5783,7 +5783,7 @@ def generate_homepage_seasonal_teaser(seasons: list) -> str:
             </div>
             <h3 class="season-teaser__title">{data['title']}</h3>
             <p class="season-teaser__description">{data['desc']}</p>
-            <a href="/saison/{season}/" class="season-teaser__link">Entdecken →</a>
+            <a href="/andreasstehmann-links/saison/{season}/" class="season-teaser__link">Entdecken →</a>
         </article>'''
 
     return f'''
@@ -5817,7 +5817,7 @@ def generate_homepage_featured_products(products: list) -> str:
             {cards}
         </div>
         <div class="section-footer">
-            <a href="/themen/" class="btn btn--outline btn--large">Mehr Empfehlungen entdecken →</a>
+            <a href="/andreasstehmann-links/themen/" class="btn btn--outline btn--large">Mehr Empfehlungen entdecken →</a>
         </div>
     </div>
 </section>'''
@@ -5869,7 +5869,7 @@ def generate_guide_card(guide: dict) -> str:
 
     image_html = f'''
     <div class="guide-card__image-wrapper">
-        <a href="/ratgeber/{slug}/" class="guide-card__image-link">
+        <a href="/andreasstehmann-links/ratgeber/{slug}/" class="guide-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="guide-card__image" loading="lazy" width="400" height="250">
         </a>
     </div>''' if hi_res_url else '<div class="guide-card__image-wrapper guide-card__image-wrapper--placeholder"></div>'
@@ -5890,10 +5890,10 @@ def generate_guide_card(guide: dict) -> str:
     <div class="guide-card__content">
         {meta_html}
         <h2 class="guide-card__title">
-            <a href="/ratgeber/{slug}/">{title}</a>
+            <a href="/andreasstehmann-links/ratgeber/{slug}/">{title}</a>
         </h2>
         <p class="guide-card__excerpt">{excerpt}</p>
-        <a href="/ratgeber/{slug}/" class="guide-card__link">Ratgeber lesen →</a>
+        <a href="/andreasstehmann-links/ratgeber/{slug}/" class="guide-card__link">Ratgeber lesen →</a>
     </div>
 </article>'''
 
@@ -5910,7 +5910,7 @@ def generate_kaufberatung_card(kaufberatung: dict) -> str:
 
     image_html = f'''
     <div class="kb-card__image-wrapper">
-        <a href="/kaufberatung/{slug}/" class="kb-card__image-link">
+        <a href="/andreasstehmann-links/kaufberatung/{slug}/" class="kb-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="kb-card__image" loading="lazy" width="400" height="250">
         </a>
     </div>''' if hi_res_url else '<div class="kb-card__image-wrapper kb-card__image-wrapper--placeholder"></div>'
@@ -5920,14 +5920,14 @@ def generate_kaufberatung_card(kaufberatung: dict) -> str:
     {image_html}
     <div class="kb-card__content">
         <h2 class="kb-card__title">
-            <a href="/kaufberatung/{slug}/">{title}</a>
+            <a href="/andreasstehmann-links/kaufberatung/{slug}/">{title}</a>
         </h2>
         <p class="kb-card__description">{description}</p>
         <div class="kb-card__meta">
             <span class="kb-card__meta-item">{product_count} Produkte verglichen</span>
             <span class="kb-card__meta-item">{len(niches)} Kategorien</span>
         </div>
-        <a href="/kaufberatung/{slug}/" class="kb-card__link">Kaufberatung lesen →</a>
+        <a href="/andreasstehmann-links/kaufberatung/{slug}/" class="kb-card__link">Kaufberatung lesen →</a>
     </div>
 </article>'''
 
@@ -5944,7 +5944,7 @@ def generate_gift_finder_card(occasion: str, data: dict) -> str:
 
     image_html = f'''
     <div class="gift-card__image-wrapper">
-        <a href="/geschenke/{occasion}/" class="gift-card__image-link">
+        <a href="/andreasstehmann-links/geschenke/{occasion}/" class="gift-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="gift-card__image" loading="lazy" width="400" height="300">
         </a>
     </div>''' if hi_res_url else '<div class="gift-card__image-wrapper gift-card__image-wrapper--placeholder"></div>'
@@ -5954,14 +5954,14 @@ def generate_gift_finder_card(occasion: str, data: dict) -> str:
     {image_html}
     <div class="gift-card__content">
         <h3 class="gift-card__title">
-            <a href="/geschenke/{occasion}/">{title}</a>
+            <a href="/andreasstehmann-links/geschenke/{occasion}/">{title}</a>
         </h3>
         <p class="gift-card__description">{description}</p>
         <div class="gift-card__meta">
             <span class="gift-card__count">{total_categories} Kategorien</span>
             <span class="gift-card__count">{total_products} Geschenkideen</span>
         </div>
-        <a href="/geschenke/{occasion}/" class="gift-card__link">Geschenke finden →</a>
+        <a href="/andreasstehmann-links/geschenke/{occasion}/" class="gift-card__link">Geschenke finden →</a>
     </div>
 </article>'''
 
@@ -5977,7 +5977,7 @@ def generate_situational_list_card(situation: str, data: dict) -> str:
 
     image_html = f'''
     <div class="situational-card__image-wrapper">
-        <a href="/checklisten/{situation}/" class="situational-card__image-link">
+        <a href="/andreasstehmann-links/checklisten/{situation}/" class="situational-card__image-link">
             <img src="{hi_res_url}" alt="{title}" class="situational-card__image" loading="lazy" width="400" height="300">
         </a>
     </div>''' if hi_res_url else '<div class="situational-card__image-wrapper situational-card__image-wrapper--placeholder"></div>'
@@ -5987,14 +5987,14 @@ def generate_situational_list_card(situation: str, data: dict) -> str:
     {image_html}
     <div class="situational-card__content">
         <h3 class="situational-card__title">
-            <a href="/checklisten/{situation}/">{title}</a>
+            <a href="/andreasstehmann-links/checklisten/{situation}/">{title}</a>
         </h3>
         <p class="situational-card__description">{description}</p>
         <div class="situational-card__meta">
             <span class="situational-card__count">{len(niches)} Kategorien</span>
             <span class="situational-card__count">{total_products} Produkte</span>
         </div>
-        <a href="/checklisten/{situation}/" class="situational-card__link">Checkliste ansehen →</a>
+        <a href="/andreasstehmann-links/checklisten/{situation}/" class="situational-card__link">Checkliste ansehen →</a>
     </div>
 </article>'''
 
@@ -6019,7 +6019,7 @@ def generate_homepage_new(topics: list, seasonal_products: dict, featured_produc
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="andreasstehmann-links | Gute Produkte. Ehrlich ausgewählt.">
@@ -6045,7 +6045,7 @@ def generate_homepage_new(topics: list, seasonal_products: dict, featured_produc
         {newsletter}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6120,7 +6120,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/themen/{slug}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{name} | andreasstehmann-links">
@@ -6155,7 +6155,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6193,7 +6193,7 @@ def generate_seasonal_page_new(season: str, data: dict, products: list) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/saison/{season}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | andreasstehmann-links">
@@ -6209,7 +6209,7 @@ def generate_seasonal_page_new(season: str, data: dict, products: list) -> str:
         {generate_newsletter_section("seasonal")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6281,7 +6281,7 @@ def generate_gift_finder_page_new(occasion: str, data: dict, products_by_categor
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/geschenke/{occasion}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | Geschenkfinder">
@@ -6308,7 +6308,7 @@ def generate_gift_finder_page_new(occasion: str, data: dict, products_by_categor
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6385,7 +6385,7 @@ def generate_situational_list_page_new(situation: str, data: dict, products_by_n
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/checklisten/{situation}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | Checkliste">
@@ -6411,7 +6411,7 @@ def generate_situational_list_page_new(situation: str, data: dict, products_by_n
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6489,7 +6489,7 @@ def generate_guide_page_new(guide: dict, content: str) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/ratgeber/{slug}/">
     <meta property="og:type" content="article">
     <meta property="og:title" content="{title} | Ratgeber">
@@ -6546,7 +6546,7 @@ def generate_guide_page_new(guide: dict, content: str) -> str:
         </article>
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6598,7 +6598,7 @@ def generate_kaufberatung_page_new(kb: dict, comparison_table: str) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
     <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/kaufberatung/{slug}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{title} | Kaufberatung">
@@ -6618,7 +6618,7 @@ def generate_kaufberatung_page_new(kb: dict, comparison_table: str) -> str:
         {generate_newsletter_section("guides")}
     </main>
     {footer}
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>'''
 
@@ -6634,10 +6634,10 @@ def generate_legal_pages():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Impressum - Andreas Stehmann Links</title>
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
-    <header class="site-header"><div class="container"><a href="/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
+    <header class="site-header"><div class="container"><a href="/andreasstehmann-links/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
     <main class="site-main"><div class="container"><h1>Impressum</h1><div class="legal-content"><p><strong>Angaben gem&auml;&szlig; &sect; 5 TMG:</strong></p><p>Andreas Stehmann<br>Musterstra&szlig;e 123<br>12345 Musterstadt<br>Deutschland</p><p><strong>Kontakt:</strong></p><p>E-Mail: kontakt@andreasstehmann-links.de</p><p><strong>EU-Streitschlichtung:</strong></p><p>Die Europ&auml;ische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener">https://ec.europa.eu/consumers/odr/</a>. Unsere E-Mail-Adresse finden Sie oben im Impressum.</p></div></div></main>
     <footer class="site-footer"><div class="container"><p>&copy; 2024 Andreas Stehmann Links.</p></div></footer>
 </body>
@@ -6650,10 +6650,10 @@ def generate_legal_pages():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Datenschutz - Andreas Stehmann Links</title>
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
-    <header class="site-header"><div class="container"><a href="/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
+    <header class="site-header"><div class="container"><a href="/andreasstehmann-links/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
     <main class="site-main"><div class="container"><h1>Datenschutzerkl&auml;rung</h1><div class="legal-content"><h2>1. Datenschutz auf einen Blick</h2><p>Allgemeine Hinweise</p><p>Die folgenden Hinweise geben einen einfachen &Uuml;berblick dar&uuml;ber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen.</p><h2>2. Erfassung Ihrer Daten</h2><p>Wer ist verantwortlich f&uuml;r die Datenerfassung auf dieser Website?</p><p>Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten k&ouml;nnen Sie dem Impressum entnehmen.</p><h2>3. Ihre Rechte</h2><p>Sie haben jederzeit das Recht auf unentgeltliche Auskunft &uuml;ber Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empf&auml;nger sowie den Zweck der Datenverarbeitung.</p></div></div></main>
     <footer class="site-footer"><div class="container"><p>&copy; 2024 Andreas Stehmann Links.</p></div></footer>
 </body>
@@ -6666,10 +6666,10 @@ def generate_legal_pages():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Affiliate-Hinweis - Andreas Stehmann Links</title>
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
-    <header class="site-header"><div class="container"><a href="/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
+    <header class="site-header"><div class="container"><a href="/andreasstehmann-links/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
     <main class="site-main"><div class="container"><h1>Affiliate-Hinweis</h1><div class="legal-content"><h2>Transparenz bei Produktempfehlungen</h2><p>Als Amazon-Partner verdiene ich an qualifizierten K&auml;ufen.</p><p>Auf dieser Website verwende ich Affiliate-Links. Das bedeutet: Wenn Sie &uuml;ber einen solchen Link ein Produkt kaufen, erhalte ich eine kleine Provision. F&uuml;r Sie &auml;ndert sich der Preis <strong>nicht</strong>.</p><h2>Warum Affiliate-Links?</h2><p>Der Betrieb dieser Website kostet Zeit und Geld (Server, Domain, Tools). Affiliate-Einnahmen helfen, diese Kosten zu decken und die Seite werbefrei zu halten.</p><h2>Meine Auswahlkriterien</h2><p>Ich empfehle nur Produkte, von denen ich &uuml;berzeugt bin. Die Provision beeinflusst meine Auswahl <strong>nicht</strong>. Produkte werden basierend auf Qualit&auml;t, Kundenbewertungen und Preis-Leistung ausgew&auml;hlt.</p></div></div></main>
     <footer class="site-footer"><div class="container"><p>&copy; 2024 Andreas Stehmann Links.</p></div></footer>
 </body>
@@ -6714,8 +6714,8 @@ def generate_deals_feed(all_products):
     
     html = f'''<!DOCTYPE html>
 <html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Deals | andreasstehmann-links</title><link rel="stylesheet" href="/assets/style.css"></head>
-<body><header class="site-header"><div class="container"><a href="/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
+<title>Deals | andreasstehmann-links</title><link rel="stylesheet" href="/andreasstehmann-links/assets/style.css"></head>
+<body><header class="site-header"><div class="container"><a href="/andreasstehmann-links/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
 <main class="site-main"><div class="container"><h1>Top Deals</h1><div class="deals-grid">{html_items}</div></div></main>
 <footer class="site-footer"><div class="container"><p>&copy; 2024 Andreas Stehmann Links.</p></div></footer></body></html>'''
     
@@ -6920,11 +6920,11 @@ def main():
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ueber uns - Andreas Stehmann Links</title>
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
-    <header class="site-header"><div class="container"><a href="/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
-    <main class="site-main"><div class="container"><h1>Ueber uns</h1><div class="legal-content"><h2>Unsere Mission</h2><p>Andreas Stehmann Links hilft dir, die besten Produkte auf Amazon zu finden - ohne stundenlanges Suchen und Vergleichen.</p><h2>Wie wir arbeiten</h2><ul><li><strong>Recherche:</strong> Wir analysieren Kundenbewertungen, Testberichte und Preisverlaeufe.</li><li><strong>Selektion:</strong> Nur Produkte mit ueberdurchschnittlicher Qualitaet und gutem Preis-Leistungs-Verhaeltnis schaffen es auf die Seite.</li><li><strong>Aktualisierung:</strong> Preise und Verfuegbarkeit werden regelmaessig geprueft.</li></ul><h2>Transparenz</h2><p>Diese Website wird durch Affiliate-Links finanziert. Mehr dazu in unserem <a href="/affiliate-hinweis/">Affiliate-Hinweis</a>.</p></div></div></main>
+    <header class="site-header"><div class="container"><a href="/andreasstehmann-links/" class="logo"><span class="logo-icon">+</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
+    <main class="site-main"><div class="container"><h1>Ueber uns</h1><div class="legal-content"><h2>Unsere Mission</h2><p>Andreas Stehmann Links hilft dir, die besten Produkte auf Amazon zu finden - ohne stundenlanges Suchen und Vergleichen.</p><h2>Wie wir arbeiten</h2><ul><li><strong>Recherche:</strong> Wir analysieren Kundenbewertungen, Testberichte und Preisverlaeufe.</li><li><strong>Selektion:</strong> Nur Produkte mit ueberdurchschnittlicher Qualitaet und gutem Preis-Leistungs-Verhaeltnis schaffen es auf die Seite.</li><li><strong>Aktualisierung:</strong> Preise und Verfuegbarkeit werden regelmaessig geprueft.</li></ul><h2>Transparenz</h2><p>Diese Website wird durch Affiliate-Links finanziert. Mehr dazu in unserem <a href="/andreasstehmann-links/affiliate-hinweis/">Affiliate-Hinweis</a>.</p></div></div></main>
     <footer class="site-footer"><div class="container"><p>&copy; 2024 Andreas Stehmann Links.</p></div></footer>
 </body>
 </html>"""
@@ -6945,12 +6945,12 @@ def main():
     <meta property="og:description" content="Fundierte Kaufberatungen fuer wichtige Anschaffungen. Vergleiche, Checklisten und Empfehlungen.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://balu1705.github.io/andreasstehmann-links/kaufberatungen/">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
     <header class="site-header">
         <div class="container">
-            <a href="/" class="logo" aria-label="Andreas Stehmann Links - Startseite">
+            <a href="/andreasstehmann-links/" class="logo" aria-label="Andreas Stehmann Links - Startseite">
                 <span class="logo-icon" aria-hidden="true">+</span>
                 <span class="logo-text">Andreas Stehmann Links</span>
             </a>
@@ -6959,16 +6959,16 @@ def main():
                     <span class="hamburger" aria-hidden="true"></span>
                 </button>
                 <ul id="nav-menu" class="nav-menu" role="menubar">
-                    <li role="none"><a href="/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
-                    <li role="none"><a href="/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
-                    <li role="none"><a href="/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
-                    <li role="none"><a href="/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
-                    <li role="none"><a href="/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
-                    <li role="none"><a href="/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
-                    <li role="none"><a href="/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
-                    <li role="none"><a href="/deals/" role="menuitem">Deals</a></li>
-                    <li role="none"><a href="/ueber-uns/" role="menuitem">Ueber uns</a></li>
-                    <li role="none"><a href="/impressum/" role="menuitem">Impressum</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/deals/" role="menuitem">Deals</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/ueber-uns/" role="menuitem">Ueber uns</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/impressum/" role="menuitem">Impressum</a></li>
                 </ul>
             </nav>
         </div>
@@ -6992,30 +6992,30 @@ def main():
                     <article class="guide-card">
                         <div class="guide-content">
                             <span class="guide-category">Wohnen & Haushalt</span>
-                            <h3><a href="/kaufberatung/moebel-kleine-wohnungen/">Die besten Moebel fuer kleine Wohnungen</a></h3>
+                            <h3><a href="/andreasstehmann-links/kaufberatung/moebel-kleine-wohnungen/">Die besten Moebel fuer kleine Wohnungen</a></h3>
                             <p>Platzsparende Loesungen, die funktionieren - getestet & verglichen.</p>
-                            <a href="/kaufberatung/moebel-kleine-wohnungen/" class="guide-cta">Zum Ratgeber &rarr;</a>
+                            <a href="/andreasstehmann-links/kaufberatung/moebel-kleine-wohnungen/" class="guide-cta">Zum Ratgeber &rarr;</a>
                         </div>
                     </article>
                     <article class="guide-card">
                         <div class="guide-content">
                             <span class="guide-category">Technik & Gaming</span>
-                            <h3><a href="/kaufberatung/smart-home-einsteiger/">Smart Home fuer Einsteiger: Der komplette Guide</a></h3>
+                            <h3><a href="/andreasstehmann-links/kaufberatung/smart-home-einsteiger/">Smart Home fuer Einsteiger: Der komplette Guide</a></h3>
                             <p>Von smarter Beleuchtung bis Sicherheit - alles was du brauchst.</p>
-                            <a href="/kaufberatung/smart-home-einsteiger/" class="guide-cta">Zum Ratgeber &rarr;</a>
+                            <a href="/andreasstehmann-links/kaufberatung/smart-home-einsteiger/" class="guide-cta">Zum Ratgeber &rarr;</a>
                         </div>
                     </article>
                     <article class="guide-card">
                         <div class="guide-content">
                             <span class="guide-category">Kueche & Kochen</span>
-                            <h3><a href="/kaufberatung/kuechengadgets-zeit-sparen/">Praktische Kuechengadgets, die Zeit sparen</a></h3>
+                            <h3><a href="/andreasstehmann-links/kaufberatung/kuechengadgets-zeit-sparen/">Praktische Kuechengadgets, die Zeit sparen</a></h3>
                             <p>Clevere Helfer fuer den Alltag - unsere Top-Empfehlungen 2026.</p>
-                            <a href="/kaufberatung/kuechengadgets-zeit-sparen/" class="guide-cta">Zum Ratgeber &rarr;</a>
+                            <a href="/andreasstehmann-links/kaufberatung/kuechengadgets-zeit-sparen/" class="guide-cta">Zum Ratgeber &rarr;</a>
                         </div>
                     </article>
                 </div>
                 <div class="section-footer">
-                    <p style="text-align: center; color: var(--muted); margin-top: 1rem;">Weitere Kaufberatungen in Vorbereitung. <a href="/newsletter/">Newsletter abonnieren</a> fuer Updates.</p>
+                    <p style="text-align: center; color: var(--muted); margin-top: 1rem;">Weitere Kaufberatungen in Vorbereitung. <a href="/andreasstehmann-links/newsletter/">Newsletter abonnieren</a> fuer Updates.</p>
                 </div>
             </div>
         </section>
@@ -7137,12 +7137,12 @@ def main():
     <meta property="og:description" content="Kontakt zu Andreas Stehmann Links. Fragen, Anregungen, Kooperationen.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://balu1705.github.io/andreasstehmann-links/kontakt/">
-    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
 </head>
 <body>
     <header class="site-header">
         <div class="container">
-            <a href="/" class="logo" aria-label="Andreas Stehmann Links - Startseite">
+            <a href="/andreasstehmann-links/" class="logo" aria-label="Andreas Stehmann Links - Startseite">
                 <span class="logo-icon" aria-hidden="true">+</span>
                 <span class="logo-text">Andreas Stehmann Links</span>
             </a>
@@ -7151,16 +7151,16 @@ def main():
                     <span class="hamburger" aria-hidden="true"></span>
                 </button>
                 <ul id="nav-menu" class="nav-menu" role="menubar">
-                    <li role="none"><a href="/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
-                    <li role="none"><a href="/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
-                    <li role="none"><a href="/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
-                    <li role="none"><a href="/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
-                    <li role="none"><a href="/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
-                    <li role="none"><a href="/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
-                    <li role="none"><a href="/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
-                    <li role="none"><a href="/deals/" role="menuitem">Deals</a></li>
-                    <li role="none"><a href="/ueber-uns/" role="menuitem">Ueber uns</a></li>
-                    <li role="none"><a href="/impressum/" role="menuitem">Impressum</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/deals/" role="menuitem">Deals</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/ueber-uns/" role="menuitem">Ueber uns</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/impressum/" role="menuitem">Impressum</a></li>
                 </ul>
             </nav>
         </div>
@@ -7207,7 +7207,7 @@ def main():
             <p>&copy; 2024 Andreas Stehmann Links. Als Amazon-Partner verdiene ich an qualifizierten Kaeufen.</p>
         </div>
     </footer>
-    <script src="/assets/main.js"></script>
+    <script src="/andreasstehmann-links/assets/main.js"></script>
 </body>
 </html>"""
     kontakt_dir = output_path / "kontakt"
