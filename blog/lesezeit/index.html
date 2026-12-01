@@ -1,277 +1,229 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Lesezeit | Andreas Stehmann
-  <meta name="description" content="Bilde dich aus: Lesezeit - meine praktischen Tipps, Tests und Rezensionen fuer einen besseren Alltag.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/blog/lesezeit/">
-  <link rel="preconnect" href="https://www.google-analytics.com">
-  <link rel="alternate" hreflang="de" href="https://balu1705.github.io/andreasstehmann-links/blog/lesezeit/">
-  <meta property="og:title" content="Lesezeit">
-  <meta property="og:description" content="Bilde dich aus: Lesezeit - meine praktischen Tipps, Tests und Rezensionen.">
-  <meta property="og:url" content="https://balu1705.github.io/andreasstehmann-links/blog/lesezeit/">
-  <meta property="og:type" content="website">
-<meta property="og:image" content="https://balu1705.github.io/andreasstehmann-links/assets/332811369X.jpg">
-<meta name="twitter:image" content="https://balu1705.github.io/andreasstehmann-links/assets/332811369X.jpg">
-  <meta property="og:locale" content="de_DE">
-  <meta property="og:site_name" content="Andreas Stehmann DIY">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Lesezeit">
-  <meta name="twitter:description" content="Praktische Tipps und Tests fuer deinen Alltag.">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPCSF9BFH2"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag("js", new Date());
-    gtag("config", "G-YPCSF9BFH2");
-  </script>
-  <style>
-
-    :root {
-      --bg: #faf8f5;
-      --text: #1a1a1a;
-      --muted: #6b6b6b;
-      --accent: #c0392b;
-      --accent-dark: #a93226;
-      --border: #e5e0d8;
-      --card: #252220fff;
-      --radius: 8px;
-      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: var(--font);
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      padding: 0 20px 60px;
-    }
-    .container { max-width: 860px; margin: 0 auto; }
-    header { padding: 40px 0 20px; }
-    h1 { font-size: 2.2em; line-height: 1.2; margin-bottom: 12px; color: var(--text); }
-    .subtitle { font-size: 1.05em; color: var(--muted); margin-bottom: 8px; }
-    .meta { font-size: 0.85em; color: var(--muted); margin-bottom: 30px; }
-    .content { font-size: 1.02em; }
-    .content h2 {
-      font-size: 1.35em;
-      margin: 40px 0 12px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--border);
-    }
-    .content h3 { font-size: 1.1em; margin: 24px 0 8px; }
-    .content p { margin-bottom: 16px; }
-    .content ul { margin: 8px 0 16px 20px; }
-    .content li { margin-bottom: 6px; }
-    .content a { color: var(--accent); text-decoration: none; border-bottom: 1px dotted var(--accent); }
-    .content a:hover { border-bottom: 1px solid var(--accent); }
-    .product_grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 16px;
-      margin: 20px 0;
-    }
-    .product_box {
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      background: var(--card);
-    }
-    .product_link { display: block; }
-    .product_image { width: 100%; height: 160px; object-fit: cover; display: block; }
-    .product_info { padding: 12px; }
-    .product_title { font-size: 0.9em; line-height: 1.3; margin-bottom: 6px; }
-    .product_meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      font-size: 0.8em;
-      color: var(--muted);
-    }
-    .product_price { color: var(--accent-dark); font-weight: 600; }
-    .product_rating { color: #f5a623; }
-    .faq {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      margin: 16px 0;
-    }
-    .faq h3 { font-size: 1.05em; margin-bottom: 6px; }
-    .faq p { font-size: 0.95em; color: var(--muted); }
-    .faq_list {
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px;
-      margin: 20px 0;
-    }
-    .faq_list h3 { font-size: 1.1em; margin-bottom: 12px; }
-    .faq_list div { margin-bottom: 14px; }
-    .faq_list strong { display: block; margin-bottom: 4px; }
-    footer {
-      margin-top: 60px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      font-size: 0.8em;
-      color: var(--muted);
-      text-align: center;
-    }
-    .related {
-      margin: 30px 0;
-      padding: 20px;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-    }
-    .related h2 { margin-top: 0; }
-    .related a { display: block; margin-bottom: 8px; }
-    .address {
-      font-size: 0.75em;
-      color: var(--muted);
-      margin-top: 20px;
-      text-align: center;
-    }
-    
-  </style>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Startseite",
-      "item": "https://balu1705.github.io/andreasstehmann-links/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Blog",
-      "item": "https://balu1705.github.io/andreasstehmann-links/blog/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "",
-      "item": "https://balu1705.github.io/andreasstehmann-links/blog/lesezeit/"
-    }
-  ]
-}</script>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "",
-  "description": "Bilde dich aus: Lesezeit - meine praktischen Tipps, Tests und Rezensionen fuer einen besseren Alltag.",
-  "url": "https://balu1705.github.io/andreasstehmann-links/blog/lesezeit/",
-  "author": {
-    "@type": "Person",
-    "name": "Andreas Stehmann"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Andreas Stehmann",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://balu1705.github.io/andreasstehmann-links/assets/332811369X.jpg"
-    }
-  },
-  "inLanguage": "de-DE"
-}</script>
-<style>h1,h2,h3,h4{font-family:"Space Grotesk",sans-serif!important}body{background:#1a1a1a!important;color:#e8e4df!important}</style></head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ein umfassender Ratgeber.">
+    <title>Lesezeit | Ratgeber | andreasstehmann-links</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/style.css">
+    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/ratgeber/lesezeit/">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Lesezeit | Ratgeber">
+    <meta property="og:description" content="Ein umfassender Ratgeber.">
+    <meta property="og:image" content="">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Lesezeit",
+        "description": "Ein umfassender Ratgeber.",
+        "image": "",
+        "author": {"@type": "Person", "name": "Andreas Stehmann"},
+        "publisher": {"@type": "Organization", "name": "andreasstehmann-links"},
+        "datePublished": "",
+        "dateModified": "2024"
+    }</script>
+</head>
 <body>
-  <div class="container">
-    <header>
-      <h1>Lesezeit</h1>
-      <p class="subtitle">Dein praktischer Begleiter fuer lesezeit</p>
-      <p class="meta">Veroeffentlicht: 2026-10-07 &middot; Lesezeit</p>
-    </header>
-    <div class="content">
-      <p>Lesezeit - da gibt es was zu entdecken! In diesem Handbuch fuer alle finden Sie meine icht die seriositesten Hinweise, Produktvergleiche und praktische Tipps. Ob Anfaenger, Hobby-Freund oder Profi - hier haben Sie alles, was Sie fuer ein lesezeit brauchen.</p>
-      <h2>Warum lesezeit wichtig ist</h2>
-      <p>Mit der richtigen lesezeit gestalten Sie Ihren Alltag oder Ihr Zuhause nach eigenen Vorstellungen. In diesem Ratgeber finden Sie alle relevanten Informationen zu lesezeit und verstehen, welche Produkte sich fuer Ihre Zwecke eignen.</p>
-      <p>Wir testen und bewerten lesezeit sorgfaelig, damit Sie hervorragende Ergebnisse erzielen und keine Zeit mit unnötigen Aufwendungen verschwenden.</p>
-      <h2>Praktische lesezeit fuer den Alltag</h2>
-      <p>Setzen Sie diese lesezeit Schritte um, um optimale Ergebnisse zu erzielen:</p>
-      <ul>
-        <li><strong>Pflicht-Tipp 1:</strong> lesezeit beginnt mit einer sorgfaeligen Vorbereitung. Planen Sie fruhzeitig Ihre Schritte.</li>
-        <li><strong>Pflicht-Tipp 2:</strong> Investieren Sie in hochwertige lesezeit, die langfristig Werbeausgaben sparen.</li>
-        <li><strong>Pflicht-Tipp 3:</strong> Tragen Sie bei jeder Befolgung von lesezeit geduldige Urteile.</li>
-      </ul>
-      <p>Alle lesezeit k"onnen Sie flexibel kombinieren und mit Ihrem pers"onlichen lesezeit ausrichten. Die lesezeit Empfehlungen helfen dabei, konsistente Werte zu erreichen.</p>
-      <div class="product_grid">
-        
-            <div class="product_box">
-              <a class="product_link" href="href="https://www.amazon.de/dp/B074K9DZ6Y?tag=balu17051-21&utm_source=lesezeit&utm_medium=organic"" target="_blank" rel="nofollow sponsored">
-                <img class="product_image" src="" alt="Produkt B074K9DZ6Y" loading="lazy">
-                <div class="product_info">
-                  <h3 class="product_title">Produkt B074K9DZ6Y</h3>
-                  <div class="product_meta">
-                    <span class="product_price"></span>
-                    <span class="product_rating"></span>
-                    <span class="product_reviews">( Bewertungen)</span>
-                  </div>
+    
+<header class="site-header" role="banner">
+    <div class="container">
+        <nav class="main-nav" aria-label="Hauptnavigation">
+            <a href="/" class="main-nav__logo" aria-label="Startseite">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+                <span class="main-nav__logo-text">andreasstehmann-links</span>
+            </a>
+
+            <button class="main-nav__toggle" aria-expanded="false" aria-controls="main-nav-menu" aria-label="Menü öffnen" type="button">
+                <span class="main-nav__toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div id="main-nav-menu" class="main-nav__menu">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
+                            Themenwelten
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="main-nav__dropdown" role="menu">
+                            <a href="/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
+                            <a href="/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
+                            <a href="/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
+                            <a href="/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
+                            <a href="/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
+                            <a href="/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
+                            <div class="main-nav__dropdown-divider"></div>
+                            <a href="/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
+                        </div>
+                    </li>
+
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
+                            Saisonales
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="main-nav__dropdown" role="menu">
+                            <a href="/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
+                            <a href="/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
+                            <a href="/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
+                            <a href="/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
+                            <div class="main-nav__dropdown-divider"></div>
+                            <a href="/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
+                        </div>
+                    </li>
+
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
+                            Geschenke & Checklisten
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="main-nav__dropdown" role="menu">
+                            <a href="/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
+                            <a href="/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
+                        </div>
+                    </li>
+
+                    <li class="main-nav__item">
+                        <a href="/ratgeber/" class="main-nav__link">Ratgeber</a>
+                    </li>
+                </ul>
+
+                <div class="main-nav__actions">
+                    <a href="/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
+                    <a href="/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                        <span class="visually-hidden">Suchen</span>
+                    </a>
                 </div>
-              </a>
             </div>
-            <div class="product_box">
-              <a class="product_link" href="href="https://www.amazon.de/dp/B0DJH254WZ?tag=balu17051-21&utm_source=lesezeit&utm_medium=organic"" target="_blank" rel="nofollow sponsored">
-                <img class="product_image" src="" alt="Produkt B0DJH254WZ" loading="lazy">
-                <div class="product_info">
-                  <h3 class="product_title">Produkt B0DJH254WZ</h3>
-                  <div class="product_meta">
-                    <span class="product_price"></span>
-                    <span class="product_rating"></span>
-                    <span class="product_reviews">( Bewertungen)</span>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <div class="product_box">
-              <a class="product_link" href="href="https://www.amazon.de/dp/B0DRC1RXTZ?tag=balu17051-21&utm_source=lesezeit&utm_medium=organic"" target="_blank" rel="nofollow sponsored">
-                <img class="product_image" src="" alt="Produkt B0DRC1RXTZ" loading="lazy">
-                <div class="product_info">
-                  <h3 class="product_title">Produkt B0DRC1RXTZ</h3>
-                  <div class="product_meta">
-                    <span class="product_price"></span>
-                    <span class="product_rating"></span>
-                    <span class="product_reviews">( Bewertungen)</span>
-                  </div>
-                </div>
-              </a>
-            </div>
-            <div class="product_box">
-              <a class="product_link" href="href="https://www.amazon.de/dp/B0DCDL55JY?tag=balu17051-21&utm_source=lesezeit&utm_medium=organic"" target="_blank" rel="nofollow sponsored">
-                <img class="product_image" src="" alt="Produkt B0DCDL55JY" loading="lazy">
-                <div class="product_info">
-                  <h3 class="product_title">Produkt B0DCDL55JY</h3>
-                  <div class="product_meta">
-                    <span class="product_price"></span>
-                    <span class="product_rating"></span>
-                    <span class="product_reviews">( Bewertungen)</span>
-                  </div>
-                </div>
-              </a>
-            </div>
-      </div>
-      <h2>H"ublicher lesezeit-Fragen</h2>
-      <div class="faq_list">
-        
-        <div class="faq">
-          <h3>Noch eine Antwort</h3>
-          <p>Ja, lesezeit ist auch fuer Experimente geeignet. Selbst Profis nutzen lesezeit regelm"asig.</p>
-        </div>
-      </div>
-      <h2>Fazit zu lesezeit</h2>
-      <p>Insgesamt sind lesezeit vielseitige Komplemente, die Ihre lesezeit bereichern. Die lesezeit Ans"atze unterstützen Ihre Expertise und Ihre lesezeit.</p>
+        </nav>
     </div>
-    <p class="affiliate-disclosure" style="margin-top:18px;padding:10px 14px;background:#f6f7f9;border-radius:8px;font-size:0.82em;color:#555;border-left:3px solid #c9a227;">Als Amazon-Partner verdiene ich an qualifizierten Kaeufen. Die Preise und die Verfuegbarkeit werden taeglich ueber die Amazon Product Advertising API aktualisiert.</p>
-    <footer>
-      <p>&copy; 2026 Andreas Stehmann. Lesezeit - fuer Lesezeit.</p>
-      <p class="address">Andreas Stehmann &middot; Kontakt &middot; Datenschutz</p>
-    </footer>
-  </div>
-<script>document.addEventListener('click',function(e){try{var a=e.target.closest('a[href*="amazon."]');if(a){gtag('event','outbound_click',{link_domain:'amazon',asin:(a.href.match(/\/dp\/([A-Z0-9]{10})/)||[])[1]||''});}}catch(_){}},true);</script>
+</header>
+    
+<header class="page-header">
+    <div class="container">
+        
+<nav class="breadcrumb" aria-label="Brotkrumennavigation">
+    <ol class="breadcrumb__list">
+        <li class="breadcrumb__item"><a href="/" class="breadcrumb__link">Startseite</a></li><li class="breadcrumb__item"><a href="/ratgeber/" class="breadcrumb__link">Ratgeber</a></li><li class="breadcrumb__item breadcrumb__item--current" aria-current="page">Lesezeit</li>
+    </ol>
+</nav>
+        <h1 class="page-header__title">Lesezeit</h1>
+        <p class="page-header__subtitle">Ein umfassender Ratgeber.</p>
+    </div>
+</header>
+    <main class="guide-main">
+        <article class="guide-article">
+            <header class="guide-article__header">
+                <div class="guide-article__meta">
+                    <span class="guide-article__category">Ratgeber</span>
+                    <span class="guide-article__read-time">10 Min. Lesezeit</span>
+                    <time class="guide-article__date" datetime="2024">Aktualisiert: 2024</time>
+                </div>
+                <h1 class="guide-article__title">Lesezeit</h1>
+                <p class="guide-article__excerpt">Ein umfassender Ratgeber.</p>
+                <div class="guide-article__author">Von Andreas Stehmann</div>
+            </header>
+
+            
+
+            <div class="guide-article__layout">
+                <div class="guide-article__content">
+                    <h2 class="guide-content__heading">Tebery 1Paar Edelstahl Man Buchstützen, rutschfest, dekorative Buchstützen für Zuhause, Büro, Bibliothek, Schu</h2><p class="guide-content__paragraph"></p><p class="guide-content__paragraph"><strong>Warum wir es empfehlen:</strong> </p>
+<h2 class="guide-content__heading">Grupo Erik Der Herr Der Ringe Argonath Buchstütze Buchständer</h2><p class="guide-content__paragraph"></p><p class="guide-content__paragraph"><strong>Warum wir es empfehlen:</strong> </p>
+<h2 class="guide-content__heading">8 Stück Metall Schwarz Buchstütze, Bücherhalter mit Baummuster</h2><p class="guide-content__paragraph"></p><p class="guide-content__paragraph"><strong>Warum wir es empfehlen:</strong> </p>
+<h2 class="guide-content__heading">Schwenkbare Buchstütze kompatibel mit Habersack, Steurrichtlinien und -erlasse, AMBIBTION (Grau) (L)</h2><p class="guide-content__paragraph"></p><p class="guide-content__paragraph"><strong>Warum wir es empfehlen:</strong> </p>
+<h2 class="guide-content__heading">Buchstütze, Hiziwimi 8PCS Transparente Acryl Buchstützen mit rutschfesten Aufklebern, 4 Paare Bücherstütze für</h2><p class="guide-content__paragraph"></p><p class="guide-content__paragraph"><strong>Warum wir es empfehlen:</strong> </p>
+                </div>
+                
+            </div>
+
+            
+
+            <footer class="guide-article__footer">
+                <div class="guide-share" aria-label="Artikel teilen">
+                    <span class="guide-share__label">Teilen:</span>
+                    <a href="https://twitter.com/intent/tweet?text=Lesezeit&url=https://balu1705.github.io/andreasstehmann-links/ratgeber/lesezeit/" class="guide-share__link" target="_blank" rel="noopener" aria-label="Auf X teilen">X</a>
+                    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://balu1705.github.io/andreasstehmann-links/ratgeber/lesezeit/" class="guide-share__link" target="_blank" rel="noopener" aria-label="Auf LinkedIn teilen">LinkedIn</a>
+                    <a href="mailto:?subject=Lesezeit&body=https://balu1705.github.io/andreasstehmann-links/ratgeber/lesezeit/" class="guide-share__link" aria-label="Per E-Mail teilen">E-Mail</a>
+                </div>
+            </footer>
+        </article>
+    </main>
+    
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-column footer-column--brand">
+                <a href="/" class="footer-logo" aria-label="Startseite">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    <span>andreasstehmann-links</span>
+                </a>
+                <p class="footer-tagline">Gute Produkte. Ehrlich ausgewählt. Für deinen Alltag.</p>
+                <div class="footer-social" aria-label="Social Media">
+                    <a href="https://github.com/balu1705" class="footer-social__link" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <nav class="footer-column" aria-label="Navigation">
+                <h3 class="footer-column__title">Entdecken</h3>
+                <ul class="footer-links">
+                    <li><a href="/themen/">Themenwelten</a></li>
+                    <li><a href="/saison/">Saisonale Highlights</a></li>
+                    <li><a href="/geschenke/">Geschenkfinder</a></li>
+                    <li><a href="/checklisten/">Situative Checklisten</a></li>
+                    <li><a href="/ratgeber/">Kaufratgeber</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-column" aria-label="Service">
+                <h3 class="footer-column__title">Service</h3>
+                <ul class="footer-links">
+                    <li><a href="/ueber-uns/">Über uns</a></li>
+                    <li><a href="/kontakt/">Kontakt</a></li>
+                    <li><a href="/newsletter/">Newsletter</a></li>
+                    <li><a href="/faq/">Häufige Fragen</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-column" aria-label="Rechtliches">
+                <h3 class="footer-column__title">Rechtliches</h3>
+                <ul class="footer-links">
+                    <li><a href="/impressum/">Impressum</a></li>
+                    <li><a href="/datenschutz/">Datenschutz</a></li>
+                    <li><a href="/affiliate-hinweis/">Affiliate-Hinweis</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">&copy; 2024 Andreas Stehmann. Alle Rechte vorbehalten.</p>
+            <p class="footer-disclaimer">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Produktbilder von Amazon Product Advertising API.</p>
+        </div>
+    </div>
+</footer>
+    <script src="/assets/main.js"></script>
 </body>
 </html>

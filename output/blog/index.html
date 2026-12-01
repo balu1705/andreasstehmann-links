@@ -3,242 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog – Kaufberatungen, Tests & Vergleiche | Andreas Stehmann Links</title>
-    <meta name="description" content="Unsere Experten-Ratgeber zu den besten Produkten in allen Kategorien. Ehrliche Tests, echte Vergleiche, klare Empfehlungen.">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/blog/">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="de_DE">
-    <meta property="og:site_name" content="Andreas Stehmann Links">
-    <meta property="og:title" content="Blog – Kaufberatungen, Tests & Vergleiche">
-    <meta property="og:description" content="Unsere Experten-Ratgeber zu den besten Produkten in allen Kategorien.">
-    <meta property="og:url" content="https://balu1705.github.io/andreasstehmann-links/blog/">
-    <meta name="twitter:card" content="summary_large_image">
+    <title>Blog & Ratgeber | andreasstehmann-links</title>
     <link rel="stylesheet" href="/assets/style.css">
-    
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://balu1705.github.io/andreasstehmann-links/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://balu1705.github.io/andreasstehmann-links/blog/"}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Blog – Kaufberatungen, Tests & Vergleiche", "description": "Unsere Experten-Ratgeber zu den besten Produkten in allen Kategorien. Ehrliche Tests, echte Vergleiche, klare Empfehlungen.", "url": "https://balu1705.github.io/andrastehmann-links/blog/"}</script>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YPCSF9BFH2"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-YPCSF9BFH2');
-    </script>
 </head>
 <body>
-    <header class="site-header">
-        <div class="container">
-            <a href="/" class="logo"><span class="logo-icon">🔗</span><span class="logo-text">Andreas Stehmann Links</span></a>
-            <nav class="main-nav" aria-label="Hauptnavigation">
-                <a href="/">Startseite</a>
-                <a href="/blog/">Blog</a>
-                <a href="/deals/">Deals</a>
-                <a href="/ueber-uns/">Über uns</a>
-            </nav>
-        </div>
-    </header>
     
-    <main class="site-main">
-        <div class="container">
-            <nav class="breadcrumb" aria-label="Breadcrumb">
-                <a href="/">Startseite</a> <span class="sep">/</span>
-                <span aria-current="page">Blog</span>
-            </nav>
-            
-            <header class="page-header">
-                <h1>Blog – Kaufberatungen, Tests & Vergleiche</h1>
-                <p class="page-lead">Unsere Experten-Ratgeber helfen dir, die besten Produkte zu finden. Ehrlich getestet, transparent verglichen, klar empfohlen.</p>
-            </header>
-            
-            <div class="blog-index-grid">
-                
-        <article class="blog-index-card">
-            <a href="/blog/weihnachten-advent/" class="card-link">
-                <div class="card-badge">55 Produkte</div>
-                <h3>Weihnachten & Advent</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für weihnachten & advent.</p>
+<header class="site-header" role="banner">
+    <div class="container">
+        <nav class="main-nav" aria-label="Hauptnavigation">
+            <a href="/" class="main-nav__logo" aria-label="Startseite">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+                <span class="main-nav__logo-text">andreasstehmann-links</span>
             </a>
-        </article>
 
-        <article class="blog-index-card">
-            <a href="/blog/diy/" class="card-link">
-                <div class="card-badge">24 Produkte</div>
-                <h3>DIY & Heimwerken</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für diy & heimwerken.</p>
-            </a>
-        </article>
+            <button class="main-nav__toggle" aria-expanded="false" aria-controls="main-nav-menu" aria-label="Menü öffnen" type="button">
+                <span class="main-nav__toggle-icon" aria-hidden="true"></span>
+            </button>
 
-        <article class="blog-index-card">
-            <a href="/blog/beauty-pflege/" class="card-link">
-                <div class="card-badge">23 Produkte</div>
-                <h3>Beauty & Pflege</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für beauty & pflege.</p>
-            </a>
-        </article>
+            <div id="main-nav-menu" class="main-nav__menu">
+                <ul class="main-nav__list">
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
+                            Themenwelten
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="main-nav__dropdown" role="menu">
+                            <a href="/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
+                            <a href="/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
+                            <a href="/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
+                            <a href="/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
+                            <a href="/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
+                            <a href="/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
+                            <div class="main-nav__dropdown-divider"></div>
+                            <a href="/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
+                        </div>
+                    </li>
 
-        <article class="blog-index-card">
-            <a href="/blog/smart-home/" class="card-link">
-                <div class="card-badge">23 Produkte</div>
-                <h3>Smart Home</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für smart home.</p>
-            </a>
-        </article>
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
+                            Saisonales
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="main-nav__dropdown" role="menu">
+                            <a href="/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
+                            <a href="/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
+                            <a href="/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
+                            <a href="/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
+                            <div class="main-nav__dropdown-divider"></div>
+                            <a href="/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
+                        </div>
+                    </li>
 
-        <article class="blog-index-card">
-            <a href="/blog/backen-kochen/" class="card-link">
-                <div class="card-badge">20 Produkte</div>
-                <h3>Backen & Kochen</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für backen & kochen.</p>
-            </a>
-        </article>
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
+                            Geschenke & Checklisten
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"/>
+                            </svg>
+                        </button>
+                        <div class="main-nav__dropdown" role="menu">
+                            <a href="/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
+                            <a href="/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
+                        </div>
+                    </li>
 
-        <article class="blog-index-card">
-            <a href="/blog/buecher-frauen-ue25/" class="card-link">
-                <div class="card-badge">20 Produkte</div>
-                <h3>Bücher für Frauen 25+</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für bücher für frauen 25+.</p>
-            </a>
-        </article>
+                    <li class="main-nav__item">
+                        <a href="/ratgeber/" class="main-nav__link">Ratgeber</a>
+                    </li>
+                </ul>
 
-        <article class="blog-index-card">
-            <a href="/blog/finanztools/" class="card-link">
-                <div class="card-badge">20 Produkte</div>
-                <h3>Finanz Tools</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für finanz tools.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/haushaltshelfer/" class="card-link">
-                <div class="card-badge">20 Produkte</div>
-                <h3>Haushaltshelfer</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für haushaltshelfer.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/online-marketing/" class="card-link">
-                <div class="card-badge">20 Produkte</div>
-                <h3>Online Marketing</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für online marketing.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/produktivitaet/" class="card-link">
-                <div class="card-badge">20 Produkte</div>
-                <h3>Produktivität</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für produktivität.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/wellness/" class="card-link">
-                <div class="card-badge">19 Produkte</div>
-                <h3>Wellness</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für wellness.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/wohnen-deko/" class="card-link">
-                <div class="card-badge">16 Produkte</div>
-                <h3>Wohnen & Deko</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für wohnen & deko.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/haare-styling/" class="card-link">
-                <div class="card-badge">15 Produkte</div>
-                <h3>Haare & Styling</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für haare & styling.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/handy-zubehoer/" class="card-link">
-                <div class="card-badge">15 Produkte</div>
-                <h3>Handy Zubehör</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für handy zubehör.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/kuechenorganisation/" class="card-link">
-                <div class="card-badge">15 Produkte</div>
-                <h3>Küchenorganisation</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für küchenorganisation.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/parfum-herren/" class="card-link">
-                <div class="card-badge">15 Produkte</div>
-                <h3>Parfum Herren</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für parfum herren.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/schlafen-wohlfuehlzimmer/" class="card-link">
-                <div class="card-badge">15 Produkte</div>
-                <h3>Schlafen & Wohlfühlzimmer</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für schlafen & wohlfühlzimmer.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/haustier-damen/" class="card-link">
-                <div class="card-badge">14 Produkte</div>
-                <h3>Haustier (Damen)</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für haustier (damen).</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/lego/" class="card-link">
-                <div class="card-badge">14 Produkte</div>
-                <h3>LEGO</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für lego.</p>
-            </a>
-        </article>
-
-        <article class="blog-index-card">
-            <a href="/blog/parfum-damen/" class="card-link">
-                <div class="card-badge">14 Produkte</div>
-                <h3>Parfum Damen</h3>
-                <p>Top-Produkte, Tests & Kaufberatung für parfum damen.</p>
-            </a>
-        </article>
-
+                <div class="main-nav__actions">
+                    <a href="/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
+                    <a href="/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="M21 21l-4.35-4.35"/>
+                        </svg>
+                        <span class="visually-hidden">Suchen</span>
+                    </a>
+                </div>
             </div>
-            
-            <section class="cta-section">
-                <h2>Nicht fündig geworden?</h2>
-                <p>Stöbere in allen <a href="/">Nischenkategorien</a> oder nutze die Suche auf der Startseite.</p>
-                <a href="/" class="btn btn-primary">Zur Startseite</a>
-            </section>
-        </div>
+        </nav>
+    </div>
+</header>
+    
+<header class="page-header">
+    <div class="container">
+        
+<nav class="breadcrumb" aria-label="Brotkrumennavigation">
+    <ol class="breadcrumb__list">
+        <li class="breadcrumb__item breadcrumb__item--current" aria-current="page">Startseite</li>
+    </ol>
+</nav>
+        <h1 class="page-header__title">Blog & Ratgeber</h1>
+        <p class="page-header__subtitle">Unsere Kaufberatungen und Produkttests</p>
+    </div>
+</header>
+    <main>
+        <section class="guides-overview">
+            <div class="container">
+                <header class="section-header">
+                    <h2>Unsere Ratgeber</h2>
+                </header>
+                <div class="guides-grid"><article class="guide-card"><div class="guide-content"><span class="guide-category">Baby Kindersicherheit</span><h3><a href="/blog/baby-kindersicherheit/">Baby Kindersicherheit</a></h3><a href="/blog/baby-kindersicherheit/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Babywelt</span><h3><a href="/blog/babywelt/">Babywelt</a></h3><a href="/blog/babywelt/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Backen & Kochen</span><h3><a href="/blog/backen-kochen/">Backen & Kochen</a></h3><a href="/blog/backen-kochen/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Bad Deko</span><h3><a href="/blog/bad-deko/">Bad Deko</a></h3><a href="/blog/bad-deko/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Bad Organisation</span><h3><a href="/blog/bad-organisation/">Bad Organisation</a></h3><a href="/blog/bad-organisation/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Balkon & Garten</span><h3><a href="/blog/balkon-garten/">Balkon & Garten</a></h3><a href="/blog/balkon-garten/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Balkon Möbel & Lounge</span><h3><a href="/blog/balkon-moebel-lounge/">Balkon Möbel & Lounge</a></h3><a href="/blog/balkon-moebel-lounge/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Beauty & Pflege</span><h3><a href="/blog/beauty-pflege/">Beauty & Pflege</a></h3><a href="/blog/beauty-pflege/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Bestseller</span><h3><a href="/blog/bestseller/">Bestseller</a></h3><a href="/blog/bestseller/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Bücher für Frauen 25+</span><h3><a href="/blog/buecher-frauen-ue25/">Bücher für Frauen 25+</a></h3><a href="/blog/buecher-frauen-ue25/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Cocktail Abend</span><h3><a href="/blog/cocktail-abend/">Cocktail Abend</a></h3><a href="/blog/cocktail-abend/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">DIY & Heimwerken</span><h3><a href="/blog/diy/">DIY & Heimwerken</a></h3><a href="/blog/diy/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Duftkerzen</span><h3><a href="/blog/duftkerzen/">Duftkerzen</a></h3><a href="/blog/duftkerzen/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Esstisch & Gäste</span><h3><a href="/blog/esstisch-gaeste/">Esstisch & Gäste</a></h3><a href="/blog/esstisch-gaeste/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Finanz Tools</span><h3><a href="/blog/finanztools/">Finanz Tools</a></h3><a href="/blog/finanztools/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Fitness Apps</span><h3><a href="/blog/fitness-apps/">Fitness Apps</a></h3><a href="/blog/fitness-apps/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Fitness Homegym</span><h3><a href="/blog/fitness-homegym/">Fitness Homegym</a></h3><a href="/blog/fitness-homegym/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Fitness & Sport</span><h3><a href="/blog/fitness-sport/">Fitness & Sport</a></h3><a href="/blog/fitness-sport/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Fitness Übung Zuhause</span><h3><a href="/blog/fitness-uebung-zuhause/">Fitness Übung Zuhause</a></h3><a href="/blog/fitness-uebung-zuhause/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article><article class="guide-card"><div class="guide-content"><span class="guide-category">Flur Ordnung Stauraum</span><h3><a href="/blog/flur-ordnung-stauraum/">Flur Ordnung Stauraum</a></h3><a href="/blog/flur-ordnung-stauraum/" class="guide-cta">Zum Ratgeber &rarr;</a></div></article></div>
+            </div>
+        </section>
     </main>
     
-    <footer class="site-footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div><h4>Andreas Stehmann Links</h4><p>Die besten Produkte finden – ohne stundenlanges Suchen.</p></div>
-                <nav><h4>Navigation</h4><ul><li><a href="/">Startseite</a></li><li><a href="/blog/">Blog</a></li><li><a href="/ueber-uns/">Über uns</a></li><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></nav>
-                <nav><h4>Rechtliches</h4><ul><li><a href="/affiliate-hinweis/">Affiliate-Hinweis</a></li><li><a href="/cookie-einstellungen/">Cookie-Einstellungen</a></li></ul></nav>
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-column footer-column--brand">
+                <a href="/" class="footer-logo" aria-label="Startseite">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    <span>andreasstehmann-links</span>
+                </a>
+                <p class="footer-tagline">Gute Produkte. Ehrlich ausgewählt. Für deinen Alltag.</p>
+                <div class="footer-social" aria-label="Social Media">
+                    <a href="https://github.com/balu1705" class="footer-social__link" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                </div>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2025 Andreas Stehmann Links. Alle Rechte vorbehalten.</p>
-                <p>* Affiliate-Links: Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>
-            </div>
+
+            <nav class="footer-column" aria-label="Navigation">
+                <h3 class="footer-column__title">Entdecken</h3>
+                <ul class="footer-links">
+                    <li><a href="/themen/">Themenwelten</a></li>
+                    <li><a href="/saison/">Saisonale Highlights</a></li>
+                    <li><a href="/geschenke/">Geschenkfinder</a></li>
+                    <li><a href="/checklisten/">Situative Checklisten</a></li>
+                    <li><a href="/ratgeber/">Kaufratgeber</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-column" aria-label="Service">
+                <h3 class="footer-column__title">Service</h3>
+                <ul class="footer-links">
+                    <li><a href="/ueber-uns/">Über uns</a></li>
+                    <li><a href="/kontakt/">Kontakt</a></li>
+                    <li><a href="/newsletter/">Newsletter</a></li>
+                    <li><a href="/faq/">Häufige Fragen</a></li>
+                </ul>
+            </nav>
+
+            <nav class="footer-column" aria-label="Rechtliches">
+                <h3 class="footer-column__title">Rechtliches</h3>
+                <ul class="footer-links">
+                    <li><a href="/impressum/">Impressum</a></li>
+                    <li><a href="/datenschutz/">Datenschutz</a></li>
+                    <li><a href="/affiliate-hinweis/">Affiliate-Hinweis</a></li>
+                </ul>
+            </nav>
         </div>
-    </footer>
-    
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">&copy; 2024 Andreas Stehmann. Alle Rechte vorbehalten.</p>
+            <p class="footer-disclaimer">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Produktbilder von Amazon Product Advertising API.</p>
+        </div>
+    </div>
+</footer>
     <script src="/assets/main.js"></script>
 </body>
 </html>
