@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suchen - Produktsuche</title>
+    <meta name="description" content="Suchen - Produktsuche - Übersicht">
+    <link rel="canonical" href="https://andreasstehmann.github.io/andreasstehmann-links/">
+    <meta name="robots" content="index, follow">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1d1d1f; background: #f5f5f7; padding: 20px; }
+        .container { max-width: 1000px; margin: 0 auto; background: white; border-radius: 16px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+        h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 8px; color: #1d1d1f; }
+        .subtitle { color: #86868b; margin-bottom: 32px; font-size: 1.1rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+        .card { background: #fafafa; border: 1px solid #e5e5e7; border-radius: 12px; padding: 20px; transition: all 0.2s; text-decoration: none; color: inherit; }
+        .card:hover { background: #f0f0f2; border-color: #d1d1d6; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        .card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 4px; }
+        .card .count { color: #86868b; font-size: 0.85rem; }
+        .section { margin-top: 40px; }
+        .section h2 { font-size: 1.3rem; font-weight: 600; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid #e5e5e7; }
+        .nav { display: flex; gap: 16px; margin-bottom: 32px; flex-wrap: wrap; }
+        .nav a { padding: 10px 20px; background: #f0f0f2; border-radius: 8px; text-decoration: none; color: #1d1d1f; font-weight: 500; transition: all 0.2s; }
+        .nav a:hover { background: #e5e5e7; }
+        .nav a.active { background: #0071e3; color: white; }
+    </style>
+    
+<script>
+document.getElementById('searchInput').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter' && this.value.trim()) {
+        window.location.href = '/themen/?q=' + encodeURIComponent(this.value.trim());
+    }
+});
+</script>
+
+</head>
+<body>
+    <div class="container">
+        
+    <nav class="nav">
+        <a href="/">Startseite</a>
+        <a href="/themen/">Themen</a>
+        <a href="/kategorie/">Kategorien</a>
+        <a href="/saison/">Saison</a>
+        <a href="/checklisten/">Checklisten</a>
+        <a href="/suchen/" class="active">Suchen</a>
+        <a href="/faq/">FAQ</a>
+        <a href="/kaufberatungen/">Kaufberatungen</a>
+    </nav>
+    <h1>Suchen</h1>
+    <p class="subtitle">Produkte finden und vergleichen</p>
+    
+    <div class="section">
+        <h2>Produktsuche</h2>
+        <div style="margin-bottom: 24px;">
+            <input type="text" id="searchInput" placeholder="Produkt suchen..." style="width: 100%; padding: 12px 16px; font-size: 1rem; border: 1px solid #d1d1d6; border-radius: 8px; outline: none;">
+        </div>
+        <p style="color: #86868b;">Tipp: Nutzen Sie die <a href="/themen/">Themen-Übersicht</a> oder <a href="/kategorie/">Kategorien</a> zum Stöbern.</p>
+    </div>
+
+    </div>
+</body>
+</html>
