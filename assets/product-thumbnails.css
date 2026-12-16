@@ -1,5 +1,3 @@
-.product-thumb, .product-image-link { display:flex; align-items:center; justify-content:center; height:128px; padding:10px; background:#f5f2eb; }
-.product-thumb img, .product-image-link img { display:block; width:120px; height:100px; object-fit:contain; }
 
 .category-topics { padding: 1.5rem 0 0; color: #202a27; }
 .category-topics .container { max-width: 1120px; margin: auto; padding: 0 1rem; }
