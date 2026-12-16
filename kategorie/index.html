@@ -1,79 +1,117 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kategorien - Übersicht</title>
-    <meta name="description" content="Kategorien - Alle Produktkategorien im Überblick">
-    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/kategorie/">
-    <meta name="robots" content="index, follow">
-    <style>
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1d1d1f; background: #f5f5f7; padding: 20px; }
-        .container { max-width: 1000px; margin: 0 auto; background: white; border-radius: 16px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
-        h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 8px; color: #1d1d1f; }
-        .subtitle { color: #86868b; margin-bottom: 32px; font-size: 1.1rem; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-        .card { background: #fafafa; border: 1px solid #e5e5e7; border-radius: 12px; padding: 20px; transition: all 0.2s; text-decoration: none; color: inherit; }
-        .card:hover { background: #f0f0f2; border-color: #d1d1d6; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
-        .card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 4px; }
-        .card .count { color: #86868b; font-size: 0.85rem; }
-        .section { margin-top: 40px; }
-        .section h2 { font-size: 1.3rem; font-weight: 600; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid #e5e5e7; }
-        .nav { display: flex; gap: 16px; margin-bottom: 32px; flex-wrap: wrap; }
-        .nav a { padding: 10px 20px; background: #f0f0f2; border-radius: 8px; text-decoration: none; color: #1d1d1f; font-weight: 500; transition: all 0.2s; }
-        .nav a:hover { background: #e5e5e7; }
-        .nav a.active { background: #0071e3; color: white; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alle 7 Themen-Kategorien auf einen Blick: Baby & Familie, Beauty & Pflege, Fitness & Sport, Küche & Kochen, Lifestyle & Mehr, Technik & Gaming, Wohnen & Haushalt.">
+  <title>Kategorien – andreasstehmann.de</title>
+  <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Georgia&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <nav class="nav">
-            <a href="/andreasstehmann-links/">Startseite</a>
-            <a href="/andreasstehmann-links/themen/">Themen</a>
-            <a href="/andreasstehmann-links/kategorie/" class="active">Kategorien</a>
-            <a href="/andreasstehmann-links/saison/">Saison</a>
-            <a href="/andreasstehmann-links/checklisten/">Checklisten</a>
-            <a href="/andreasstehmann-links/suchen/">Suchen</a>
-            <a href="/andreasstehmann-links/faq/">FAQ</a>
-            <a href="/andreasstehmann-links/kaufberatungen/">Kaufberatungen</a>
-        </nav>
-        <h1>Kategorien</h1>
-        <p class="subtitle">Alle Produktkategorien im Überblick</p>
-        
-        <div class="section">
-            <h2>Alle Kategorien</h2>
-            <div class="grid">
-            <a class="card" href="/andreasstehmann-links/kategorie/baby-familie/">
-                <h3>Baby & Familie</h3>
-                <span class="count">Kategorie</span>
-            </a>
-            <a class="card" href="/andreasstehmann-links/kategorie/beauty-pflege/">
-                <h3>Beauty & Pflege</h3>
-                <span class="count">Kategorie</span>
-            </a>
-            <a class="card" href="/andreasstehmann-links/kategorie/fitness-sport/">
-                <h3>Fitness & Sport</h3>
-                <span class="count">Kategorie</span>
-            </a>
-            <a class="card" href="/andreasstehmann-links/kategorie/kueche-kochen/">
-                <h3>Küche & Kochen</h3>
-                <span class="count">Kategorie</span>
-            </a>
-            <a class="card" href="/andreasstehmann-links/kategorie/lifestyle-mehr/">
-                <h3>Lifestyle & Mehr</h3>
-                <span class="count">Kategorie</span>
-            </a>
-            <a class="card" href="/andreasstehmann-links/kategorie/technik-gaming/">
-                <h3>Technik & Gaming</h3>
-                <span class="count">Kategorie</span>
-            </a>
-            <a class="card" href="/andreasstehmann-links/kategorie/wohnen-haushalt/">
-                <h3>Wohnen & Haushalt</h3>
-                <span class="count">Kategorie</span>
-            </a>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/andreasstehmann-links/" class="site-logo" aria-label="andreasstehmann.de – Startseite">
+        <span class="logo-text">andreasstehmann.de</span>
+      </a>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="/andreasstehmann-links/kategorie/">Kategorien</a></li>
+          <li><a href="/andreasstehmann-links/kaufberatung/">Kaufberatung</a></li>
+          <li><a href="/andreasstehmann-links/ueber-mich/">Über mich</a></li>
+          <li><a href="/andreasstehmann-links/kontakt/">Kontakt</a></li>
+        </ul>
+      </nav>
     </div>
-</div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/andreasstehmann-links/">Startseite</a></li>
+          <li aria-current="page">Kategorien</li>
+        </ol>
+      </nav>
+      
+      <section class="category-hero" aria-labelledby="overview-title">
+        <h1 id="overview-title">Alle Kategorien</h1>
+        <p class="lead">Sieben Themenwelten, kuratierte Empfehlungen & direkte Navigation zu deinen Interessen.</p>
+      </section>
+
+      <section class="categories-overview" aria-labelledby="cats-title">
+        <h2 id="cats-title">Themenwelten entdecken</h2>
+        <div class="category-grid">
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/baby-familie/">Baby & Familie</a></h3>
+            <p>Alles für die Kleinsten und ihre Eltern: Von Babyphone über Wickelkommoden bis zum passenden Kinderwagen – hier findest …</p>
+            <a href="/andreasstehmann-links/kategorie/baby-familie/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/beauty-pflege/">Beauty & Pflege</a></h3>
+            <p>Pflege, die wirkt: Entdecke unsere Favoriten für Haut, Haar & Duft – von Drogerie-Klassikern bis High-End-Pflege mit nac…</p>
+            <a href="/andreasstehmann-links/kategorie/beauty-pflege/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/fitness-sport/">Fitness & Sport</a></h3>
+            <p>Dein Training, deine Ziele: Equipment für Home-Gym, Lauf-Ausstattung & Wearables – damit du dranbleibst und Fortschritte…</p>
+            <a href="/andreasstehmann-links/kategorie/fitness-sport/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/kueche-kochen/">Küche & Kochen</a></h3>
+            <p>Kochen wird zum Vergnügen: Clevere Gadgets, leistungsstarke Maschinen & Organisation – für Gerichte, die gelingen und be…</p>
+            <a href="/andreasstehmann-links/kategorie/kueche-kochen/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/lifestyle-mehr/">Lifestyle & Mehr</a></h3>
+            <p>Das Leben genießen: Inspiration für Geschenke, Deko, Hobbys & Alltag – kuratiert für Menschen, die das Besondere suchen.…</p>
+            <a href="/andreasstehmann-links/kategorie/lifestyle-mehr/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/technik-gaming/">Technik & Gaming</a></h3>
+            <p>Technik, die mitgeht: Monitore, Smart-Home, Gaming-Gear & Mobile-Zubehör – Leistung & Komfort für digitale Lebenswelten.…</p>
+            <a href="/andreasstehmann-links/kategorie/technik-gaming/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+          <article class="category-card">
+            <h3><a href="/andreasstehmann-links/kategorie/wohnen-haushalt/">Wohnen & Haushalt</a></h3>
+            <p>Zuhause gestalten & organisieren: Möbel, Deko, Ordnungssysteme & Haushaltshelfer – für Räume, die funktionieren & gefall…</p>
+            <a href="/andreasstehmann-links/kategorie/wohnen-haushalt/" class="btn btn-outline">Zur Kategorie →</a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="/andreasstehmann-links/">Startseite</a></li>
+          <li><a href="/andreasstehmann-links/kategorie/">Alle Kategorien</a></li>
+          <li><a href="/andreasstehmann-links/kaufberatung/">Kaufberatung</a></li>
+          <li><a href="/andreasstehmann-links/ueber-mich/">Über mich</a></li>
+          <li><a href="/andreasstehmann-links/kontakt/">Kontakt</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Rechtliches</h3>
+        <ul>
+          <li><a href="/andreasstehmann-links/impressum/">Impressum</a></li>
+          <li><a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></li>
+          <li><a href="/andreasstehmann-links/agb/">AGB</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Transparenz</h3>
+        <p>Mit * gekennzeichnete Links sind Affiliate-Links. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. Dir entstehen keine Mehrkosten.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2025 andreasstehmann.de – Alle Rechte vorbehalten.</p>
+    </div>
+  </footer>
 </body>
 </html>
