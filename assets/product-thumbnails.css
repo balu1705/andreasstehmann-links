@@ -1,0 +1,2 @@
+.product-thumb, .product-image-link { display:flex; align-items:center; justify-content:center; height:128px; padding:10px; background:#f5f2eb; }
+.product-thumb img, .product-image-link img { display:block; width:120px; height:100px; object-fit:contain; }
