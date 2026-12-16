@@ -2118,6 +2118,83 @@ strong, b { font-weight: var(--font-semibold); }
 .delay-5 { animation-delay: 500ms; }
 .delay-6 { animation-delay: 600ms; }
 
+/* ==========================================================================
+   KAUFBERATUNG CALLOUT
+   ========================================================================== */
+.kaufberatung-callout {
+  padding: var(--space-10) 0 var(--space-12);
+  background: var(--color-bg-subtle);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.kaufberatung-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-8);
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.kaufberatung-icon {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-3xl);
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  border-radius: var(--radius-lg);
+}
+
+.kaufberatung-content {
+  flex: 1;
+}
+
+.kaufberatung-content h2 {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-2);
+  color: var(--color-text);
+}
+
+.kaufberatung-content p {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.kaufberatung-content .btn {
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 640px) {
+  .kaufberatung-card {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--space-6);
+  }
+  
+  .kaufberatung-icon {
+    width: 56px;
+    height: 56px;
+    font-size: var(--text-2xl);
+  }
+  
+  .kaufberatung-content h2 {
+    font-size: var(--text-xl);
+  }
+}
+
 /* Print */
 @media print {
   .site-header, .site-footer, .cookie-banner, .btn, .newsletter-section { display: none !important; }
