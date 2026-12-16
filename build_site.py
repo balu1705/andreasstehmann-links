@@ -76,20 +76,20 @@ CATEGORY_DISPLAY = {
 
 # Slug mapping for URLs - using /kategorie/ prefix to avoid conflicts with niche slugs
 CATEGORY_SLUGS = {
-    "Wohnen & Haushalt": "kategorie/wohnen-haushalt",
-    "Küche & Kochen": "kategorie/kueche-kochen",
-    "Beauty & Pflege": "kategorie/beauty-pflege",
-    "Baby & Familie": "kategorie/baby-familie",
-    "Fitness & Sport": "kategorie/fitness-sport",
-    "Technik & Gaming": "kategorie/technik-gaming",
-    "Lifestyle & Mehr": "kategorie/lifestyle-mehr"
+    "Wohnen & Haushalt": "themen/kategorie/wohnen-haushalt",
+    "Küche & Kochen": "themen/kategorie/kueche-kochen",
+    "Beauty & Pflege": "themen/kategorie/beauty-pflege",
+    "Baby & Familie": "themen/kategorie/baby-familie",
+    "Fitness & Sport": "themen/kategorie/fitness-sport",
+    "Technik & Gaming": "themen/kategorie/technik-gaming",
+    "Lifestyle & Mehr": "themen/kategorie/lifestyle-mehr"
 }
 
 # Category intro content for SEO - unique buying guides per category
 CATEGORY_INTRO = {
     "Wohnen & Haushalt": {
         "title": "Wohnen & Haushalt: Alles für dein Zuhause",
-        "intro": "Ob Einrichtung, Organisation oder smarte Helfer – in dieser Kategorie findest du kuratierte Empfehlungen für jeden Raum. Wir haben hunderte Produkte getestet und die besten in über 40 Unterkategorien für dich zusammengestellt: von Bad-Organisation über Balkon-Möbel bis hin zu Saugroboter-Bestsellern.",
+        "intro": "Ob Einrichtung, Organisation oder smarte Helfer – in dieser Kategorie findest du kuratierte Empfehlungen für jeden Raum. Von Bad-Organisation über Balkon-Möbel bis hin zu Saugroboter-Bestsellern.",
         "criteria": [
             "Qualität & Langlebigkeit – Produkte, die den Alltag über Jahre meistern",
             "Preis-Leistung – Maximale Funktion für fairen Preis",
@@ -101,7 +101,7 @@ CATEGORY_INTRO = {
     },
     "Küche & Kochen": {
         "title": "Küche & Kochen: Ausrüstung für Genießer",
-        "intro": "Vom morgendlichen Kaffee bis zum Sonntagsbraten – die richtige Küchenausstattung macht den Unterschied. Wir decken 9 Unterkategorien ab: Kaffeevollautomaten, Heißluftfritteusen, Küchenmaschinen, Backzubehör, Tischkultur und mehr. Alle Produkte sind auf Alltagstauglichkeit und Geschmack geprüft.",
+        "intro": "Vom morgendlichen Kaffee bis zum Sonntagsbraten – die richtige Küchenausstattung macht den Unterschied. Kaffeevollautomaten, Heißluftfritteusen, Küchenmaschinen, Backzubehör, Tischkultur und mehr.",
         "criteria": [
             "Geschmacksergebnis – Ob Kaffee, Braten oder Brot: Ergebnis zählt",
             "Bedienkomfort – Intuitiv, schnell zu reinigen, wenig Vorwissen nötig",
@@ -113,7 +113,7 @@ CATEGORY_INTRO = {
     },
     "Beauty & Pflege": {
         "title": "Beauty & Pflege: Wohlfühlen von Kopf bis Fuß",
-        "intro": "Hautpflege, Haare, Duft, Wellness – wir kuratieren die besten Produkte für deine tägliche Routine. 13 Unterkategorien von Parfum über Hairstyling bis Massagegeräte. Fokus auf verträgliche Inhaltsstoffe, echte Ergebnisse und faire Preise – keine teuren Marketing-Produkte ohne Substanz.",
+        "intro": "Hautpflege, Haare, Duft, Wellness – wir kuratieren die besten Produkte für deine tägliche Routine. Parfum, Hairstyling, Massagegeräte und mehr. Fokus auf verträgliche Inhaltsstoffe, echte Ergebnisse und faire Preise.",
         "criteria": [
             "Inhaltsstoffe – Keine bedenklichen Stoffe (Parabene, Mikroplastik, etc.)",
             "Hautverträglichkeit – Auch für empfindliche Haut geeignet",
@@ -125,7 +125,7 @@ CATEGORY_INTRO = {
     },
     "Baby & Familie": {
         "title": "Baby & Familie: Sicher & praktisch durch den Alltag",
-        "intro": "Eltern wissen: Qualität und Sicherheit stehen an erster Stelle. Wir listen 7 Unterkategorien – Kindersicherheit, Babywelt, Geschenke, LEGO, Mädchenzimmer & mehr. Alle Produkte sind auf Schadstofffreiheit, Normenkonformität (GS, CE) und Eltern-Feedback geprüft.",
+        "intro": "Eltern wissen: Qualität und Sicherheit stehen an erster Stelle. Kindersicherheit, Babywelt, Geschenke, LEGO, Mädchenzimmer und mehr. Fokus auf Schadstofffreiheit, Normenkonformität (GS, CE) und Eltern-Feedback.",
         "criteria": [
             "Sicherheit – GS/CE-geprüft, schadstofffrei, keine Kleinteile",
             "Altersgerechtigkeit – Klare Altersempfehlung, entwicklungsfördernd",
@@ -137,7 +137,7 @@ CATEGORY_INTRO = {
     },
     "Fitness & Sport": {
         "title": "Fitness & Sport: Training, das funktioniert",
-        "intro": "Egal ob Homegym, Laufausrüstung, Yoga oder Outdoor-Abenteuer – wir haben 10 Unterkategorien mit Equipment, das hält, was es verspricht. Fokus: Platzsparend, vielseitig, motivierend. Keine Geräte, die nach 2 Wochen als Kleiderständer enden.",
+        "intro": "Egal ob Homegym, Laufausrüstung, Yoga oder Outdoor-Abenteuer – Equipment, das hält, was es verspricht. Fokus: Platzsparend, vielseitig, motivierend. Keine Geräte, die nach 2 Wochen als Kleiderständer enden.",
         "criteria": [
             "Vielseitigkeit – Mehrere Übungen / Muskelgruppen pro Gerät",
             "Platzbedarf – Klappbar, verstaut, wandmontierbar",
@@ -149,7 +149,7 @@ CATEGORY_INTRO = {
     },
     "Technik & Gaming": {
         "title": "Technik & Gaming: Smarte Geräte für Zuhause & Spiel",
-        "intro": "Gaming-Monitore, Smart Home, Handy-Zubehör, Kameras – 7 Unterkategorien für Technik-Enthusiasten. Wir filtern Marketing-Hype raus und zeigen dir Produkte mit echter Performance: 144 Hz+ Monitore, Matter-kompatibles Smart Home, Kamera-Zubehör, das Profis nutzen.",
+        "intro": "Gaming-Monitore, Smart Home, Handy-Zubehör, Kameras – für Technik-Enthusiasten. Wir filtern Marketing-Hype raus und zeigen dir Produkte mit echter Performance: 144 Hz+ Monitore, Matter-kompatibles Smart Home, Kamera-Zubehör, das Profis nutzen.",
         "criteria": [
             "Performance – Messbare Specs (Hz, Lumen, Watt, Mbit/s), keine Marketing-Begriffe",
             "Kompatibilität – Offene Standards (Matter, USB-C, HDMI 2.1)",
@@ -938,7 +938,7 @@ def generate_topic_world_card(topic: dict) -> str:
 
     image_html = f'''
     <div class="topic-card__image-wrapper">
-        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__image-link">
+        <a href="/andreasstehmann-links/{slug}/" class="topic-card__image-link">
             <img src="{hi_res_url}" alt="{name}" class="topic-card__image" loading="lazy" width="400" height="300">
             <span class="topic-card__overlay">
                 <span class="topic-card__cta">Mehr entdecken →</span>
@@ -951,14 +951,14 @@ def generate_topic_world_card(topic: dict) -> str:
     {image_html}
     <div class="topic-card__content">
         <h3 class="topic-card__title">
-            <a href="/andreasstehmann-links/themen/{slug}/">{name}</a>
+            <a href="/andreasstehmann-links/{slug}/">{name}</a>
         </h3>
         <p class="topic-card__description">{description}</p>
         <div class="topic-card__meta">
             <span class="topic-card__count">{niche_count} Kategorien</span>
             <span class="topic-card__count">{product_count} Produkte</span>
         </div>
-        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
+        <a href="/andreasstehmann-links/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
 </article>'''
 
@@ -1045,7 +1045,7 @@ def generate_trust_section() -> str:
                     </svg>
                 </div>
                 <h3 class="trust-card__title">Sorgfältige Auswahl</h3>
-                <p class="trust-card__text">Jedes Produkt wird vor der Empfehlung auf Qualität, Nutzerbewertungen und Preis-Leistung geprüft. Wir empfehlen nur, wovon wir überzeugt sind.</p>
+                <p class="trust-card__text">Jedes Produkt wird vor der Empfehlung auf Qualität, Nutzerbewertungen und Preis-Leistung bewertet. Wir empfehlen nur, wovon wir überzeugt sind.</p>
             </article>
 
             <article class="trust-card">
@@ -1097,48 +1097,23 @@ def generate_trust_section() -> str:
 
 
 def generate_newsletter_section(context: str = "homepage") -> str:
-    """Generate the newsletter signup section."""
-    lead_magnets = {
-        "homepage": {
-            "title": "Nie wieder Fehlkäufe",
-            "description": "Wöchentliche Empfehlungen, die wirklich passen. Kein Spam, nur kuratierte Qualität.",
-            "cta": "Kostenlos abonnieren"
-        },
-        "guides": {
-            "title": "Die besten Kaufratgeber",
-            "description": "Erhalte neue Ratgeber direkt ins Postfach – bevor sie alle lesen.",
-            "cta": "Ratgeber gratis erhalten"
-        },
-        "seasonal": {
-            "title": "Saisonale Highlights verpassen?",
-            "description": "Frühling, Sommer, Herbst, Weihnachten – die besten Produkte zur richtigen Zeit.",
-            "cta": "Saison-Updates erhalten"
-        }
-    }
-
-    lm = lead_magnets.get(context, lead_magnets["homepage"])
-
-    return f'''
-<section class="newsletter-section newsletter-section--{context}" aria-labelledby="newsletter-title">
+    """Generate the newsletter signup section - replaced with link to Ratgeber."""
+    return '''
+<section class="newsletter-section newsletter-section--homepage" aria-labelledby="newsletter-title">
     <div class="container">
         <div class="newsletter-card">
             <div class="newsletter-card__icon" aria-hidden="true">
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                    <rect x="2" y="4" width="20" height="16" rx="2"/>
-                    <path d="M22 6L12 13L2 6"/>
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                    <path d="M8 10H16"/>
+                    <path d="M8 14H16"/>
+                    <path d="M8 18H10"/>
                 </svg>
             </div>
-            <h2 id="newsletter-title" class="newsletter-card__title">{lm["title"]}</h2>
-            <p class="newsletter-card__description">{lm["description"]}</p>
-            <form class="newsletter-form" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
-                <div class="newsletter-form__field">
-                    <label for="newsletter-email" class="visually-hidden">E-Mail-Adresse</label>
-                    <input type="email" id="newsletter-email" name="email" class="newsletter-form__input" placeholder="deine@email.de" required autocomplete="email" aria-describedby="newsletter-privacy">
-                </div>
-                <button type="submit" class="btn btn--primary btn--large newsletter-form__submit">{lm["cta"]}</button>
-                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></p>
-            </form>
-            <p class="newsletter-card__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen.</p>
+            <h2 id="newsletter-title" class="newsletter-card__title">Unsere Kaufratgeber</h2>
+            <p class="newsletter-card__description">Tiefe Einblicke, Vergleiche und Entscheidungshilfen für jede Kategorie. Kostenlos lesen – keine Anmeldung nötig.</p>
+            <a href="/andreasstehmann-links/ratgeber/" class="btn btn--primary btn--large">Alle Ratgeber ansehen →</a>
         </div>
     </div>
 </section>'''
@@ -1235,12 +1210,12 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/andreasstehmann-links/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
-                            <a href="/andreasstehmann-links/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
-                            <a href="/andreasstehmann-links/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
-                            <a href="/andreasstehmann-links/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
-                            <a href="/andreasstehmann-links/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
-                            <a href="/andreasstehmann-links/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/wohnen-haushalt/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/kueche-kochen/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/technik-gaming/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/beauty-pflege/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/fitness-sport/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/lifestyle-mehr/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
                             <div class="main-nav__dropdown-divider"></div>
                             <a href="/andreasstehmann-links/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
                         </div>
@@ -1670,7 +1645,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
     breadcrumbs = [
         ('Startseite', '/'),
         ('Themenwelten', '/themen/'),
-        (name, f'/themen/{slug}/')
+        (name, f'/{slug}/')
     ]
 
     # Product cards
@@ -1732,7 +1707,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
-    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/themen/{slug}/">
+    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/{slug}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{name} | andreasstehmann-links">
     <meta property="og:description" content="{description[:160]}">
@@ -5349,7 +5324,7 @@ def generate_topic_world_card(topic: dict) -> str:
 
     image_html = f'''
     <div class="topic-card__image-wrapper">
-        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__image-link">
+        <a href="/andreasstehmann-links/{slug}/" class="topic-card__image-link">
             <img src="{hi_res_url}" alt="{name}" class="topic-card__image" loading="lazy" width="400" height="300">
             <span class="topic-card__overlay">
                 <span class="topic-card__cta">Mehr entdecken →</span>
@@ -5362,14 +5337,14 @@ def generate_topic_world_card(topic: dict) -> str:
     {image_html}
     <div class="topic-card__content">
         <h3 class="topic-card__title">
-            <a href="/andreasstehmann-links/themen/{slug}/">{name}</a>
+            <a href="/andreasstehmann-links/{slug}/">{name}</a>
         </h3>
         <p class="topic-card__description">{description}</p>
         <div class="topic-card__meta">
             <span class="topic-card__count">{niche_count} Kategorien</span>
             <span class="topic-card__count">{product_count} Produkte</span>
         </div>
-        <a href="/andreasstehmann-links/themen/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
+        <a href="/andreasstehmann-links/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
 </article>'''
 
@@ -5453,7 +5428,7 @@ def generate_trust_section() -> str:
                     </svg>
                 </div>
                 <h3 class="trust-card__title">Sorgfältige Auswahl</h3>
-                <p class="trust-card__text">Jedes Produkt wird vor der Empfehlung auf Qualität, Nutzerbewertungen und Preis-Leistung geprüft. Wir empfehlen nur, wovon wir überzeugt sind.</p>
+                <p class="trust-card__text">Jedes Produkt wird vor der Empfehlung auf Qualität, Nutzerbewertungen und Preis-Leistung bewertet. Wir empfehlen nur, wovon wir überzeugt sind.</p>
             </article>
 
             <article class="trust-card">
@@ -5504,51 +5479,28 @@ def generate_trust_section() -> str:
 </section>'''
 
 def generate_newsletter_section(context: str = "homepage") -> str:
-    """Generate the newsletter signup section."""
-    lead_magnets = {
-        "homepage": {
-            "title": "Nie wieder Fehlkäufe",
-            "description": "Wöchentliche Empfehlungen, die wirklich passen. Kein Spam, nur kuratierte Qualität.",
-            "cta": "Kostenlos abonnieren"
-        },
-        "guides": {
-            "title": "Die besten Kaufratgeber",
-            "description": "Erhalte neue Ratgeber direkt ins Postfach – bevor sie alle lesen.",
-            "cta": "Ratgeber gratis erhalten"
-        },
-        "seasonal": {
-            "title": "Saisonale Highlights verpassen?",
-            "description": "Frühling, Sommer, Herbst, Weihnachten – die besten Produkte zur richtigen Zeit.",
-            "cta": "Saison-Updates erhalten"
-        }
-    }
-
-    lm = lead_magnets.get(context, lead_magnets["homepage"])
-
-    return f'''
-<section class="newsletter-section newsletter-section--{context}" aria-labelledby="newsletter-title">
+    """Generate the newsletter signup section - replaced with link to Ratgeber."""
+    return """
+<section class="newsletter-section newsletter-section--homepage" aria-labelledby="newsletter-title">
     <div class="container">
         <div class="newsletter-card">
             <div class="newsletter-card__icon" aria-hidden="true">
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                    <rect x="2" y="4" width="20" height="16" rx="2"/>
-                    <path d="M22 6L12 13L2 6"/>
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                    <path d="M8 10H16"/>
+                    <path d="M8 14H16"/>
+                    <path d="M8 18H10"/>
                 </svg>
             </div>
-            <h2 id="newsletter-title" class="newsletter-card__title">{lm["title"]}</h2>
-            <p class="newsletter-card__description">{lm["description"]}</p>
-            <form class="newsletter-form" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
-                <div class="newsletter-form__field">
-                    <label for="newsletter-email" class="visually-hidden">E-Mail-Adresse</label>
-                    <input type="email" id="newsletter-email" name="email" class="newsletter-form__input" placeholder="deine@email.de" required autocomplete="email" aria-describedby="newsletter-privacy">
-                </div>
-                <button type="submit" class="btn btn--primary btn--large newsletter-form__submit">{lm["cta"]}</button>
-                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></p>
-            </form>
-            <p class="newsletter-card__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen.</p>
+            <h2 id="newsletter-title" class="newsletter-card__title">Unsere Kaufratgeber</h2>
+            <p class="newsletter-card__description">Tiefe Einblicke, Vergleiche und Entscheidungshilfen für jede Kategorie. Kostenlos lesen - keine Anmeldung nötig.</p>
+            <a href="/andreasstehmann-links/ratgeber/" class="btn btn--primary btn--large">Alle Ratgeber ansehen →</a>
         </div>
     </div>
-</section>'''
+</section>
+"""
+
 
 def generate_footer() -> str:
     """Generate the site footer."""
@@ -5640,12 +5592,12 @@ def generate_navigation() -> str:
                             </svg>
                         </button>
                         <div class="main-nav__dropdown" role="menu">
-                            <a href="/andreasstehmann-links/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
-                            <a href="/andreasstehmann-links/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
-                            <a href="/andreasstehmann-links/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
-                            <a href="/andreasstehmann-links/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
-                            <a href="/andreasstehmann-links/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
-                            <a href="/andreasstehmann-links/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/wohnen-haushalt/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/kueche-kochen/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/technik-gaming/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/beauty-pflege/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/fitness-sport/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
+                            <a href="/andreasstehmann-links/themen/kategorie/lifestyle-mehr/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
                             <div class="main-nav__dropdown-divider"></div>
                             <a href="/andreasstehmann-links/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
                         </div>
@@ -5731,7 +5683,6 @@ def generate_homepage_hero(featured_products: list = None) -> str:
                 <a href="/andreasstehmann-links/themen/" class="btn btn--primary btn--large hero__cta">Themenwelten entdecken</a>
                 <a href="/andreasstehmann-links/ratgeber/" class="btn btn--outline btn--large hero__cta">Kaufratgeber lesen</a>
             </div>
-            <p class="hero__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen. <a href="/andreasstehmann-links/newsletter/">Jetzt kostenlos abonnieren</a></p>
         </div>
     </div>
     <div class="hero__scroll" aria-hidden="true">
@@ -5999,55 +5950,79 @@ def generate_situational_list_card(situation: str, data: dict) -> str:
 </article>'''
 
 def generate_homepage_new(topics: list, seasonal_products: dict, featured_products: list) -> str:
-    """Generate the complete new homepage."""
-    hero = generate_homepage_hero(featured_products)
-    topic_worlds = generate_homepage_topic_worlds(topics[:6])  # Limit to 6
-    seasonal_teaser = generate_homepage_seasonal_teaser(['fruehling', 'sommer', 'herbst', 'weihnachten'])
-    featured = generate_homepage_featured_products(featured_products)
-    trust = generate_trust_section()
-    newsletter = generate_newsletter_section("homepage")
-    footer = generate_footer()
-    nav = generate_navigation()
-
-    return f'''<!DOCTYPE html>
+    """Generate the complete new homepage using the approved preview design."""
+    # Approved preview design from preview/website-homepage-redesign.html
+    # Contains: inline CSS, correct /themen/kategorie/... links, no product cards, no newsletter form
+    return '''<!doctype html>
 <html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Gute Produkte. Ehrlich ausgewählt. Für deinen Alltag. Entdecke handverlesene Empfehlungen für Wohnen, Küche, Technik, Beauty, Fitness und mehr.">
-    <title>andreasstehmann-links | Gute Produkte. Ehrlich ausgewählt.</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
-    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="andreasstehmann-links | Gute Produkte. Ehrlich ausgewählt.">
-    <meta property="og:description" content="Handverlesene Produktempfehlungen für Wohnen, Küche, Technik, Beauty, Fitness und mehr. Keine Werbung, nur ehrliche Auswahl.">
-    <meta property="og:image" content="https://balu1705.github.io/andreasstehmann-links/assets/og-homepage.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <script type="application/ld+json">{{
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "andreasstehmann-links",
-        "url": "https://balu1705.github.io/andreasstehmann-links/",
-        "description": "Gute Produkte. Ehrlich ausgewählt. Für deinen Alltag."
-    }}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ausgewählte Empfehlungen für Zuhause und Alltag. Klar sortiert, transparent gekennzeichnet.">
+  <title>Andreas Stehmann – Empfehlungen für Zuhause & Alltag</title>
+  <style>
+    :root{color-scheme:light;--paper:#f5f2eb;--surface:#fffdf8;--ink:#202a27;--muted:#66716b;--green:#234d40;--green-dark:#16392f;--sage:#dfe8df;--clay:#bd7659;--line:#e4ded2;--serif:Georgia,'Times New Roman',serif;--sans:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--wide:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--clay);outline-offset:4px;border-radius:4px}.wrap{width:min(var(--wide),calc(100% - 48px));margin-inline:auto}
+    .notice{background:var(--green-dark);color:#f7f5ef;font-size:.82rem}.notice .wrap{min-height:38px;display:flex;align-items:center;justify-content:center;text-align:center}.notice a{text-decoration:underline;text-underline-offset:3px}
+    header{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(32,42,39,.08)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-size:.94rem;font-weight:650;letter-spacing:.015em}.brand-mark{width:37px;height:37px;border-radius:50% 50% 50% 8px;display:grid;place-items:center;background:var(--green);color:white;font-family:var(--serif);font-size:1.2rem}.nav-links{display:flex;align-items:center;gap:28px;font-size:.9rem;color:#495650}.nav-links a:hover{color:var(--green)}.nav-cta{padding:10px 17px;border-radius:999px;background:var(--green);color:white;font-weight:600}.nav-cta:hover{background:var(--green-dark)}
+    .hero{position:relative;overflow:hidden;padding:clamp(72px,10vw,128px) 0 96px;background:var(--surface)}.hero:after{content:"";position:absolute;width:570px;height:570px;right:-110px;top:-210px;border-radius:50%;background:radial-gradient(circle at 38% 40%,#e8ecdf 0 21%,#dce5d8 22% 43%,#f2eee5 44% 64%,transparent 65%);opacity:.88}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:64px}.eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 20px;color:var(--green);font-size:.77rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:1px;background:var(--clay)}h1,h2,h3,p{margin-top:0}.hero h1{max-width:680px;margin-bottom:22px;font:500 clamp(3rem,6.3vw,5.6rem)/.99 var(--serif);letter-spacing:-.045em}.hero h1 em{color:var(--green);font-weight:400}.hero-copy{max-width:580px;color:var(--muted);font-size:1.08rem;line-height:1.8}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 20px}.button{min-height:50px;display:inline-flex;align-items:center;justify-content:center;padding:0 22px;border-radius:999px;font-weight:650;font-size:.92rem;transition:transform .2s ease,background .2s ease}.button:hover{transform:translateY(-2px)}.button-primary{background:var(--green);color:#fff}.button-primary:hover{background:var(--green-dark)}.button-secondary{border:1px solid var(--line);background:var(--surface)}.microcopy{color:#7b837d;font-size:.82rem}.hero-art{position:relative;min-height:410px;display:grid;place-items:center}.art-card{position:relative;width:min(380px,100%);aspect-ratio:4/4.2;border-radius:48% 48% 22px 22px;background:linear-gradient(145deg,#dbe4d9,#eef0e7 56%,#d2ded3);overflow:hidden;box-shadow:0 28px 70px rgba(34,58,47,.13)}.art-card:before,.art-card:after{content:"";position:absolute;border:1px solid rgba(35,77,64,.25);border-radius:50%}.art-card:before{width:280px;height:280px;left:-42px;top:36px}.art-card:after{width:220px;height:220px;right:-36px;bottom:28px}.sun{position:absolute;width:110px;height:110px;right:58px;top:62px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f5e6b8 0 28%,#f0d58a 29% 55%,#e6b85c 56% 78%,#d89f3e 79%)}.leaf{position:absolute;width:160px;height:240px;left:85px;bottom:30px;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240"><path d="M80 0C35.8 0 0 35.8 0 80c0 44.2 80 160 80 160s80-115.8 80-160C160 35.8 124.2 0 80 0z" fill="%236b8e5e"/></svg>') center/contain no-repeat;opacity:.9}.art-label{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%);width:max-content;padding:16px 22px;border-radius:14px;background:#fff;box-shadow:0 8px 24px rgba(34,58,47,.12);text-align:center;font-size:.95rem;line-height:1.4;white-space:nowrap}.art-label span{display:block;font:600 1.1rem/1.2 var(--serif);color:var(--ink)}
+    .proof{padding:25px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#f1eee7}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.proof-item{display:flex;align-items:center;justify-content:center;gap:12px;text-align:left;color:#4b5751;font-size:.9rem}.proof-mark{width:28px;height:28px;display:grid;place-items:center;border:1px solid #bdc9bd;border-radius:50%;color:var(--green);font-size:.8rem}
+    section{padding:90px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px}.section-head h2{max-width:570px;margin-bottom:0;font:500 clamp(2.1rem,4vw,3.35rem)/1.08 var(--serif);letter-spacing:-.025em}.section-head p{max-width:410px;margin:0;color:var(--muted)}.topics{background:var(--paper)}.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.topic-card{min-height:230px;padding:25px 26px 23px;border:1px solid var(--line);border-radius:19px;background:var(--surface);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}.topic-card:hover{transform:translateY(-4px);border-color:#c8d1c6;box-shadow:0 16px 38px rgba(38,57,46,.08)}.topic-number{color:var(--clay);font-size:.72rem;font-weight:700;letter-spacing:.12em}.topic-card h3{margin:25px 0 8px;font:500 1.55rem/1.12 var(--serif)}.topic-card p{margin:0 0 24px;color:var(--muted);font-size:.91rem;line-height:1.65}.topic-link{margin-top:auto;color:var(--green);font-size:.87rem;font-weight:700}.topic-link span{margin-left:5px;transition:margin .2s}.topic-card:hover .topic-link span{margin-left:10px}
+    .guide{padding-top:16px}.guide-panel{display:grid;grid-template-columns:1fr .9fr;gap:40px;align-items:center;padding:clamp(30px,5vw,58px);border-radius:24px;background:var(--green);color:#f8f6f0}.guide-panel .eyebrow{color:#d8e2d5}.guide-panel h2{max-width:550px;margin:0 0 18px;font:500 clamp(2.15rem,4vw,3.4rem)/1.08 var(--serif);letter-spacing:-.03em}.guide-panel p{max-width:530px;margin-bottom:24px;color:#dce5dd}.guide-panel .button{background:#f6f2e9;color:var(--green-dark)}.guide-steps{display:grid;gap:12px}.guide-step{display:flex;gap:16px;align-items:center;padding:16px 18px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(255,255,255,.06);color:#f4f3ed}.guide-step b{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border-radius:50%;background:#d7e1d5;color:var(--green-dark);font-size:.76rem}.guide-step span{font-size:.89rem}
+    .transparency{padding-top:20px}.transparency-card{display:flex;gap:22px;align-items:flex-start;padding:25px 28px;border:1px solid var(--line);border-radius:17px;background:#fffaf2}.transparency-icon{flex:0 0 38px;width:38px;height:38px;display:grid;place-items:center;border-radius:50%;background:#f1e2d6;color:#81523c;font-family:var(--serif);font-size:1.2rem}.transparency-card h2{margin:1px 0 6px;font:600 1rem/1.3 var(--sans)}.transparency-card p{max-width:920px;margin:0;color:var(--muted);font-size:.9rem}.transparency-card a{text-decoration:underline;text-underline-offset:3px}
+    footer{padding:40px 0 28px;background:#ebe7de;border-top:1px solid var(--line)}.footer-top{display:flex;justify-content:space-between;align-items:center;gap:28px;padding-bottom:24px;border-bottom:1px solid #d9d3c7}.footer-name{font:500 1.35rem var(--serif)}.footer-links{display:flex;flex-wrap:wrap;gap:20px;color:#56615b;font-size:.85rem}.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:18px;color:#747b74;font-size:.76rem}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:38px}.hero-art{min-height:330px}.art-card{width:300px}.section-head{display:block}.section-head p{margin-top:12px}.topic-grid{grid-template-columns:repeat(2,1fr)}.guide-panel{grid-template-columns:1fr}.guide-steps{grid-template-columns:repeat(3,1fr)}.guide-step{align-items:flex-start;flex-direction:column}.nav-links{gap:17px}}
+    @media(max-width:600px){.wrap{width:min(var(--wide),calc(100% - 32px))}.notice .wrap{min-height:48px;font-size:.74rem;line-height:1.35}.nav{min-height:66px}.brand{font-size:.85rem}.brand-mark{width:33px;height:33px}.nav-links a:not(.nav-cta){display:none}.nav-cta{padding:9px 13px;font-size:.82rem}.hero{padding:64px 0 58px}.hero h1{font-size:clamp(2.75rem,13vw,4.2rem)}.hero-copy{font-size:1rem}.hero-art{min-height:270px}.art-card{width:245px}.sun{width:95px;height:95px;right:39px;top:45px}.leaf{width:130px;height:200px;left:71px}.art-label{bottom:0;padding:13px 15px;font-size:.9rem}section{padding:64px 0}.proof-grid{grid-template-columns:1fr;gap:14px}.proof-item{justify-content:flex-start}.topic-grid{grid-template-columns:1fr;gap:12px}.topic-card{min-height:190px;padding:21px}.topic-card h3{margin-top:18px}.guide{padding-top:0}.guide-panel{padding:28px 22px;border-radius:18px}.guide-steps{grid-template-columns:1fr}.guide-step{flex-direction:row;align-items:center}.transparency{padding-top:0}.transparency-card{padding:21px;gap:14px}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.footer-links{gap:12px 17px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-    {nav}
-    <main>
-        {hero}
-        {topic_worlds}
-        {seasonal_teaser}
-        {featured}
-        {trust}
-        {newsletter}
-    </main>
-    {footer}
-    <script src="/andreasstehmann-links/assets/main.js"></script>
+  <div class="notice"><div class="wrap">Transparenz-Hinweis: Diese Seite kann Affiliate-Links enthalten. <a href="/andreasstehmann-links/affiliate-hinweis/">Mehr erfahren</a></div></div>
+  <header>
+    <nav class="nav wrap" aria-label="Hauptnavigation">
+      <a class="brand" href="/andreasstehmann-links/" aria-label="Andreas Stehmann – Startseite"><span class="brand-mark" aria-hidden="true">A</span><span>Andreas Stehmann</span></a>
+      <div class="nav-links"><a href="#themen">Themen</a><a href="/andreasstehmann-links/ratgeber/">Ratgeber</a><a href="/andreasstehmann-links/ueber-uns/">Über mich</a><a class="nav-cta" href="#themen">Themen entdecken</a></div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-grid wrap">
+        <div>
+          <p class="eyebrow">Empfehlungen für Zuhause & Alltag</p>
+          <h1>Weniger suchen.<br><em>Passender auswählen.</em></h1>
+          <p class="hero-copy">Eine klare Sammlung hilfreicher Produkte und Ratgeber für die Dinge, die den Alltag zuhause leichter machen. Entdecke ein Thema und vergleiche in Ruhe, was zu dir passt.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#themen">Themen entdecken <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="/andreasstehmann-links/ratgeber/">Zu den Ratgebern</a></div>
+          <p class="microcopy">Übersichtlich sortiert. Kommerzielle Links werden kenntlich gemacht.</p>
+        </div>
+        <div class="hero-art" aria-label="Abstrakte Illustration aus Blatt und warmem Sonnenkreis" role="img"><div class="art-card"><span class="sun"></span><span class="leaf"></span></div><div class="art-label"><span>Andreas Stehmann</span>Gute Ideen für den Alltag</div></div>
+      </div>
+    </section>
+    <div class="proof"><div class="proof-grid wrap"><div class="proof-item"><span class="proof-mark" aria-hidden="true">01</span><span>Finde Themen statt endloser Listen</span></div><div class="proof-item"><span class="proof-mark" aria-hidden="true">02</span><span>Vergleiche vor deiner Entscheidung</span></div><div class="proof-item"><span class="proof-mark" aria-hidden="true">03</span><span>Affiliate-Links klar gekennzeichnet</span></div></div></div>
+    <section class="topics" id="themen">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Finde deinen Einstieg</p><h2>Themen, die in deinen Alltag passen.</h2></div><p>Wähle einen Bereich und starte dort, wo du gerade eine Idee oder eine Lösung suchst.</p></div>
+        <div class="topic-grid">
+          <a class="topic-card" href="/andreasstehmann-links/themen/kategorie/wohnen-haushalt/"><span class="topic-number">01 / ZUHAUSE</span><h3>Wohnen & Haushalt</h3><p>Einrichtung, Ordnung und nützliche Helfer für verschiedene Räume.</p><span class="topic-link">Themenwelt ansehen <span aria-hidden="true">→</span></span></a>
+          <a class="topic-card" href="/andreasstehmann-links/themen/kategorie/kueche-kochen/"><span class="topic-number">02 / KÜCHE</span><h3>Küche & Kochen</h3><p>Geräte und Zubehör rund ums Vorbereiten, Kochen und Genießen.</p><span class="topic-link">Themenwelt ansehen <span aria-hidden="true">→</span></span></a>
+          <a class="topic-card" href="/andreasstehmann-links/themen/kategorie/technik-gaming/"><span class="topic-number">03 / TECHNIK</span><h3>Technik & Gaming</h3><p>Alltagsgeräte, Zubehör und Technik für Zuhause und Freizeit.</p><span class="topic-link">Themenwelt ansehen <span aria-hidden="true">→</span></span></a>
+          <a class="topic-card" href="/andreasstehmann-links/themen/kategorie/beauty-pflege/"><span class="topic-number">04 / PFLEGE</span><h3>Beauty & Pflege</h3><p>Produkte für Pflege, Styling und persönliche Routinen.</p><span class="topic-link">Themenwelt ansehen <span aria-hidden="true">→</span></span></a>
+          <a class="topic-card" href="/andreasstehmann-links/themen/kategorie/baby-familie/"><span class="topic-number">05 / FAMILIE</span><h3>Baby & Familie</h3><p>Eine eigene Themenwelt für Familien, Alltag und Ausstattung.</p><span class="topic-link">Themenwelt ansehen <span aria-hidden="true">→</span></span></a>
+          <a class="topic-card" href="/andreasstehmann-links/themen/kategorie/fitness-sport/"><span class="topic-number">06 / BEWEGUNG</span><h3>Fitness & Sport</h3><p>Ausrüstung und Zubehör für Bewegung zuhause und draußen.</p><span class="topic-link">Themenwelt ansehen <span aria-hidden="true">→</span></span></a>
+        </div>
+      </div>
+    </section>
+    <section class="guide">
+      <div class="guide-panel wrap">
+        <div><p class="eyebrow">In drei Schritten</p><h2>Finde heraus, was wirklich zu deinem Bedarf passt.</h2><p>Starte mit einer Themenwelt, lies bei Bedarf einen Ratgeber und prüfe beim Anbieter die aktuellen Details, bevor du dich entscheidest.</p><a class="button" href="/andreasstehmann-links/ratgeber/">Ratgeber ansehen <span aria-hidden="true">↗</span></a></div>
+        <div class="guide-steps"><div class="guide-step"><b>1</b><span>Wähle das passende Thema.</span></div><div class="guide-step"><b>2</b><span>Vergleiche Funktionen und Anforderungen.</span></div><div class="guide-step"><b>3</b><span>Prüfe Preis und Verfügbarkeit beim Händler.</span></div></div>
+      </div>
+    </section>
+    <section class="transparency"><div class="transparency-card wrap"><span class="transparency-icon" aria-hidden="true">i</span><div><h2>So finanzieren sich Produktempfehlungen</h2><p>Einige Links auf dieser Website sind Affiliate-Links. Wenn du darüber etwas kaufst, kann ich eine Provision erhalten. Für dich wird der Einkauf dadurch nicht teurer. Einzelheiten stehen im <a href="/andreasstehmann-links/affiliate-hinweis/">Affiliate-Hinweis</a>.</p></div></div></section>
+  </main>
+  <footer><div class="wrap"><div class="footer-top"><a class="footer-name" href="/andreasstehmann-links/">Andreas Stehmann</a><nav class="footer-links" aria-label="Fußnavigation"><a href="/andreasstehmann-links/themen/">Themenwelten</a><a href="/andreasstehmann-links/ratgeber/">Ratgeber</a><a href="/andreasstehmann-links/ueber-uns/">Über mich</a><a href="/andreasstehmann-links/kontakt/">Kontakt</a><a href="/andreasstehmann-links/impressum/">Impressum</a><a href="/andreasstehmann-links/datenschutz/">Datenschutz</a><a href="/andreasstehmann-links/affiliate-hinweis/">Affiliate-Hinweis</a></nav></div><div class="footer-bottom"><span>Eine unabhängige Sammlung von Produktempfehlungen.</span><span>© 2026 Andreas Stehmann</span></div></div></footer>
 </body>
-</html>'''
+</html>
+'''
 
 def generate_niche_page_new(niche_data: dict, products: list, related_niches: list) -> str:
     """Generate a niche/category page with new design."""
@@ -6059,7 +6034,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
     breadcrumbs = [
         ('Startseite', '/'),
         ('Themenwelten', '/themen/'),
-        (name, f'/themen/{slug}/')
+        (name, f'/{slug}/')
     ]
 
     # Product cards
@@ -6121,7 +6096,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/andreasstehmann-links/assets/style.css">
-    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/themen/{slug}/">
+    <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/{slug}/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="{name} | andreasstehmann-links">
     <meta property="og:description" content="{description[:160]}">
@@ -6768,7 +6743,7 @@ def main():
     # Build topic world dicts with all required fields
     topics = []
     for cat_name, niches_in_cat in CATEGORIES.items():
-        slug = CATEGORY_SLUGS.get(cat_name, f"kategorie/{cat_name.lower().replace(' ', '-').replace('&', '')}")
+        slug = CATEGORY_SLUGS.get(cat_name, f"themen/kategorie/{cat_name.lower().replace(' ', '-').replace('&', '')}")
         
         # Count total products in this category
         product_count = 0
@@ -6828,7 +6803,7 @@ def main():
     # Generate category pages
     print("Generating category pages...")
     for cat_name, niches_in_cat in CATEGORIES.items():
-        slug = CATEGORY_SLUGS.get(cat_name, f"kategorie/{cat_name.lower().replace(' ', '-').replace('&', '')}")
+        slug = CATEGORY_SLUGS.get(cat_name, f"themen/kategorie/{cat_name.lower().replace(' ', '-').replace('&', '')}")
         cat_dir = output_path / slug
         cat_dir.mkdir(parents=True)
         cat_html = generate_category_page(cat_name, niches_in_cat, all_products)
@@ -6959,13 +6934,13 @@ def main():
                     <span class="hamburger" aria-hidden="true"></span>
                 </button>
                 <ul id="nav-menu" class="nav-menu" role="menubar">
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
                     <li role="none"><a href="/andreasstehmann-links/deals/" role="menuitem">Deals</a></li>
                     <li role="none"><a href="/andreasstehmann-links/ueber-uns/" role="menuitem">Ueber uns</a></li>
                     <li role="none"><a href="/andreasstehmann-links/impressum/" role="menuitem">Impressum</a></li>
@@ -7028,7 +7003,7 @@ def main():
 """
 
     for cat_name, niches_in_cat in CATEGORIES.items():
-        slug = CATEGORY_SLUGS.get(cat_name, f"kategorie/{cat_name.lower().replace(' ', '-').replace('&', '')}")
+        slug = CATEGORY_SLUGS.get(cat_name, f"themen/kategorie/{cat_name.lower().replace(' ', '-').replace('&', '')}")
         count = len(niches_in_cat)
         kaufberatungen += f"""
                     <article class="theme-world-card" role="listitem">
@@ -7151,13 +7126,13 @@ def main():
                     <span class="hamburger" aria-hidden="true"></span>
                 </button>
                 <ul id="nav-menu" class="nav-menu" role="menubar">
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
-                    <li role="none"><a href="/andreasstehmann-links/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/wohnen-haushalt/" role="menuitem">Wohnen & Haushalt</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/kueche-kochen/" role="menuitem">Kueche & Kochen</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/beauty-pflege/" role="menuitem">Beauty & Pflege</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/baby-familie/" role="menuitem">Baby & Familie</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/fitness-sport/" role="menuitem">Fitness & Sport</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/technik-gaming/" role="menuitem">Technik & Gaming</a></li>
+                    <li role="none"><a href="/andreasstehmann-links/themen/kategorie/lifestyle-mehr/" role="menuitem">Lifestyle & Mehr</a></li>
                     <li role="none"><a href="/andreasstehmann-links/deals/" role="menuitem">Deals</a></li>
                     <li role="none"><a href="/andreasstehmann-links/ueber-uns/" role="menuitem">Ueber uns</a></li>
                     <li role="none"><a href="/andreasstehmann-links/impressum/" role="menuitem">Impressum</a></li>
