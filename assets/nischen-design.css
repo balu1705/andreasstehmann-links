@@ -462,87 +462,108 @@ a:focus-visible { outline: 3px solid var(--clay); outline-offset: 4px; border-ra
 }
 
 /* ==========================================================================
-   MOBILE HEADER FIXES (≤520px) — Überschreibt style.css für Kategorie-Seiten
+   HEADER / NAV — Exakte Homepage-Werte (aus root index.html :root + inline CSS)
+   Überschreibt style.css für Kategorie-Seiten
    ========================================================================== */
 
-/* Header: flex-wrap für Mobile */
-.header-inner {
-  flex-wrap: wrap;
-  gap: var(--space-4);
+/* Header: sticky, backdrop, border — 1:1 wie Homepage */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(255, 253, 248, 0.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(32, 42, 39, 0.08);
 }
 
-/* Logo: Text immer sichtbar (style.css hat display:none bis 768px) */
-.site-logo {
+/* Nav Container: min-height, flex, space-between, gap — 1:1 wie Homepage .nav */
+.nav {
+  min-height: 76px;
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  flex-shrink: 0;
+  justify-content: space-between;
+  gap: 24px;
 }
 
-.site-logo .logo-text {
-  display: inline-block !important;
-  font-size: var(--text-lg);
-  font-weight: var(--font-semibold);
+/* Brand: "A · Andreas Stehmann" — 1:1 wie Homepage .brand */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 0.94rem;
+  font-weight: 650;
+  letter-spacing: 0.015em;
   color: var(--ink);
   text-decoration: none;
 }
 
-/* Nav: flex layout statt block */
-.main-nav {
-  flex: 1;
-  display: flex;
-  justify-content: flex-end;
-}
-
-.main-nav ul {
-  display: flex !important;
-  align-items: center;
-  gap: var(--space-2);
-  flex-wrap: wrap;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.main-nav li {
-  margin: 0;
-}
-
-.main-nav a {
-  display: block;
-  padding: var(--space-2) var(--space-3);
-  font-size: var(--text-sm);
-  font-weight: var(--font-medium);
-  color: var(--muted);
-  border-radius: var(--radius-md);
-  transition: all var(--transition-fast);
-  white-space: nowrap;
-  text-decoration: none;
-}
-
-.main-nav a:hover,
-.main-nav a[aria-current="page"] {
+.brand:hover {
   color: var(--green);
-  background: var(--sage);
+}
+
+/* Brand Mark: "A" Kreis — 1:1 wie Homepage .brand-mark */
+.brand-mark {
+  width: 37px;
+  height: 37px;
+  border-radius: 50% 50% 50% 8px;
+  display: grid;
+  place-items: center;
+  background: var(--green);
+  color: white;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+/* Nav Links Container — 1:1 wie Homepage .nav-links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 0.9rem;
+  color: #495650;
+}
+
+/* CTA Button "Kategorien" — 1:1 wie Homepage .nav-cta */
+.nav-cta {
+  padding: 10px 17px;
+  border-radius: 999px;
+  background: var(--green);
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background var(--transition-fast);
+}
+
+.nav-cta:hover {
+  background: var(--green-dark);
+  color: white;
+}
+
+/* Mobile ≤600px: Homepage bricht bei 600px um, nicht 520px */
+/* Nav-Links außer CTA ausblenden, CTA kleiner — 1:1 wie Homepage @media(max-width:600px) */
+@media (max-width: 600px) {
+  .nav {
+    min-height: 66px;
+  }
+  .brand {
+    font-size: 0.85rem;
+  }
+  .brand-mark {
+    width: 33px;
+    height: 33px;
+  }
+  .nav-links a:not(.nav-cta) {
+    display: none;
+  }
+  .nav-cta {
+    padding: 9px 13px;
+    font-size: 0.82rem;
+  }
 }
 
 /* Alte ASIN-Bild-Links in Topic-Sektionen ausblenden */
 .product-image-link {
   display: none !important;
-}
-
-/* Mobile ≤520px: Nav-Links ausblenden, nur CTA sichtbar (wie Homepage) */
-@media (max-width: 520px) {
-  .main-nav ul {
-    gap: var(--space-1);
-  }
-  
-  .main-nav a:not(.nav-cta) {
-    display: none;
-  }
-  
-  .main-nav .nav-cta {
-    padding: var(--space-2) var(--space-3);
-    font-size: var(--text-sm);
-  }
 }
