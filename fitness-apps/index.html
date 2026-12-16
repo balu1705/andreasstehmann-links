@@ -18,92 +18,18 @@
 </head>
 <body>
     
-<header class="site-header" role="banner">
-    <div class="container">
-        <nav class="main-nav" aria-label="Hauptnavigation">
-            <a href="/andreasstehmann-links/" class="main-nav__logo" aria-label="Startseite">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-                    <path d="M2 17l10 5 10-5"/>
-                    <path d="M2 12l10 5 10-5"/>
-                </svg>
-                <span class="main-nav__logo-text">andreasstehmann-links</span>
-            </a>
-
-            <button class="main-nav__toggle" aria-expanded="false" aria-controls="main-nav-menu" aria-label="Menü öffnen" type="button">
-                <span class="main-nav__toggle-icon" aria-hidden="true"></span>
-            </button>
-
-            <div id="main-nav-menu" class="main-nav__menu">
-                <ul class="main-nav__list">
-                    <li class="main-nav__item main-nav__item--has-dropdown">
-                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
-                            Themenwelten
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                <polyline points="6 9 12 15 18 9"/>
-                            </svg>
-                        </button>
-                        <div class="main-nav__dropdown" role="menu">
-                            <a href="/andreasstehmann-links/themen/wohnen/" class="main-nav__dropdown-link" role="menuitem">Wohnen & Einrichten</a>
-                            <a href="/andreasstehmann-links/themen/haushalt/" class="main-nav__dropdown-link" role="menuitem">Haushalt & Küche</a>
-                            <a href="/andreasstehmann-links/themen/technik/" class="main-nav__dropdown-link" role="menuitem">Technik & Gadgets</a>
-                            <a href="/andreasstehmann-links/themen/beauty/" class="main-nav__dropdown-link" role="menuitem">Beauty & Pflege</a>
-                            <a href="/andreasstehmann-links/themen/fitness/" class="main-nav__dropdown-link" role="menuitem">Fitness & Outdoor</a>
-                            <a href="/andreasstehmann-links/themen/lifestyle/" class="main-nav__dropdown-link" role="menuitem">Lifestyle & Mehr</a>
-                            <div class="main-nav__dropdown-divider"></div>
-                            <a href="/andreasstehmann-links/themen/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle Themenwelten anzeigen</a>
-                        </div>
-                    </li>
-
-                    <li class="main-nav__item main-nav__item--has-dropdown">
-                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
-                            Saisonales
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                <polyline points="6 9 12 15 18 9"/>
-                            </svg>
-                        </button>
-                        <div class="main-nav__dropdown" role="menu">
-                            <a href="/andreasstehmann-links/saison/fruehling/" class="main-nav__dropdown-link" role="menuitem">Frühling</a>
-                            <a href="/andreasstehmann-links/saison/sommer/" class="main-nav__dropdown-link" role="menuitem">Sommer</a>
-                            <a href="/andreasstehmann-links/saison/herbst/" class="main-nav__dropdown-link" role="menuitem">Herbst</a>
-                            <a href="/andreasstehmann-links/saison/weihnachten/" class="main-nav__dropdown-link" role="menuitem">Weihnachten</a>
-                            <div class="main-nav__dropdown-divider"></div>
-                            <a href="/andreasstehmann-links/saison/" class="main-nav__dropdown-link main-nav__dropdown-link--all" role="menuitem">Alle saisonalen Highlights</a>
-                        </div>
-                    </li>
-
-                    <li class="main-nav__item main-nav__item--has-dropdown">
-                        <button class="main-nav__link main-nav__link--dropdown" aria-expanded="false" aria-haspopup="true" type="button">
-                            Geschenke & Checklisten
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                <polyline points="6 9 12 15 18 9"/>
-                            </svg>
-                        </button>
-                        <div class="main-nav__dropdown" role="menu">
-                            <a href="/andreasstehmann-links/geschenke/" class="main-nav__dropdown-link" role="menuitem">Geschenkfinder</a>
-                            <a href="/andreasstehmann-links/checklisten/" class="main-nav__dropdown-link" role="menuitem">Situative Checklisten</a>
-                        </div>
-                    </li>
-
-                    <li class="main-nav__item">
-                        <a href="/andreasstehmann-links/ratgeber/" class="main-nav__link">Ratgeber</a>
-                    </li>
-                </ul>
-
-                <div class="main-nav__actions">
-                    <a href="/andreasstehmann-links/newsletter/" class="btn btn--outline btn--small main-nav__newsletter">Newsletter</a>
-                    <a href="/andreasstehmann-links/suchen/" class="btn btn--primary btn--small main-nav__search" aria-label="Suchen">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                            <circle cx="11" cy="11" r="8"/>
-                            <path d="M21 21l-4.35-4.35"/>
-                        </svg>
-                        <span class="visually-hidden">Suchen</span>
-                    </a>
-                </div>
-            </div>
-        </nav>
-    </div>
-</header>
+<header class="site-header">
+    <nav class="nav wrap" aria-label="Hauptnavigation">
+      <a class="brand" href="/andreasstehmann-links/" aria-label="Andreas Stehmann – Startseite">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Andreas Stehmann</span>
+      </a>
+      <div class="nav-links">
+        <a href="/andreasstehmann-links/kategorie/">Kategorien</a>
+        <a class="nav-cta" href="#products-title">Zu den Produkten</a>
+      </div>
+    </nav>
+  </header>
     
 <header class="page-header">
     <div class="container">
