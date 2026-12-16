@@ -1,44 +1,27 @@
-/* Nischen-Design-System – basiert auf root index.html */
+/* Nischen-Design-System – exakte Farben aus root index.html :root */
 :root {
-  --paper: #fdfbf7;
-  --surface: #fff;
-  --ink: #1f1d1b;
-  --muted: #6b645c;
-  --green: #5a7c5e;
-  --green-dark: #435e47;
-  --sage: #d6e4da;
-  --clay: #c9a98a;
-  --clay-dark: #b8966f;
-  --line: #e8e2da;
-  --focus: #5a7c5e;
-  --shadow-sm: 0 1px 2px rgba(31,29,27,.06);
-  --shadow-md: 0 4px 12px rgba(31,29,27,.08);
-  --shadow-lg: 0 12px 28px rgba(31,29,27,.1);
+  color-scheme: light;
+  --paper: #f5f2eb;
+  --surface: #fffdf8;
+  --ink: #202a27;
+  --muted: #66716b;
+  --green: #234d40;
+  --green-dark: #16392f;
+  --sage: #dfe8df;
+  --clay: #bd7659;
+  --clay-dark: #a66348;
+  --line: #e4ded2;
+  --focus: #234d40;
+  --shadow-sm: 0 1px 2px rgba(32,42,39,.06);
+  --shadow-md: 0 4px 12px rgba(32,42,39,.08);
+  --shadow-lg: 0 12px 28px rgba(32,42,39,.1);
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 16px;
   --serif: Georgia, "Times New Roman", serif;
-  --sans: "Inter", system-ui, -apple-system, sans-serif;
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --container: 1100px;
-  --header-h: 64px;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #1a1816;
-    --surface: #22201d;
-    --ink: #f5f2ee;
-    --muted: #a8a096;
-    --green: #7db983;
-    --green-dark: #9cd3a2;
-    --sage: #2d4a30;
-    --clay: #d4b896;
-    --clay-dark: #e8c9a8;
-    --line: #3a3530;
-    --shadow-sm: 0 1px 2px rgba(0,0,0,.3);
-    --shadow-md: 0 4px 12px rgba(0,0,0,.4);
-    --shadow-lg: 0 12px 28px rgba(0,0,0,.5);
-  }
+  --header-h: 76px;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -78,12 +61,9 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
   top: 0;
   z-index: 100;
   height: var(--header-h);
-  background: rgba(253,251,247,.85);
-  backdrop-filter: saturate(180%) blur(12px);
-  border-bottom: 1px solid var(--line);
-}
-@media (prefers-color-scheme: dark) {
-  .site-header { background: rgba(26,24,22,.85); }
+  background: rgba(255,253,248,.94);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(32,42,39,.08);
 }
 .header-inner {
   display: flex;
@@ -95,25 +75,41 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
   padding: 0 1.25rem;
 }
 .site-logo {
-  font-family: var(--serif);
-  font-size: 1.25rem;
-  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: .94rem;
+  font-weight: 650;
+  letter-spacing: .015em;
   color: var(--ink);
   text-decoration: none;
 }
-.site-logo:hover { color: var(--green-dark); text-decoration: none; }
-.site-nav { display: flex; gap: .5rem; }
+.site-logo:hover { color: var(--green); text-decoration: none; }
+.brand-mark {
+  width: 37px; height: 37px;
+  border-radius: 50% 50% 50% 8px;
+  display: grid; place-items: center;
+  background: var(--green); color: white;
+  font-family: var(--serif); font-size: 1.2rem;
+}
+.site-nav { display: flex; align-items: center; gap: 28px; }
 .nav-link {
   padding: .5rem .875rem;
-  font-size: .875rem;
-  font-weight: 500;
-  color: var(--muted);
+  font-size: .9rem;
+  color: #495650;
   border-radius: var(--radius-sm);
-  transition: background .15s, color .15s;
+  transition: color .15s;
 }
-.nav-link:hover { background: var(--sage); color: var(--green-dark); text-decoration: none; }
-.nav-link[aria-current="page"] { background: var(--green); color: var(--paper); }
-.nav-link[aria-current="page"]:hover { background: var(--green-dark); }
+.nav-link:hover { color: var(--green); text-decoration: none; }
+.nav-link[aria-current="page"] { color: var(--green); font-weight: 600; }
+.nav-cta {
+  padding: 10px 17px;
+  border-radius: 999px;
+  background: var(--green);
+  color: white;
+  font-weight: 600;
+}
+.nav-cta:hover { background: var(--green-dark); color: white; text-decoration: none; }
 
 /* Breadcrumbs */
 .breadcrumbs {
@@ -125,19 +121,19 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 }
 .breadcrumbs .container { display: flex; flex-wrap: wrap; gap: .25rem .5rem; align-items: center; }
 .breadcrumbs a { color: var(--muted); }
-.breadcrumbs a:hover { color: var(--green-dark); }
+.breadcrumbs a:hover { color: var(--green); }
 .breadcrumbs .sep { color: var(--line); }
 .breadcrumbs .current { color: var(--ink); font-weight: 500; }
 
 /* Hero / Intro */
 .niche-hero {
-  padding: 3rem 1.25rem 2rem;
+  padding: clamp(48px,8vw,80px) 1.25rem clamp(32px,5vw,48px);
   background: var(--surface);
   border-bottom: 1px solid var(--line);
 }
 .niche-hero .container { max-width: 800px; }
 .niche-hero h1 { margin-bottom: .5rem; }
-.niche-hero .intro { font-size: 1.1rem; color: var(--muted); max-width: 65ch; }
+.niche-hero .intro { font-size: 1.08rem; color: var(--muted); max-width: 65ch; line-height: 1.8; }
 
 /* Content */
 .main-content { padding: 2.5rem 1.25rem; }
@@ -145,6 +141,49 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 .section-header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
 .section-title { margin: 0; }
 .section-link { font-size: .9rem; font-weight: 500; }
+
+/* Selection Criteria */
+.selection-criteria {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+.selection-criteria h3 { margin-top: 0; }
+.selection-criteria ul { margin: .75rem 0 0; padding-left: 1.25rem; }
+.selection-criteria li { margin-bottom: .5rem; color: var(--muted); }
+.selection-criteria li::marker { color: var(--clay); }
+
+/* Search Link */
+.search-link-block {
+  text-align: center;
+  padding: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  margin-bottom: 2rem;
+}
+.search-link-block .search-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--paper);
+  background: var(--green);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: background .15s, transform .1s;
+}
+.search-link-block .search-link:hover {
+  background: var(--green-dark);
+  color: var(--paper);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+.search-link-block p { margin-top: 1rem; font-size: .875rem; color: var(--muted); }
 
 /* Product Grid */
 .product-grid {
@@ -244,17 +283,20 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
 
 /* Footer */
 .site-footer {
-  padding: 2.5rem 1.25rem;
-  background: var(--surface);
+  padding: 40px 1.25rem 28px;
+  background: #ebe7de;
   border-top: 1px solid var(--line);
-  color: var(--muted);
-  font-size: .875rem;
+  color: #56615b;
+  font-size: .85rem;
 }
 .footer-inner { max-width: var(--container); margin: 0 auto; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 1.5rem; }
-.footer-links a { color: var(--muted); }
-.footer-links a:hover { color: var(--green-dark); }
-.footer-copyright { color: var(--muted); }
+.footer-top { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding-bottom: 24px; border-bottom: 1px solid #d9d3c7; flex-wrap: wrap; }
+.footer-name { font: 500 1.35rem var(--serif); color: var(--ink); text-decoration: none; }
+.footer-name:hover { color: var(--green); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
+.footer-links a { color: #56615b; }
+.footer-links a:hover { color: var(--green); }
+.footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 18px; color: #747b74; font-size: .76rem; flex-wrap: wrap; }
 
 /* Utilities */
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
@@ -267,7 +309,3 @@ img { max-width: 100%; height: auto; display: block; border-radius: var(--radius
   z-index: 1000;
 }
 .skip-link:focus { top: 1.25rem; }
-
-/* Empty state */
-.empty-state { text-align: center; padding: 3rem; color: var(--muted); }
-.empty-state h3 { color: var(--ink); margin-bottom: .5rem; }
