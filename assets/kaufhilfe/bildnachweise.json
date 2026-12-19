@@ -48,5 +48,45 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_2nd_gen.jpg"
+  },
+  {
+    "name": "Bialetti Moka Mini Express",
+    "category": "kaffee-genuss",
+    "kind": "Espressokocher",
+    "image": "assets/kaufhilfe/bilder/bialetti-moka-mini.jpg",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bialetti_moka_mini_express_1_tazza_04.jpg"
+  },
+  {
+    "name": "Canon EOS 1000D",
+    "category": "fotos-kamera",
+    "kind": "Spiegelreflexkamera",
+    "image": "assets/kaufhilfe/bilder/canon-eos-1000d.jpg",
+    "author": "Indrajit Das",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canon_EOS_1000D_01.jpg"
+  },
+  {
+    "name": "Logitech M705",
+    "category": "home-office",
+    "kind": "Funkmaus",
+    "image": "assets/kaufhilfe/bilder/logitech-m705.jpg",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Mysz_komputerowa_Logitech_M705.jpg"
+  },
+  {
+    "name": "Logitech G903 Lightspeed",
+    "category": "technik-gaming",
+    "kind": "Gaming-Maus",
+    "image": "assets/kaufhilfe/bilder/logitech-g903.jpg",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Mysz_komputerowa_Logitech_G903_Lightspeed.jpg"
   }
 ]

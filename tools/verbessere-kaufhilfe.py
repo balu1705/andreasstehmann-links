@@ -153,11 +153,70 @@ def transform(path, root, photos, groups):
     s = s.replace('</head>', '<link rel="stylesheet" href="/andreasstehmann-links/assets/kaufhilfe/kaufhilfe.css?v=1">\n<script defer src="/andreasstehmann-links/assets/kaufhilfe/kaufhilfe.js?v=1"></script>\n</head>',1)
     path.write_text('\n'.join(line.rstrip() for line in s.split('\n')),encoding='utf-8')
     return True
-def improve_categories(root):
+def refine_choices(root):
+    # Offensichtlich themenfremde Altdaten aus besonders betroffenen Listen entfernen.
+    rules={
+      'pflanzen': (r'pflanzkasten|blumenkasten|blumentopf|pflanzgefäß|pflanzgefaess|hochbeet|pflanzenerde', 8),
+      'wellness': (r'massage|wellness|sauna|badezusatz|aroma|entspann', 10),
+      'wellness-massage-bestseller': (r'massage|shiatsu', 8),
+      'saugroboter-bestseller': (r'saugroboter|roomba|deebot', 6),
+      'lego': (r'^lego\b', 8),
+    }
+    pool=[]
+    for p in root.glob('*/index.html'):
+        text=p.read_text(encoding='utf-8')
+        if 'kaufhilfe-guide' in text: pool.extend(ARTICLE.findall(text))
+    for slug,(pattern,limit) in rules.items():
+        path=root/slug/'index.html'
+        if not path.is_file(): continue
+        s=path.read_text(encoding='utf-8')
+        if 'data-auswahl-geprueft="1"' in s or 'id="product-grid"' not in s: continue
+        own=ARTICLE.findall(s)
+        if not own: continue
+        selected=[]; seen=set()
+        for c in own+pool:
+            name=title_of(c); asin=re.search(r'data-asin="([^"]+)"',c)
+            if not asin or asin[1] in seen or not re.search(pattern,name,re.I): continue
+            if re.search(r'kompatibel mit lego',name,re.I) and slug=='lego': continue
+            seen.add(asin[1]);selected.append(c)
+            if len(selected)>=limit: break
+        if not selected: continue
+        done=False
+        def sub(m):
+            nonlocal done
+            if done:return ''
+            done=True;return '\n'.join(selected)
+        s=ARTICLE.sub(sub,s)
+        s=s.replace('id="product-grid"','id="product-grid" data-auswahl-geprueft="1"',1)
+        s=re.sub(r'(<p class="section-subtitle">)\d+ Produktideen',lambda m:m[1]+str(len(selected))+' Produktideen',s,count=1)
+        items=[]
+        for c in selected:
+            a=re.search(r'<a\b[^>]*href="([^"]+)"',c)
+            if a: items.append({'@type':'ListItem','position':len(items)+1,'name':title_of(c),'url':html.unescape(a[1])})
+        def schema(m):
+            data=json.loads(m[1]);data['itemListElement']=items
+            data.pop('numberOfItems',None)
+            return '<script type="application/ld+json">'+json.dumps(data,ensure_ascii=False).replace('<','\\u003c')+'</script>'
+        s=re.sub(r'<script type="application/ld\+json">(.*?)</script>',schema,s,count=1,flags=re.S)
+        if slug=='pflanzen':
+            s=s.replace('Orientierung und Produktideen zu Pflanzen.','Pflanzgefäße und Hochbeete für die Begrünung entdecken.')
+        path.write_text(s,encoding='utf-8')
+
+def sync_photos(root, photos):
+    for slug in {p['category'] for p in photos}:
+        path = root / slug / 'index.html'
+        if not path.is_file(): continue
+        s = path.read_text(encoding='utf-8')
+        guide = re.search(r'<section class="kaufhilfe-guide".*?</section>', s, re.S)
+        if not guide or 'class="kaufhilfe-fotos"' in guide[0]: continue
+        block = guide[0].replace('</div></section>', featured([p for p in photos if p['category']==slug])+'</div></section>', 1)
+        path.write_text(s[:guide.start()]+block+s[guide.end():], encoding='utf-8')
+
+def improve_categories(root, photos):
     # Die Kategorien verlinken auf die tatsächlichen Produktnamen ihrer Unterseiten.
     for path in (root/'kategorie').glob('*/index.html'):
         s=path.read_text(encoding='utf-8')
-        if 'kaufhilfe-kategorie' in s: continue
+
         def section(m):
             block=m[0]
             link=re.search(r'class="[^"]*topic-link[^"]*"[^>]*|href="(/andreasstehmann-links/[^"]+)"[^>]*class="[^"]*topic-link',block)
@@ -179,9 +238,14 @@ def improve_categories(root):
             e=lambda v:html.escape(v,quote=True)
             cards_html=''.join('<article class="product-card--niche"><div class="product-card__content"><h3 class="product-card__title"><a href="'+e(u)+'" target="_blank" rel="noopener sponsored nofollow">'+e(t)+'</a></h3><a class="product-card__cta" href="'+e(u)+'" target="_blank" rel="noopener sponsored nofollow">Bei Amazon ansehen</a></div></article>' for t,u in entries)
             grid='<div class="kaufhilfe-kategorie product-grid--niche">'+cards_html+'</div>'
-            return re.sub(r'<div class="product-grid">.*?</div>\s*</section>',lambda _:grid+'</section>',block,count=1,flags=re.S)
+            return re.sub(r'<div class="(?:product-grid|kaufhilfe-kategorie product-grid--niche)">.*</section>',lambda _:grid+'</section>',block,count=1,flags=re.S)
         s=re.sub(r'<section\b[^>]*class="[^"]*topic-section[^"]*"[^>]*>.*?</section>',section,s,flags=re.S)
-        s=s.replace('</head>','<link rel="stylesheet" href="/andreasstehmann-links/assets/kaufhilfe/kaufhilfe.css?v=1">\n</head>',1)
+        if 'assets/kaufhilfe/kaufhilfe.css' not in s:
+            s=s.replace('</head>','<link rel="stylesheet" href="/andreasstehmann-links/assets/kaufhilfe/kaufhilfe.css?v=1">\n</head>',1)
+        entries=[p for p in photos if p['category']==path.parent.name]
+        if entries and 'kaufhilfe-kategorie-fotos' not in s:
+            section='<section class="kaufhilfe-guide kaufhilfe-kategorie-fotos"><div class="container">'+featured(entries)+'</div></section>'
+            s=s.replace('<main class="site-main">','<main class="site-main">'+section,1)
         path.write_text('\n'.join(line.rstrip() for line in s.split('\n')),encoding='utf-8')
 
 def main():
@@ -199,6 +263,8 @@ def main():
     count=0
     for p in root.rglob('index.html'):
         if '.git' not in p.parts and transform(p,root,photos,groups): count+=1
-    improve_categories(root)
+    refine_choices(root)
+    sync_photos(root,photos)
+    improve_categories(root,photos)
     print(f'{count} Kaufhilfeseiten aktualisiert')
 if __name__=='__main__': main()
