@@ -1,0 +1,52 @@
+[
+  {
+    "name": "FRITZ!Box 7590",
+    "category": "smart-home",
+    "kind": "Router und WLAN",
+    "image": "assets/kaufhilfe/bilder/fritz-box-7590.jpg",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fritz!Box_7590-7408.jpg"
+  },
+  {
+    "name": "Sonos One",
+    "category": "smart-home",
+    "kind": "WLAN-Lautsprecher",
+    "image": "assets/kaufhilfe/bilder/sonos-one.jpg",
+    "author": "Ajay Suresh from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonos_One_Speaker_(49671374307).jpg"
+  },
+  {
+    "name": "Raspberry Pi 4 Model B",
+    "category": "technik-gaming",
+    "kind": "Einplatinencomputer",
+    "image": "assets/kaufhilfe/bilder/raspberry-pi-4-model-b.jpg",
+    "author": "Laserlicht",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Top.jpg"
+  },
+  {
+    "name": "Nintendo Switch",
+    "category": "technik-gaming",
+    "kind": "Spielkonsole",
+    "image": "assets/kaufhilfe/bilder/nintendo-switch.jpg",
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Console-Docked-wJoyConRB.jpg"
+  },
+  {
+    "name": "Amazon Echo (2. Generation)",
+    "category": "smart-home",
+    "kind": "Sprachlautsprecher",
+    "image": "assets/kaufhilfe/bilder/amazon-echo-2-generation.jpg",
+    "author": "The Unwinder",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_2nd_gen.jpg"
+  }
+]

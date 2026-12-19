@@ -1732,7 +1732,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
                     <h2 id="products-title" class="section-title">Empfohlene Produkte</h2>
                     <p class="section-subtitle">{len(products)} handverlesene Empfehlungen</p>
                 </header>
-                <div class="product-grid product-grid--niche">
+                <div class="product-grid product-grid--niche" id="product-grid">
                     {product_cards}
                 </div>
             </div>
@@ -6121,7 +6121,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
                     <h2 id="products-title" class="section-title">Empfohlene Produkte</h2>
                     <p class="section-subtitle">{len(products)} handverlesene Empfehlungen</p>
                 </header>
-                <div class="product-grid product-grid--niche">
+                <div class="product-grid product-grid--niche" id="product-grid">
                     {product_cards}
                 </div>
             </div>
@@ -7193,3 +7193,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # Kaufhilfen und freigegebene Bildnachweise nach dem Build ergänzen.
+    import subprocess
+    import sys
+    helper = Path(__file__).resolve().parent / "tools" / "verbessere-kaufhilfe.py"
+    if helper.is_file():
+        subprocess.run([sys.executable, str(helper), "--root", OUTPUT_DIR], check=True)
