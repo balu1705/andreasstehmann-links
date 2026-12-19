@@ -231,10 +231,11 @@ def improve_categories(root, photos):
             for card in cards:
                 title=title_of(card)
                 href=re.search(r'<a\b[^>]*href="([^"]+)"',card)
-                if title and href and 'amazon.de/' in href[1] and title not in [v[0] for v in entries]:
+                if title and href and re.search(r'amazon\.de/(?:dp|gp/product)/[A-Z0-9]{10}',href[1]) and title not in [v[0] for v in entries]:
                     entries.append((title,html.unescape(href[1])))
                 if len(entries)==3: break
-            if not entries: return block
+            if not entries:
+                return re.sub(r'<div class="kaufhilfe-kategorie product-grid--niche">.*</div>(?=</section>)','',block,count=1,flags=re.S)
             e=lambda v:html.escape(v,quote=True)
             cards_html=''.join('<article class="product-card--niche"><div class="product-card__content"><h3 class="product-card__title"><a href="'+e(u)+'" target="_blank" rel="noopener sponsored nofollow">'+e(t)+'</a></h3><a class="product-card__cta" href="'+e(u)+'" target="_blank" rel="noopener sponsored nofollow">Bei Amazon ansehen</a></div></article>' for t,u in entries)
             grid='<div class="kaufhilfe-kategorie product-grid--niche">'+cards_html+'</div>'

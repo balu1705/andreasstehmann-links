@@ -7199,3 +7199,6 @@ if __name__ == "__main__":
     helper = Path(__file__).resolve().parent / "tools" / "verbessere-kaufhilfe.py"
     if helper.is_file():
         subprocess.run([sys.executable, str(helper), "--root", OUTPUT_DIR], check=True)
+    navigation = Path(__file__).resolve().parent / "tools" / "verbessere-navigation.py"
+    if navigation.is_file():
+        subprocess.run([sys.executable, str(navigation), "--root", OUTPUT_DIR], check=True)

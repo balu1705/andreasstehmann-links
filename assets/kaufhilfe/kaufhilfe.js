@@ -23,7 +23,8 @@
   more.type = 'button';
   more.className = 'kaufhilfe-more';
   grid.after(more);
-  let expanded = false;
+  const linkedCard = location.hash.startsWith('#produkt-') ? document.getElementById(location.hash.slice(1)) : null;
+  let expanded = Boolean(linkedCard && grid.contains(linkedCard));
   function render() {
     const terms = normalize(input.value.trim()).split(/\s+/).filter(Boolean);
     let matches = 0, visible = 0;
@@ -42,4 +43,5 @@
   input.addEventListener('input', () => { expanded = false; render(); });
   more.addEventListener('click', () => { expanded = !expanded; render(); });
   render();
+  if (expanded) linkedCard.scrollIntoView({block:'start'});
 })();
