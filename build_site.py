@@ -7202,3 +7202,7 @@ if __name__ == "__main__":
     navigation = Path(__file__).resolve().parent / "tools" / "verbessere-navigation.py"
     if navigation.is_file():
         subprocess.run([sys.executable, str(navigation), "--root", OUTPUT_DIR], check=True)
+
+    seo = Path(__file__).resolve().parent / "tools" / "seo-optimierung.py"
+    if seo.is_file():
+        subprocess.run([sys.executable, str(seo), "--root", OUTPUT_DIR], check=True)
