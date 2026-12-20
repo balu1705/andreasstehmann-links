@@ -4,6 +4,7 @@ import html
 import json
 import re
 from pathlib import Path
+from urllib.parse import quote_plus
 
 PREFIX = "/andreasstehmann-links/"
 
@@ -38,7 +39,10 @@ def ergaenzen(root):
                 + '<figcaption><strong>' + esc(p["name"]) + '</strong>'
                 + '<small>Foto: ' + esc(p["author"]) + ' · <a href="' + esc(p["licenseUrl"])
                 + '">' + esc(p["license"]) + '</a> · <a href="' + esc(p["source"])
-                + '">Quelle</a> · verkleinert</small></figcaption></figure>'
+                + '">Quelle</a> · verkleinert</small>'
+                + '<a class="foto-beispiele__amazon" href="https://www.amazon.de/s?k='
+                + esc(quote_plus(p["name"])) + '&amp;tag=balu17051-21" target="_blank" rel="noopener sponsored">'
+                + 'Auf Amazon suchen</a><small>Affiliate-Link</small></figcaption></figure>'
             )
         if not figures or "</main>" not in text:
             continue
@@ -48,7 +52,11 @@ def ergaenzen(root):
             'Die Modelle in der Produktliste können abweichen.</p><div class="foto-beispiele__raster">'
             + "".join(figures) + '</div></div></section>\n'
         )
-        text = text.replace("</main>", section + "</main>", 1)
+        product_section = re.search(r'<section class="niche-products"[^>]*>.*?</section>', text, re.S)
+        if product_section:
+            text = text[:product_section.end()] + "\n" + section + text[product_section.end():]
+        else:
+            text = text.replace("</main>", section + "</main>", 1)
         if "assets/kaufhilfe/fotobeispiele.css" not in text:
             text = text.replace("</head>", '<link rel="stylesheet" href="' + PREFIX
                                 + 'assets/kaufhilfe/fotobeispiele.css">\n</head>', 1)
