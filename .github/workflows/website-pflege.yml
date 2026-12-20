@@ -16,7 +16,11 @@ jobs:
         with:
           python-version: '3.12'
       - name: Bildnachweise und Pfade prüfen
+        shell: bash
         run: python tools/bildcheck.py --root . | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Sitemap und interne Links prüfen
+        shell: bash
+        run: python tools/website_pruefen.py --root . | tee -a "$GITHUB_STEP_SUMMARY"
   bilder-veroeffentlichen:
     if: github.ref == 'refs/heads/main' && github.event_name != 'push' && vars.CREATORS_PAGES_ENABLED == 'true'
     needs: pruefen
