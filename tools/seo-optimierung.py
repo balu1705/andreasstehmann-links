@@ -167,6 +167,8 @@ def run(root):
             lines.append("  <url><loc>"+html.escape(BASE+quote(slug, safe="/"))+"</loc></url>")
         lines.append("</urlset>")
         sitemap.write_text("\n".join(lines)+"\n", encoding="utf-8")
+    from produktkarten_ergaenzen import ergänzen
+    ergänzen(root)
     print("SEO-Kaufhilfen und Sitemap aktualisiert.")
 
 if __name__ == "__main__":
