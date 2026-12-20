@@ -18,8 +18,10 @@
 <link rel="stylesheet" href="/andreasstehmann-links/assets/kaufhilfe/kaufhilfe.css?v=1">
 <script defer src="/andreasstehmann-links/assets/kaufhilfe/kaufhilfe.js?v=1"></script>
 <link rel="stylesheet" href="/andreasstehmann-links/assets/entdecken/design.css?v=1">
+<link rel="stylesheet" href="/andreasstehmann-links/assets/ux/gestaltung.css">
+<script defer src="/andreasstehmann-links/assets/ux/gestaltung.js"></script>
 </head>
-<body>
+<body class="ux-site" data-ux-theme="fitness-sport">
 
 <header class="site-header">
     <nav class="nav wrap" aria-label="Hauptnavigation">
@@ -43,11 +45,11 @@
     </ol>
 </nav>
         <h1 class="page-header__title">Fitness Apps</h1>
-        <p class="page-header__subtitle">Orientierung und Produktideen zu Fitness Apps.</p>
+        <p class="page-header__subtitle">Orientierung und Produktideen zu Fitness Apps.</p><nav class="ux-jumps" aria-label="Auf dieser Seite"><a href="#products-title">Empfehlungen ansehen ↓</a><a href="#kaufhilfe-titel">Zur Kaufhilfe ↓</a></nav>
     </div>
 </header>
     <main>
-<section class="kaufhilfe-guide" aria-labelledby="kaufhilfe-titel"><div class="container"><p class="kaufhilfe-kicker">Kaufhilfe · Fitness Apps</p><h2 id="kaufhilfe-titel">Für die Anwendung auswählen</h2><ul class="kaufhilfe-tipps"><li>Platz und Verstellmöglichkeiten prüfen</li><li>Material und Pflegeaufwand vergleichen</li><li>Belastungsgrenzen und Sicherheitshinweise beachten</li></ul></div></section>
+
 
         <section class="niche-products" aria-labelledby="products-title">
             <div class="container">
@@ -104,6 +106,7 @@
 </div>
             </div>
         </section>
+<section class="kaufhilfe-guide" aria-labelledby="kaufhilfe-titel"><div class="container"><p class="kaufhilfe-kicker">Kaufhilfe · Fitness Apps</p><h2 id="kaufhilfe-titel">Für die Anwendung auswählen</h2><ul class="kaufhilfe-tipps"><li>Platz und Verstellmöglichkeiten prüfen</li><li>Material und Pflegeaufwand vergleichen</li><li>Belastungsgrenzen und Sicherheitshinweise beachten</li></ul></div></section>
 
         <section class="related-niches" aria-labelledby="related-title">
             <div class="container">
@@ -173,29 +176,7 @@
             </div>
         </section>
 
-<section class="newsletter-section newsletter-section--guides" aria-labelledby="newsletter-title">
-    <div class="container">
-        <div class="newsletter-card">
-            <div class="newsletter-card__icon" aria-hidden="true">
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                    <rect x="2" y="4" width="20" height="16" rx="2"/>
-                    <path d="M22 6L12 13L2 6"/>
-                </svg>
-            </div>
-            <h2 id="newsletter-title" class="newsletter-card__title">Die besten Kaufratgeber</h2>
-            <p class="newsletter-card__description">Erhalte neue Ratgeber direkt ins Postfach – bevor sie alle lesen.</p>
-            <form class="newsletter-form" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
-                <div class="newsletter-form__field">
-                    <label for="newsletter-email" class="visually-hidden">E-Mail-Adresse</label>
-                    <input type="email" id="newsletter-email" name="email" class="newsletter-form__input" placeholder="deine@email.de" required autocomplete="email" aria-describedby="newsletter-privacy">
-                </div>
-                <button type="submit" class="btn btn--primary btn--large newsletter-form__submit">Ratgeber gratis erhalten</button>
-                <p id="newsletter-privacy" class="newsletter-form__privacy">Kein Spam. Jederzeit abbestellbar. <a href="/andreasstehmann-links/datenschutz/">Datenschutz</a></p>
-            </form>
-            <p class="newsletter-card__trust">Bereits <strong>2.400+ Leser</strong> vertrauen auf unsere Empfehlungen.</p>
-        </div>
-    </div>
-</section>
+
     </main>
 
 <footer class="site-footer" role="contentinfo">

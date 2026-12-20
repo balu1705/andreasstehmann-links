@@ -171,6 +171,8 @@ def run(root):
     ergänzen(root)
     from bildpflege import ergaenzen
     ergaenzen(root)
+    from gestaltung import anwenden
+    anwenden(root)
     print("SEO-Kaufhilfen und Sitemap aktualisiert.")
 
 if __name__ == "__main__":

@@ -1,0 +1,127 @@
+body.ux-site {
+  --ux-ink:#19392f; --ux-muted:#496258; --ux-green:#245542;
+  --ux-paper:#f6f5ef; --ux-line:#d8e1d7; --ux-white:#fffefa;
+  --ux-mint:#e2ede3; --ux-clay:#a65a3c;
+  background:var(--ux-paper); color:var(--ux-ink);
+  font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  overflow-wrap:break-word;
+}
+.ux-site *, .ux-site *::before, .ux-site *::after { box-sizing:border-box }
+.ux-site :focus-visible { outline:3px solid #a65a3c; outline-offset:3px }
+.ux-site .wrap,.ux-site .container { width:min(1120px,calc(100% - 40px)); max-width:1120px; margin-inline:auto; padding-inline:0 }
+.ux-site .site-header,.ux-site header:not(.page-header) { background:var(--ux-white) }
+.ux-site .site-header { border-bottom:1px solid var(--ux-line); box-shadow:none }
+.ux-site .site-header .nav { min-height:68px; gap:16px }
+.ux-site .nav-links { gap:clamp(10px,2vw,24px) }
+.ux-site .brand { color:var(--ux-ink); font-weight:750; text-decoration:none }
+.ux-site .page-header {
+  background:var(--ux-mint); color:var(--ux-ink); padding:22px 0 34px;
+  border-radius:0 0 24px 24px; margin:0 0 26px; border:0;
+}
+.ux-site .page-header .wrap,.ux-site .page-header .container { position:relative }
+.ux-site .page-header .page-header__title {
+  font:700 clamp(2rem,4.6vw,3.8rem)/1.08 Georgia,serif;
+  letter-spacing:-.035em; color:var(--ux-ink); max-width:72%; margin:14px 0 10px;
+}
+.ux-site .page-header__subtitle { font:400 clamp(1rem,1.5vw,1.18rem)/1.6 system-ui,sans-serif; color:var(--ux-muted); max-width:66%; margin:0 }
+.ux-site .page-header .wrap::after,.ux-site .page-header .container::after {
+  content:""; position:absolute; right:0; bottom:0; width:27%; aspect-ratio:360/230;
+  background:var(--ux-art) center/contain no-repeat; border-radius:18px; pointer-events:none;
+}
+.ux-site[data-ux-theme="wohnen-haushalt"] { --ux-art:url("wohnen-haushalt.svg") }
+.ux-site[data-ux-theme="kueche-kochen"] { --ux-art:url("kueche-kochen.svg") }
+.ux-site[data-ux-theme="technik-gaming"] { --ux-art:url("technik-gaming.svg") }
+.ux-site[data-ux-theme="beauty-pflege"] { --ux-art:url("beauty-pflege.svg") }
+.ux-site[data-ux-theme="baby-familie"] { --ux-art:url("baby-familie.svg") }
+.ux-site[data-ux-theme="fitness-sport"] { --ux-art:url("fitness-sport.svg") }
+.ux-site[data-ux-theme="lifestyle-mehr"] { --ux-art:url("lifestyle-mehr.svg") }
+.ux-site .breadcrumb { margin:0 0 12px; color:var(--ux-muted); font-size:.88rem }
+.ux-site .breadcrumb__list { display:flex; flex-wrap:wrap; gap:5px; padding:0; margin:0; list-style:none }
+.ux-site .breadcrumb__link { color:var(--ux-green); text-decoration:underline; text-underline-offset:3px }
+.ux-site .hero { background:var(--ux-mint); padding:clamp(28px,5vw,62px) 0; margin:0 0 32px; border-radius:0 0 24px 24px }
+.ux-site .hero-grid { display:grid; grid-template-columns:1.35fr .85fr; gap:30px; align-items:center }
+.ux-site .hero h1 { font:700 clamp(2.2rem,5vw,4.5rem)/1.07 Georgia,serif; letter-spacing:-.04em; color:var(--ux-ink) }
+.ux-site .hero-copy { color:var(--ux-muted); line-height:1.6; max-width:58ch }
+.ux-site .hero-art { min-height:0; aspect-ratio:360/230; width:100%; background:url("wohnen-haushalt.svg") center/contain no-repeat; border:0; box-shadow:none; border-radius:18px }
+.ux-site .hero-art > * { display:none }
+.ux-site .topic-grid,.ux-site .ux-topic-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
+.ux-site .topic-card,.ux-site .ux-topic {
+  min-width:0; background:var(--ux-white); border:1px solid var(--ux-line); border-radius:16px;
+  color:var(--ux-ink); text-decoration:none; box-shadow:0 2px 6px #19392f0a;
+}
+.ux-site .topic-card { display:flex; flex-direction:column; padding:12px; gap:8px; overflow:hidden }
+.ux-site .topic-card h3,.ux-site .topic-card p,.ux-site .topic-card .topic-link { margin:0 5px }
+.ux-site .topic-card h3 { font:700 1.4rem/1.2 Georgia,serif }
+.ux-site .topic-card p { color:var(--ux-muted); line-height:1.5 }
+.ux-site .topic-card .topic-number { display:none }
+.ux-site .topic-card .topic-link { margin-top:auto; padding-top:8px; color:var(--ux-green); font-weight:700 }
+.ux-site .ux-topic-art,.ux-site .ux-topic-art img { display:block; width:100%; border-radius:11px }
+.ux-site .ux-topic-picker { padding:8px 0 48px }
+.ux-site .ux-eyebrow,.ux-site .kaufhilfe-kicker { color:var(--ux-green); font-size:.78rem; font-weight:750; letter-spacing:.09em; text-transform:uppercase; margin:0 0 6px }
+.ux-site .ux-topic-picker h2,.ux-site .niche-products h2 { font:700 clamp(1.7rem,3vw,2.4rem)/1.15 Georgia,serif; color:var(--ux-ink); margin:0 0 8px }
+.ux-site .ux-topic-picker p { color:var(--ux-muted); margin:0 0 16px; line-height:1.5 }
+.ux-site .ux-topic { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:18px; font-weight:700; line-height:1.35; min-height:68px }
+.ux-site .ux-topic:hover,.ux-site .topic-card:hover { border-color:var(--ux-green); box-shadow:0 4px 14px #19392f17; text-decoration:none; transform:none }
+.ux-site .ux-filter { display:grid; gap:6px; max-width:420px; margin:18px 0; font-weight:650 }
+.ux-site .ux-filter input { width:100%; min-width:0; padding:12px; border:1px solid #9aafa0; border-radius:10px; background:var(--ux-white); color:var(--ux-ink); font:inherit }
+.ux-site .ux-filter-status:empty { display:none }
+.ux-site .ux-jumps { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 0 }
+.ux-site .ux-jumps a { display:inline-block; padding:9px 13px; border:1px solid #a8bcae; background:var(--ux-white); border-radius:30px; color:var(--ux-green); text-decoration:none; font-weight:650; font-size:.9rem }
+.ux-site .niche-products { padding:12px 0 40px; background:transparent }
+.ux-site .niche-products .product-grid--niche { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px }
+.ux-site .niche-products .product-card--niche { min-width:0; background:var(--ux-white); border:1px solid var(--ux-line); border-radius:15px; box-shadow:0 2px 6px #19392f0a; transform:none }
+.ux-site .niche-products .product-card__content { padding:17px; gap:12px }
+.ux-site .niche-products .product-card__title { font:650 1.04rem/1.45 system-ui,sans-serif; overflow-wrap:anywhere; color:var(--ux-ink) }
+.ux-site .niche-products .product-card__title a { color:inherit; text-decoration:none }
+.ux-site .niche-products .product-card__title a:hover { text-decoration:underline }
+.ux-site .product-card__cta,.ux-site .kaufhilfe-amazon { background:var(--ux-green); color:white; border:1px solid var(--ux-green); border-radius:9px; padding:10px 13px; text-decoration:none; font-weight:650; text-align:center }
+.ux-site .kaufhilfe-guide { background:#eaf0e7; padding:30px 0 }
+.ux-site .kaufhilfe-tipps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px }
+.ux-site .kaufhilfe-tipps li { display:block; position:relative; padding:16px 14px 16px 48px; background:var(--ux-white); color:var(--ux-muted); line-height:1.5; min-width:0 }
+.ux-site .kaufhilfe-tipps li::before { position:absolute; left:13px; top:16px; width:25px; height:25px; display:grid; place-items:center }
+.ux-site .kaufhilfe-tipps li strong { color:var(--ux-ink) }
+.ux-site .kaufhilfe-foto-grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.ux-site .kaufhilfe-foto { min-width:0; background:var(--ux-white) }
+.ux-site .kaufhilfe-foto > img { object-fit:contain; background:white }
+.ux-site .kaufhilfe-verwandte { padding:26px 0 }
+.ux-site .ux-topic[hidden] { display:none!important }
+@media(max-width:850px) {
+  .ux-site .topic-grid,.ux-site .ux-topic-grid,.ux-site .niche-products .product-grid--niche,.ux-site .kaufhilfe-foto-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .ux-site .kaufhilfe-tipps { grid-template-columns:1fr }
+}
+@media(max-width:600px) {
+  .ux-site .wrap,.ux-site .container { width:calc(100% - 28px) }
+  .ux-site .site-header .nav { min-height:56px; gap:8px; flex-wrap:wrap; padding:9px 0 }
+  .ux-site .nav-links { gap:8px; flex-wrap:wrap }
+  .ux-site .page-header { padding:14px 0 22px; border-radius:0 0 16px 16px; margin-bottom:18px }
+  .ux-site .page-header .page-header__title { max-width:100%; font-size:clamp(1.8rem,8vw,2.6rem) }
+  .ux-site .page-header__subtitle { max-width:100%; font-size:1rem }
+  .ux-site .page-header .wrap::after,.ux-site .page-header .container::after { display:none }
+  .ux-site .hero-grid,.ux-site .topic-grid,.ux-site .ux-topic-grid,.ux-site .niche-products .product-grid--niche,.ux-site .kaufhilfe-foto-grid { grid-template-columns:1fr }
+  .ux-site .hero-art { display:none }
+  .ux-site .topic-card .ux-topic-art img { max-height:150px; object-fit:cover }
+  .ux-site .kaufhilfe-foto { display:block }
+  .ux-site .kaufhilfe-foto > img { height:170px }
+}
+.ux-site .hero::after,.ux-site .hero::before { display:none }
+.ux-site .breadcrumb,.ux-site .section-header { background:transparent!important }
+.ux-site .niche-products .section-header {
+  width:100%; max-width:none; padding:0; margin:0 0 16px;
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:8px 18px; justify-content:flex-start;
+}
+.ux-site .niche-products .section-title { font-size:clamp(1.7rem,3vw,2.4rem); max-width:none }
+.ux-site .niche-products .section-subtitle { margin:0; color:var(--ux-muted) }
+.ux-site .section-jump { display:none }
+.ux-site .ux-product-image { background:#fff; height:190px; border-radius:14px 14px 0 0; overflow:hidden; padding:12px; border-bottom:1px solid var(--ux-line) }
+.ux-site .ux-product-image img { display:block; width:100%; height:100%; object-fit:contain }
+.ux-site .niche-products .product-card--niche { display:flex; flex-direction:column; overflow:hidden }
+.ux-site .niche-products .product-card__content { flex:1 }
+.ux-site .kaufhilfe-tipps li::before { content:counter(tip) }
+@media(max-width:600px) {
+  .ux-site .ux-product-image { height:180px }
+}
+.ux-site .ux-topic-grid { grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)) }
+.ux-site .kaufhilfe-tipps li { list-style:none }
+.ux-site .kaufhilfe-tipps li::marker { content:"" }
+.ux-site .kaufhilfe-tipps li strong { display:block; margin-bottom:5px }
+.ux-site .kaufhilfe-tipps li br { display:none }
