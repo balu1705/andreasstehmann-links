@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Philips Airfryer",
+    "image": "assets/kaufhilfe/bilder/airfryer.jpg",
+    "author": "Maurina Rara",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Airfryer_Convert.jpg",
+    "pages": [
+      "heissluftfritteuse",
+      "heissluftfritteuse-profi",
+      "kuechen-gadgets"
+    ]
+  },
+  {
+    "name": "De’Longhi Eletta ECAM 45366",
+    "image": "assets/kaufhilfe/bilder/delonghi-eletta.jpg",
+    "author": "De’Longhi Deutschland GmbH",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:DeLonghi_Kaffeevollautomat.jpg",
+    "pages": [
+      "kaffee",
+      "kaffee-genuss"
+    ]
+  },
+  {
+    "name": "Dell Computer-Monitor (älteres Modell)",
+    "image": "assets/kaufhilfe/bilder/dell-monitor.png",
+    "author": "IT Photography",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dell_Computer_Monitor.png",
+    "pages": [
+      "gaming-monitor",
+      "technik-gaming",
+      "home-office",
+      "home-office-organisation"
+    ]
+  },
+  {
+    "name": "iRobot Roomba 782",
+    "image": "assets/kaufhilfe/bilder/roomba-782.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IRobot-Roomba-Top-view-01.jpg",
+    "pages": [
+      "saugroboter-bestseller",
+      "haushaltshelfer"
+    ]
+  },
+  {
+    "name": "Logitech K480",
+    "image": "assets/kaufhilfe/bilder/logitech-k480.jpg",
+    "author": "Saigon Time",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitec_Logitech_K480_Bluetooth_keyboard.jpg",
+    "pages": [
+      "home-office",
+      "home-office-organisation",
+      "technik-gaming"
+    ]
+  },
+  {
+    "name": "Logitech K120",
+    "image": "assets/kaufhilfe/bilder/logitech-k120.jpg",
+    "author": "TaurusEmerald",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Logitech_K120_Keyboard.jpg",
+    "pages": [
+      "home-office",
+      "home-office-organisation",
+      "technik-gaming"
+    ]
+  },
+  {
+    "name": "Gaming-Monitor als Gerätebeispiel",
+    "image": "assets/kaufhilfe/bilder/monitor-pc.jpg",
+    "author": "Sateto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Monitor_PC.jpg",
+    "pages": [
+      "gaming-monitor"
+    ]
+  },
+  {
+    "name": "Panasonic NN-GM333W",
+    "image": "assets/kaufhilfe/bilder/panasonic-nn-gm333w.jpg",
+    "author": "Dinkun Chen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panasonic_MICROWAVE_OVEN_NN-GM333W.jpg",
+    "pages": [
+      "mikrowelle-klein"
+    ]
+  },
+  {
+    "name": "Panasonic Mikrowelle mit Drehregler",
+    "image": "assets/kaufhilfe/bilder/panasonic-mikrowelle.jpg",
+    "author": "Miles Goodhew",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Panasonic_Microwave_with_turn_dial.jpg",
+    "pages": [
+      "mikrowelle-klein"
+    ]
+  }
+]

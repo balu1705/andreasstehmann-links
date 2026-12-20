@@ -169,6 +169,8 @@ def run(root):
         sitemap.write_text("\n".join(lines)+"\n", encoding="utf-8")
     from produktkarten_ergaenzen import ergänzen
     ergänzen(root)
+    from bildpflege import ergaenzen
+    ergaenzen(root)
     print("SEO-Kaufhilfen und Sitemap aktualisiert.")
 
 if __name__ == "__main__":

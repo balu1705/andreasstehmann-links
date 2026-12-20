@@ -1,0 +1,55 @@
+name: Website-Pflege
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 2,14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bildnachweise und Pfade prüfen
+        run: python tools/bildcheck.py --root . | tee -a "$GITHUB_STEP_SUMMARY"
+  bilder-veroeffentlichen:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'push' && vars.CREATORS_PAGES_ENABLED == 'true'
+    needs: pruefen
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: website-bilder-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Temporären Seitenstand erstellen
+        run: |
+          mkdir -p /tmp/website
+          tar --exclude=.git --exclude=.github -cf - . | tar -xf - -C /tmp/website
+      - name: Creators-API-Bilder ergänzen
+        env:
+          AMAZON_CREATORS_CLIENT_ID: ${{ secrets.AMAZON_CREATORS_CLIENT_ID }}
+          AMAZON_CREATORS_CLIENT_SECRET: ${{ secrets.AMAZON_CREATORS_CLIENT_SECRET }}
+          AMAZON_CREATORS_VERSION: ${{ vars.AMAZON_CREATORS_VERSION || '3.2' }}
+        run: python tools/amazon_bilder.py --root /tmp/website
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/website
+      - name: GitHub Pages veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4

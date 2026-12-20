@@ -1,0 +1,8 @@
+.foto-beispiele{padding:2.5rem 0;background:#f6f3ed;color:#24342d}
+.foto-beispiele h2{margin:0 0 .4rem}
+.foto-beispiele__raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1rem;margin-top:1.2rem}
+.foto-beispiele__karte{margin:0;border:1px solid #ded9ce;border-radius:14px;overflow:hidden;background:#fffdf8}
+.foto-beispiele__karte img{display:block;width:100%;height:190px;object-fit:contain;background:#fff}
+.foto-beispiele__karte figcaption{padding:1rem}
+.foto-beispiele__karte small{display:block;margin-top:.4rem;font-size:.78rem;line-height:1.5}
+.foto-beispiele__karte a{text-decoration:underline}
