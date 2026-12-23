@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Geschenke-Guide Weihnachten 2026 kostenlos: 49 ausgewählte Geschenk-Ideen</title>
-<meta name="description" content="Geschenke-Guide Weihnachten 2026 als PDF: 49 ausgewählte Geschenk-Ideen nach Budget, Person und Interesse – unter 25 €, unter 50 €, Küche, Zuhause, Technik, Sport, Kinder. Kostenlos downloaden und als E-Mail-Adresse sichern.">
+<meta name="description" content="Geschenke-Guide Weihnachten 2026 als PDF: 49 ausgewählte Geschenk-Ideen nach Budget, Person und Interesse – unter 25 €, unter 50 €, Küche, Zuhause, Technik, Sport, Kinder. Kostenlos als PDF herunterladen – ohne Anmeldung.">
 <link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/newsletter/">
 <meta name="robots" content="index, follow">
 <meta property="og:site_name" content="Andreas Stehmann">
@@ -70,7 +70,7 @@ footer{margin-top:26px;text-align:center;font-size:13px;color:#a89f94}
 
   <div class="hero">
     <h1>Geschenke-Guide Weihnachten 2026</h1>
-    <p class="lead">49 ausgewählte Geschenk-Ideen, sortiert nach Budget, Person und Interesse. Kostenlos als PDF – und ab sofort auch als E-Mail-Liste, damit du nichts mehr verpasst.</p>
+    <p class="lead">49 ausgewählte Geschenk-Ideen, sortiert nach Budget, Person und Interesse. Kostenlos als PDF, ohne Anmeldung.</p>
     <div class="badges">
       <span class="badge">Kostenlos</span>
       <span class="badge">49 Produkte</span>
@@ -104,29 +104,16 @@ footer{margin-top:26px;text-align:center;font-size:13px;color:#a89f94}
   <section>
     <h2>Was du bekommst</h2>
     <div class="grid">
-      <div class="card"><h3>Geschenke nach Budget</h3><p>Alles unter 50 € – nichts, über das du nachdenken müsstest.</p></div>
+      <div class="card"><h3>Geschenke nach Budget</h3><p>Nach Budget sortiert. Preise können sich seit der Erstellung geändert haben.</p></div>
       <div class="card"><h3>Für die Person, nicht für alle</h3><p>Küche, Technik, Sport, Kinder, Zuhause – sortiert nach Interesse.</p></div>
       <div class="card"><h3>Link statt Suche</h3><p>Jede Empfehlung hat einen direkten Amazon-Link. Ein Klick genügt.</p></div>
-      <div class="card"><h3>Aktuelle Preise</h3><p>Preisstand ist im Guide vermerkt. Amazon ändert Preise laufend.</p></div>
+      <div class="card"><h3>Preisstand im PDF</h3><p>Die genannten Preise sind eine Momentaufnahme. Den aktuellen Preis siehst du beim Händler.</p></div>
     </div>
-  </section>
-
-  <section>
-    <h2>Als E-Mail-Liste sichern</h2>
-    <p class="hint">Ab November bekommst du die besten Deals und neue Guides zuerst per E-Mail. Einmal anmelden, jederzeit abbestellen.</p>
-    <form class="capture" id="capture" action="#" method="post" novalidate>
-      <input type="email" name="email" placeholder="deine@email.de" autocomplete="email" required>
-      <button class="btn" type="submit" data-ga-item="newsletter-anmeldung" data-ga-name="Newsletter Geschenke-Guide" data-ga-category="newsletter" data-ga-price="0">Guide per E-Mail senden</button>
-    </form>
-    <div class="status" id="status">Danke – der Guide ist unterwegs zu dir.</div>
-    <div class="note" id="note">Der E-Mail-Versand ist noch nicht freigeschaltet: Der Anbieter für die Liste fehlt noch. Der PDF-Download oben funktioniert bereits heute.</div>
   </section>
 
   <section class="faq">
     <h2>Häufige Fragen</h2>
     <details><summary>Kostet der Guide etwas?</summary><p>Nein. Der PDF-Download ist kostenlos und ohne Anmeldung.</p></details>
-    <details><summary>Was kostet die E-Mail-Liste?</summary><p>Nichts. Du bekommst Deals und Guides, ich bekomme deine Zustimmung, dir zu schreiben.</p></details>
-    <details><summary>Was passiert mit meiner E-Mail-Adresse?</summary><p>Sie wird nur für diesen Versand genutzt, nicht weitergegeben und jederzeit mit einem Klick abbestellt.</p></details>
     <details><summary>Enthält der Guide Werbung?</summary><p>Ja, ehrlich genannt: Alle Links sind Affiliate-Links. Für dich ändert sich am Preis nichts.</p></details>
   </section>
 
@@ -142,17 +129,7 @@ document.addEventListener('click', function(e){
   var b = e.target.closest('button[data-ga-item]');
   if (b) { try { gtag('event','select_content',{'item_list_name':b.dataset.gaCategory||'newsletter','item_id':b.dataset.gaItem||'','item_name':b.dataset.gaName||''}); } catch(_){} }
 }, true);
-(function(){
-  var f = document.getElementById('capture');
-  if (!f) return;
-  f.addEventListener('submit', function(e){
-    e.preventDefault();
-    var em = f.querySelector('input[type=email]');
-    if (!em.value || em.value.indexOf('@') < 1) { em.focus(); return; }
-    var st = document.getElementById('status');
-    if (st) { st.style.display = 'block'; }
-  });
-})();
+
 </script>
 </body>
 </html>

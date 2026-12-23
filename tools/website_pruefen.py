@@ -41,6 +41,15 @@ def check(root):
                     errors.add("Ungültiges Linkziel: " + dest)
                 elif not (root / dest).is_file() and not (root / dest / "index.html").is_file():
                     errors.add("Interner Link fehlt: " + dest + " (von " + (slug or "/") + ")")
+    # Blogartikel außerhalb der Sitemap bleiben über interne Links erreichbar.
+    for path in sorted((root / "blog").glob("*/index.html")):
+        text = path.read_text(encoding="utf-8")
+        if re.search(r"""href\s*=\s*["']href=["']""", text, re.I):
+            errors.add("Fehlerhaftes href-Attribut: " + path.relative_to(root).as_posix())
+    for name in ("kontakt", "newsletter"):
+        path = root / name / "index.html"
+        if path.is_file() and re.search(r"your-(?:inline-)?form-id", path.read_text(encoding="utf-8")):
+            errors.add("Formular-Platzhalter veröffentlicht: " + name)
     return len(urls), sorted(errors), sorted(warnings)
 
 if __name__ == "__main__":

@@ -7145,35 +7145,12 @@ def main():
         <section class="page-hero" aria-labelledby="page-title">
             <div class="container">
                 <h1 id="page-title">Kontakt</h1>
-                <p class="page-subtitle">Fragen, Anregungen oder Kooperationsanfragen? Schreib uns gerne.</p>
+                <p class="page-subtitle">Hinweise zur Kontaktaufnahme</p>
             </div>
         </section>
         <section class="contact-section">
             <div class="container">
-                <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">E-Mail</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="subject">Betreff</label>
-                        <select id="subject" name="subject">
-                            <option value="general">Allgemeine Anfrage</option>
-                            <option value="cooperation">Kooperation</option>
-                            <option value="feedback">Feedback</option>
-                            <option value="technical">Technisches Problem</option>
-                        </select>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Nachricht</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn--primary">Absenden</button>
-                </form>
+                <p>Das Kontaktformular ist derzeit nicht verfügbar.</p>
             </div>
         </section>
     </main>
