@@ -16,3 +16,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   input.addEventListener("input", filter);
 });
+
+/* Für Seiten mit diesem gemeinsamen Layout: optionale Statistik-Einwilligung. */
+if(location.pathname.startsWith('/andreasstehmann-links/') && !location.pathname.startsWith('/andreasstehmann-links/datenschutz/') && !document.querySelector('script[src*="ga4-consent.js"]')){ const s=document.createElement('script');s.src='/andreasstehmann-links/assets/ga4-consent.js';s.defer=true;document.head.appendChild(s); }
