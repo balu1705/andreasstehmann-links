@@ -1,58 +1,26 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Preisprüfung & Methodik - Andreas Stehmann Links</title>
-    <link rel="stylesheet" href="/assets/style.css">
-</head>
-<body>
-    <header class="site-header"><div class="container"><a href="/" class="logo"><span class="logo-icon">🔗</span><span class="logo-text">Andreas Stehmann Links</span></a></div></header>
-    <main class="site-main"><div class="container"><h1>Wie wir Preise prüfen</h1><div class="legal-content">
-        <section class="transparency-box" aria-labelledby="preischeck-title">
-            <h2 id="preischeck-title">🔄 Unsere Preisprüfung im Überblick</h2>
-            <p>Wir aktualisieren Preise, Verfügbarkeit und Sortiment <strong>wöchentlich automatisiert</strong> über die Amazon Product Advertising API. Die angezeigten Preise sind Momentaufnahmen und können sich kurzfristig ändern.</p>
-            <div class="transparency-grid">
-                <div class="transparency-item">
-                    <span class="transparency-icon" aria-hidden="true">🤖</span>
-                    <div>
-                        <h3>Automatisierter Abgleich</h3>
-                        <p>Preise werden via Amazon API wöchentlich abgeglichen. Manuelle Prüfung bei Auffälligkeiten.</p>
-                    </div>
-                </div>
-                <div class="transparency-item">
-                    <span class="transparency-icon" aria-hidden="true">⏰</span>
-                    <div>
-                        <h3>Momentaufnahme</h3>
-                        <p>Der angezeigte Preis ist der Zeitpunkt des letzten API-Abgleichs. Auf Amazon kann er abweichen.</p>
-                    </div>
-                </div>
-                <div class="transparency-item">
-                    <span class="transparency-icon" aria-hidden="true">🔗</span>
-                    <div>
-                        <h3>Live-Preis auf Amazon</h3>
-                        <p>Ein Klick auf den Produktlink zeigt dir immer den aktuellen Preis direkt bei Amazon.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <h2>Methodik der Produktauswahl</h2>
-        <ul>
-            <li><strong>Datenbasis:</strong> Amazon Product Advertising API (offizielle Schnittstelle)</li>
-            <li><strong>Aktualisierungszyklus:</strong> Wöchentlich (montags) + bei saisonalen Events (Prime Day, Black Friday) täglich</li>
-            <li><strong>Qualitätskriterien:</strong> Mindestbewertung 4,0 Sterne, mind. 50 Bewertungen, Lieferbarkeit</li>
-            <li><strong>Preisvalidierung:</strong> Plausibilitätsprüfung gegen historische Preisspannen (Ausreißer werden geflaggt)</li>
-        </ul>
-        <h2>Hinweis zu Preisangaben</h2>
-        <p>Alle Preise in EUR, inkl. MwSt., zzgl. ggf. Versandkosten. Der finale Preis wird auf der Amazon-Produktseite angezeigt. Preisänderungen seit dem letzten API-Abgleich sind möglich.</p>
-        <h2>Legal-TODO (für Anwalt prüfen)</h2>
-        <ul>
-            <li>§ 5a UWG: Angabe des Grundpreises bei Mengenware prüfen</li>
-            <li>PAngV: Preisangabenverordnung-Konformität bei Aktionspreisen sicherstellen</li>
-            <li>Kennzeichnungspflicht bei „Streichpreisen“ (UVP vs. Verkaufspreis) klären</li>
-            <li>Haftungsausschluss für Preisabweichungen zwischen API und Amazon-Webseite formulieren</li>
-        </ul>
-</div></div></main>
-    <footer class="site-footer"><div class="container"><p>&copy; 2024 Andreas Stehmann Links.</p></div></footer>
-</body>
-</html>
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kostenloser Schnäppchen-Check: Rabatt &amp; Stückpreis berechnen | Deal-Tipps Deutschland</title><meta name="description" content="Berechne deine echte Ersparnis inklusive Versand und vergleiche Stückpreise, Liter- oder Kilopreise. Kostenlos, ohne Anmeldung und ohne Dateneingabe bei einem Anbieter."><link rel="canonical" href="https://balu1705.github.io/andreasstehmann-links/preischeck/"><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2eb;color:#21332b;font:16px/1.6 system-ui,sans-serif}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #bd7659;outline-offset:3px}h1,h2,h3{font:500 2rem/1.13 Georgia,serif;margin:0 0 .75rem}p{margin:0 0 1rem}.wrap{width:min(1120px,calc(100% - 32px));margin-inline:auto}.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0}.nav a{text-decoration:none;font-weight:650;font-size:.88rem}.hero{background:linear-gradient(130deg,#18352c,#3a6556);padding:clamp(28px,6vw,65px);border-radius:26px;color:#fff7eb;display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:center}.hero h1{font-size:clamp(2.6rem,6vw,4.7rem);margin-bottom:20px;letter-spacing:-.03em}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750;color:#efcba1}.art{display:grid;place-items:center;aspect-ratio:1.3;border-radius:20px;background:#dfe9dc;color:#234d40;font-size:clamp(3rem,9vw,6rem);font-family:Georgia,serif;box-shadow:0 20px 60px #102e2450}.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.badges span{background:#ffffff16;border:1px solid #ffffff3d;border-radius:999px;font-size:.85rem;padding:5px 12px}.intro{margin:30px 0 16px}.intro h2{font-size:clamp(2rem,4vw,2.7rem)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.card{background:#fffdf8;border:1px solid #ded8ce;border-radius:20px;padding:clamp(18px,3vw,28px)}.card h2{font-size:1.65rem}.muted{color:#52665e;font-size:.93rem}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:.87rem;font-weight:650;margin-bottom:5px;color:#263c33}input,select{width:100%;font:inherit;border:1px solid #c8d3c8;border-radius:10px;padding:11px 12px;color:#21332b;background:#fff}.field{margin-bottom:13px}.button,button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;width:auto;background:#234d40;color:white;padding:12px 17px;border-radius:11px;font:650 .94rem system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}.button:hover,button:hover{background:#173d30}.secondary{background:#e8eee7;color:#234d40}.secondary:hover{background:#d6e4d8}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.result{padding:18px;background:#e6efe6;border-radius:13px;margin-top:15px;min-height:85px;color:#234d40;overflow-wrap:anywhere}.result strong{display:block;font:600 1.65rem Georgia,serif;margin-bottom:3px}.result p{margin:0}.error{color:#8e3023;background:#fff0e9}.note{font-size:.82rem;color:#52665e;margin-top:8px}.checklist{margin:22px 0;background:#fffdf8;border:1px solid #ded8ce;border-radius:20px;padding:clamp(20px,4vw,32px)}.checklist ul{padding-left:22px;margin-bottom:0}.checklist li{margin:9px 0}.inbox{margin:22px 0 32px;border:1px solid #c8d6ca;background:#e6efe6;border-radius:20px;padding:24px;display:flex;gap:18px;justify-content:space-between;align-items:center}.inbox h2{font-size:1.6rem}.inbox p{margin:0;color:#52665e}.inbox .button{flex-shrink:0}.method{font-size:.9rem;color:#52665e;margin:20px 0 30px}.method h2{font-size:1.4rem;color:#21332b}footer{background:#e8e4db;border-top:1px solid #ded8ce;padding:24px 0;color:#52665e;font-size:.85rem}footer nav{display:flex;flex-wrap:wrap;gap:16px}footer p{margin:10px 0 0}@media(max-width:780px){.hero,.grid{grid-template-columns:1fr}.art{display:none}.inbox{flex-direction:column;align-items:stretch}.nav{flex-wrap:wrap}}@media(max-width:410px){.form-row{grid-template-columns:1fr}.button,button{width:100%}}
+</style></head><body><header class="wrap nav"><a href="../">← Andreas Stehmann · Zuhause &amp; Alltag</a><a href="../film-deals/">Film-Deals</a></header><main class="wrap"><section class="hero"><div><p class="eyebrow">Deal-Tipps Deutschland · Kostenloses Werkzeug</p><h1>Ist das wirklich<br>ein Schnäppchen?</h1><p>Vergleiche Preise inklusive Versand und berechne den Stückpreis. Du entscheidest, ob sich das Angebot lohnt.</p><div class="badges"><span>Kostenlos</span><span>Keine Anmeldung</span><span>Rechnung direkt im Browser</span></div></div><div class="art" aria-hidden="true">€ / %</div></section>
+<section class="intro"><h2>Dein kostenloser Preischeck</h2><p class="muted">Trage die Preise selbst ein. Es werden keine Shopdaten abgerufen und deine Eingaben werden nicht übertragen.</p></section><div class="grid">
+<section class="card"><h2>1. Tatsächliche Ersparnis</h2><p class="muted">Vergleiche den tatsächlichen Gesamtpreis, nicht nur den Rabatt auf dem Plakat.</p><form id="saving-form" novalidate><div class="field"><label for="reference">Vergleichspreis inkl. Versand (€)</label><input id="reference" inputmode="decimal" autocomplete="off" placeholder="49,99"></div><div class="form-row"><div class="field"><label for="offer">Angebotspreis (€)</label><input id="offer" inputmode="decimal" autocomplete="off" placeholder="39,99"></div><div class="field"><label for="shipping">Versand (€)</label><input id="shipping" inputmode="decimal" autocomplete="off" value="0"></div></div><div class="actions"><button type="submit">Ersparnis berechnen</button><button type="reset" class="secondary">Zurücksetzen</button></div><div id="saving-result" class="result" role="status" aria-live="polite"><p>Deine Ergebnisse erscheinen hier.</p></div><p class="note">Gib den Vergleichspreis ein, den du für das gleiche Produkt tatsächlich zahlen würdest. Keine automatische Preisprüfung.</p></form></section>
+<section class="card"><h2>2. Menge und Stückpreis</h2><p class="muted">Vergleiche zwei Packungsgrößen beim Einkauf. Gesamtpreis inklusive Versand eingeben.</p><form id="unit-form" novalidate><div class="field"><label for="unit">Einheit für beide Angebote</label><select id="unit"><option value="Stück">Stück</option><option value="kg">Kilogramm (kg)</option><option value="l">Liter (l)</option></select></div><div class="form-row"><div class="field"><label for="price-a">Preis A (€)</label><input id="price-a" inputmode="decimal" autocomplete="off" placeholder="12,99"></div><div class="field"><label for="amount-a">Menge A</label><input id="amount-a" inputmode="decimal" autocomplete="off" placeholder="6"></div><div class="field"><label for="price-b">Preis B (€)</label><input id="price-b" inputmode="decimal" autocomplete="off" placeholder="17,99"></div><div class="field"><label for="amount-b">Menge B</label><input id="amount-b" inputmode="decimal" autocomplete="off" placeholder="10"></div></div><div class="actions"><button type="submit">Angebote vergleichen</button><button type="reset" class="secondary">Zurücksetzen</button></div><div id="unit-result" class="result" role="status" aria-live="polite"><p>Deine Ergebnisse erscheinen hier.</p></div><p class="note">Für Liter oder kg Dezimalmengen verwenden: 500 g = 0,5 kg. Vergleiche nur tatsächlich vergleichbare Produkte.</p></form></section></div>
+<section class="checklist"><h2>Checkliste gegen Scheinangebote</h2><ul><li>Vergleiche das identische Produkt und die gleiche Ausstattung.</li><li>Rechne Versandkosten, notwendiges Zubehör und Zusatzabos ein.</li><li>Prüfe den Gesamtpreis bei mindestens einem anderen Händler.</li><li>Vergleiche bei verschiedenen Packungsgrößen den Preis pro Einheit.</li><li>Kaufe nur, wenn du das Produkt wirklich brauchst. Auch ein großer Rabatt kann unnötig sein.</li></ul></section>
+<section class="inbox"><div><h2>Filmtipps &amp; Spartipps direkt aufs Handy</h2><p>Folge unserem kostenlosen WhatsApp-Kanal „Deal-Tipps Deutschland“, wenn du weitere Ideen und ausgewählte Angebote entdecken möchtest.</p></div><a class="button" href="https://whatsapp.com/channel/0029VbE6HFZDjiOZFNBfRC2h" rel="noopener">Zum WhatsApp-Kanal →</a></section>
+<section class="method"><h2>So funktioniert die Preisprüfung</h2><p>Der Rechner verarbeitet ausschließlich deine Eingaben lokal im Browser. Er vergleicht keine Live-Shoppreise, prüft keine Verfügbarkeit und ruft keine Daten über eine Amazon-API ab. Preise und Konditionen bitte immer direkt beim Anbieter prüfen. Empfehlungen auf unserer Website können Affiliate-Links enthalten; diese werden kenntlich gemacht.</p></section></main>
+<footer><div class="wrap"><nav><a href="../">Startseite</a><a href="../impressum/">Impressum</a><a href="../datenschutz/">Datenschutz</a><a href="../affiliate-hinweis/">Affiliate-Hinweis</a></nav><p>© 2026 Andreas Stehmann · Unabhängige Verbraucherhilfe</p></div></footer>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+function parseDecimal(raw){let s=String(raw).trim().replace(/\s/g,'');if(!s)return null;if(s.includes(',')){if(!/^(?:\d+|\d{1,3}(?:\.\d{3})+),\d+$/.test(s))return null;s=s.replace(/\./g,'').replace(',','.');}else if(!/^\d+(?:\.\d+)?$/.test(s))return null;const v=Number(s);return Number.isFinite(v)&&v>=0&&v<=1e9?v:null;}
+const num=id=>parseDecimal(byId(id).value);
+const euro=n=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR'}).format(n);
+const unitEuro=n=>new Intl.NumberFormat('de-DE',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:4}).format(n);
+const percent=n=>new Intl.NumberFormat('de-DE',{maximumFractionDigits:1}).format(n)+' %';
+function saving(ref,offer,ship){if([ref,offer,ship].some(v=>v===null)||ref<=0)return null;const total=offer+ship,diff=ref-total;return {total,diff,pct:diff/ref*100};}
+function unitCompare(pa,qa,pb,qb){if([pa,qa,pb,qb].some(v=>v===null)||qa<=0||qb<=0)return null;const a=pa/qa,b=pb/qb;if(!Number.isFinite(a)||!Number.isFinite(b))return null;return {a,b,winner:Math.abs(a-b)<0.00005?'gleich':a<b?'A':'B'};}
+function show(id,title,detail,error=false){const el=byId(id);el.classList.toggle('error',error);el.replaceChildren();let strong=document.createElement('strong');strong.textContent=title;let p=document.createElement('p');p.textContent=detail;el.append(strong,p);}
+byId('saving-form').addEventListener('submit',e=>{e.preventDefault();const x=saving(num('reference'),num('offer'),num('shipping'));if(!x)return show('saving-result','Bitte Eingaben prüfen','Vergleichspreis muss größer als 0 sein. Preise und Versand bitte als nichtnegative Zahl eingeben.',true);const d=Math.round(x.diff*100)/100;show('saving-result',d>0?euro(d)+' gespart ('+percent(x.pct)+')':d<0?euro(-d)+' teurer ('+percent(-x.pct)+')':'Kein Preisunterschied','Gesamtpreis des Angebots: '+euro(x.total)+'.');});
+byId('unit-form').addEventListener('submit',e=>{e.preventDefault();const x=unitCompare(num('price-a'),num('amount-a'),num('price-b'),num('amount-b'));if(!x)return show('unit-result','Bitte Eingaben prüfen','Beide Mengen müssen größer als 0 sein und beide Preise als nichtnegative Zahlen eingegeben werden.',true);const u=byId('unit').value;show('unit-result',x.winner==='gleich'?'Gleicher Preis je '+u:'Angebot '+x.winner+' ist pro '+u+' günstiger','Angebot A: '+unitEuro(x.a)+' / '+u+' · Angebot B: '+unitEuro(x.b)+' / '+u+'.');});
+for(const f of ['saving','unit'])byId(f+'-form').addEventListener('reset',()=>{const el=byId(f+'-result');el.classList.remove('error');el.replaceChildren();const p=document.createElement('p');p.textContent='Deine Ergebnisse erscheinen hier.';el.append(p);});
+</script></body></html>
