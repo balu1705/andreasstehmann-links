@@ -932,7 +932,10 @@ def generate_topic_world_card(topic: dict) -> str:
     description = topic.get('description', '')
     image = topic.get('image', '')
     niche_count = topic.get('niche_count', 0)
-    product_count = topic.get('product_count', 0)
+    # A missing product count is unknown, not zero.
+    product_count = topic.get('product_count')
+    product_count_html = (f'<span class="topic-card__count">{product_count} Produkte</span>'
+                          if product_count is not None else '')
 
     hi_res_url = image.replace('._AC_SL160_.', '._AC_SL1500_.').replace('._AC_SL300_.', '._AC_SL1500_.') if image else ''
 
@@ -956,7 +959,7 @@ def generate_topic_world_card(topic: dict) -> str:
         <p class="topic-card__description">{description}</p>
         <div class="topic-card__meta">
             <span class="topic-card__count">{niche_count} Kategorien</span>
-            <span class="topic-card__count">{product_count} Produkte</span>
+            {product_count_html}
         </div>
         <a href="/andreasstehmann-links/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
@@ -1677,7 +1680,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
                 'description': f"Entdecke {NICHE_NAMES.get(n, n.replace('-', ' ').title()).lower()}.",
                 'image': '',
                 'niche_count': 1,
-                'product_count': 0
+                'product_count': None
             }) for n in related_niches[:4]
         )
         related_html = f'''
@@ -5318,7 +5321,10 @@ def generate_topic_world_card(topic: dict) -> str:
     description = topic.get('description', '')
     image = topic.get('image', '')
     niche_count = topic.get('niche_count', 0)
-    product_count = topic.get('product_count', 0)
+    # A missing product count is unknown, not zero.
+    product_count = topic.get('product_count')
+    product_count_html = (f'<span class="topic-card__count">{product_count} Produkte</span>'
+                          if product_count is not None else '')
 
     hi_res_url = image.replace('._AC_SL160_.', '._AC_SL1500_.').replace('._AC_SL300_.', '._AC_SL1500_.') if image else ''
 
@@ -5342,7 +5348,7 @@ def generate_topic_world_card(topic: dict) -> str:
         <p class="topic-card__description">{description}</p>
         <div class="topic-card__meta">
             <span class="topic-card__count">{niche_count} Kategorien</span>
-            <span class="topic-card__count">{product_count} Produkte</span>
+            {product_count_html}
         </div>
         <a href="/andreasstehmann-links/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
@@ -6066,7 +6072,7 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
                 'description': f"Entdecke {NICHE_NAMES.get(n, n.replace('-', ' ').title()).lower()}.",
                 'image': '',
                 'niche_count': 1,
-                'product_count': 0
+                'product_count': None
             }) for n in related_niches[:4]
         )
         related_html = f'''
