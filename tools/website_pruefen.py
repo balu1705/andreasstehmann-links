@@ -9,12 +9,32 @@ from pathlib import Path
 BASE = "https://balu1705.github.io/andreasstehmann-links/"
 PREFIX = "/andreasstehmann-links/"
 
+def related_zero_targets(text):
+    """Report related-topic product-count zeroes, not category-level totals."""
+    targets = set()
+    for section in re.findall(r'<section\b[^>]*class="[^"]*\brelated-niches\b[^"]*"[^>]*>.*?</section>', text, re.I | re.S):
+        for card in re.findall(r'<article\b[^>]*class="[^"]*\btopic-card\b[^"]*"[^>]*>.*?</article>', section, re.I | re.S):
+            if not re.search(r'<span\b[^>]*class="[^"]*\btopic-card__count\b[^"]*"[^>]*>\s*0\s+Produkte\s*</span>', card, re.I):
+                continue
+            link = re.search(r'\bhref="(' + re.escape(PREFIX) + r'[^"]+)"', card, re.I)
+            if link:
+                dest = urllib.parse.unquote(urllib.parse.urlsplit(html.unescape(link[1])).path[len(PREFIX):])
+                if dest and not dest.startswith('/') and '..' not in Path(dest).parts:
+                    targets.add(dest.rstrip('/'))
+    return targets
+
+def has_direct_product_card(text):
+    """Only direct product links inside niche product cards, never searches."""
+    cards = re.findall(r'<article\b[^>]*class="[^"]*\bproduct-card--niche\b[^"]*"[^>]*>.*?</article>', text, re.I | re.S)
+    return any(re.search(r'\bhref="https?://(?:www\.)?amazon\.de/(?:dp|gp/product)/[A-Z0-9]{10}(?=[/?#"]|&)', card, re.I) for card in cards)
+
 def check(root):
     root = Path(root)
     errors, warnings = set(), set()
     sitemap = ET.parse(root / "sitemap.xml")
     urls = [n.text or "" for n in sitemap.findall(".//{*}loc")]
     seen = set()
+    product_targets = {}
     for url in urls:
         if not url.startswith(BASE):
             errors.add("Fremde Sitemap-URL: " + url)
@@ -31,6 +51,13 @@ def check(root):
             errors.add("Sitemap-Ziel fehlt: " + slug)
             continue
         text = path.read_text(encoding="utf-8")
+        # Warn during the transition; static HTML cleanup is a separate review.
+        for dest in related_zero_targets(text):
+            if dest not in product_targets:
+                target = root / dest / "index.html"
+                product_targets[dest] = target.is_file() and has_direct_product_card(target.read_text(encoding="utf-8"))
+            if product_targets[dest]:
+                warnings.add("Falscher Produktzähler in verwandtem Thema: " + dest + " (von " + (slug or "/") + ")")
         if not re.search(r'<title>[^<]+</title>', text, re.I):
             warnings.add("Titel fehlt: " + slug)
         for href in re.findall(r'\bhref="([^"]+)"', text, re.I):
