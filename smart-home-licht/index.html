@@ -27,12 +27,15 @@
 .ux-site .smart-light-products .product-grid--niche { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .ux-site .smart-light-products .product-card__content { min-width:0; gap:.65rem; }
 .ux-site .smart-light-products .product-card__title { white-space:normal; overflow-wrap:anywhere; margin:0; }
+.smart-light-products .smart-light-heading { display:grid; grid-template-columns:64px minmax(0,1fr); align-items:center; gap:12px; }
+.smart-light-products .smart-light-icon { display:block; width:64px; height:64px; flex:none; }
+.smart-light-products .smart-light-name { min-width:0; }
 .smart-light-products .smart-light-type { font-weight:700; font-size:.8rem; color:#234d40; margin:0; }
 .smart-light-products .smart-light-copy,.smart-light-products .smart-light-check,.smart-light-products .smart-light-source { margin:0; line-height:1.55; }
 .smart-light-products .smart-light-source a,.smart-light-guide a { text-decoration:underline; text-underline-offset:2px; }
 .smart-light-products .product-card__content .affiliate-disclaimer { display:block; position:static; float:none; width:auto; margin:auto 0 0; padding:.45rem .6rem; white-space:normal; text-align:left; font-size:.82rem; }
 .smart-light-products .product-card__cta { margin-top:0; }
-@media (max-width:700px) { .ux-site .smart-light-products .product-grid--niche { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:700px) { .ux-site .smart-light-products .product-grid--niche { grid-template-columns:minmax(0,1fr); } .smart-light-products .smart-light-heading { grid-template-columns:52px minmax(0,1fr); gap:10px; } .smart-light-products .smart-light-icon { width:52px; height:52px; } }
 </style>
 </head>
 <body class="ux-site" data-ux-theme="technik-gaming">
@@ -82,13 +85,16 @@
   <div class="container">
     <header class="section-header">
       <h2 id="products-title" class="section-title">4 konkrete Lösungen für smartes Licht</h2>
-      <p class="section-subtitle">Vier unterschiedliche Einsatzzwecke: Nachrüstung, Spots, Lichtstreifen und Steckdose. Auswahl anhand von Modell- und Herstellerangaben, kein eigener Produkttest. Preise und Verfügbarkeit beim Händler prüfen.</p>
+      <p class="section-subtitle">Vier unterschiedliche Einsatzzwecke: Nachrüstung, Spots, Lichtstreifen und Steckdose. Auswahl anhand von Modell- und Herstellerangaben, kein eigener Produkttest. Preise und Verfügbarkeit beim Händler prüfen. Die Symbole sind Illustrationen, keine Produktfotos.</p>
     </header>
     <div class="product-grid product-grid--niche" id="product-grid">
 <article class="product-card product-card--niche" id="produkt-B08GDC99PX" data-asin="B08GDC99PX">
   <div class="product-card__content">
-    <p class="smart-light-type">WLAN · E27</p>
-    <h3 class="product-card__title">TP-Link Tapo L530E – E27-Farb-LED</h3>
+    <div class="smart-light-heading">
+      <svg class="smart-light-icon" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Symbolgrafik: E27-Lampe" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="62" height="62" rx="13" fill="#dfe8df"/><g stroke="#234d40" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="32" cy="27" r="20" fill="#f3ddb0"/><path d="M22 28a10 10 0 1 1 20 0c0 7-5 9-5 13H27c0-4-5-6-5-13Z" fill="#fffdf8"/><path d="M27 41h10v7H27zM29 52h6M32 41v-7m-5-3 5 3 5-3M32 8v-4M13 21l-4-3M51 21l4-3" /></g></svg>
+      <div class="smart-light-name"><p class="smart-light-type">WLAN · E27</p>
+      <h3 class="product-card__title">TP-Link Tapo L530E – E27-Farb-LED</h3></div>
+    </div>
     <p class="smart-light-copy">Für eine vorhandene Tisch- oder Pendelleuchte mit E27-Fassung. Lichtfarbe und Helligkeit sind einstellbar. Die Lampe benötigt 2,4-GHz-WLAN, aber keine separate Bridge. Alexa und Google Assistant werden vom Hersteller unterstützt.</p>
     <p class="smart-light-check"><strong>Vor dem Kauf:</strong> E27-Fassung und Platz in der Leuchte prüfen.</p>
     <p class="smart-light-source"><a href="https://www.tp-link.com/de/home-networking/smart-bulb/tapo-l530e/" target="_blank" rel="noopener">Herstellerangaben</a></p>
@@ -98,8 +104,11 @@
 </article>
 <article class="product-card product-card--niche" id="produkt-B0FJ8X73SN" data-asin="B0FJ8X73SN">
   <div class="product-card__content">
-    <p class="smart-light-type">Hue · GU10 · 4er-Pack</p>
-    <h3 class="product-card__title">Philips Hue Essential GU10 – 4 smarte Spots</h3>
+    <div class="smart-light-heading">
+      <svg class="smart-light-icon" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Symbolgrafik: GU10-Strahler" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="62" height="62" rx="13" fill="#dfe8df"/><g stroke="#234d40" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(3 5)"><path d="M7 17h17l-2 12H9zM34 17h17l-2 12H36z" fill="#fffdf8"/><path d="M10 29h11l5 22H5zM37 29h11l5 22H32z" fill="#f3ddb0" stroke="none"/><path d="M12 12v5m7-5v5m20-5v5m7-5v5M9 29h13m14 0h13M10 38l-4 9m14-9 4 9m14-9-4 9m14-9 4 9" /></g></g></svg>
+      <div class="smart-light-name"><p class="smart-light-type">Hue · GU10 · 4er-Pack</p>
+      <h3 class="product-card__title">Philips Hue Essential GU10 – 4 smarte Spots</h3></div>
+    </div>
     <p class="smart-light-copy">Für mehrere vorhandene GU10-Deckenstrahler. Je Spot 345 Lumen; Weiß- und Farblicht. Für vernetzte Steuerung und die Home-Assistant-Hue-Integration eine kompatible Hue Bridge einplanen.</p>
     <p class="smart-light-check"><strong>Vor dem Kauf:</strong> GU10-Fassung, Einbaumaße und Bridge-Lieferumfang prüfen.</p>
     <p class="smart-light-source"><a href="https://www.philips-hue.com/de-de/p/lampe-essential-gu10-smarter-spot-345-lm-4-7-w-4er-pack/8720169392540" target="_blank" rel="noopener">Herstellerangaben</a></p>
@@ -109,8 +118,11 @@
 </article>
 <article class="product-card product-card--niche" id="produkt-B098FJ6LXB" data-asin="B098FJ6LXB">
   <div class="product-card__content">
-    <p class="smart-light-type">WLAN · LED-Streifen</p>
-    <h3 class="product-card__title">TP-Link Tapo L900-5 – 5 m Lichtstreifen</h3>
+    <div class="smart-light-heading">
+      <svg class="smart-light-icon" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Symbolgrafik: LED-Lichtstreifen" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="62" height="62" rx="13" fill="#dfe8df"/><g stroke="#234d40" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="7" y="12" width="50" height="40" rx="8" fill="#fffdf8"/><path d="M13 22h34a5 5 0 0 1 0 10H17a5 5 0 0 0 0 10h34" stroke="#234d40" stroke-width="8"/><path d="M13 22h34a5 5 0 0 1 0 10H17a5 5 0 0 0 0 10h34" stroke="#f3ddb0" stroke-width="4" stroke-dasharray="4 4"/></g></svg>
+      <div class="smart-light-name"><p class="smart-light-type">WLAN · LED-Streifen</p>
+      <h3 class="product-card__title">TP-Link Tapo L900-5 – 5 m Lichtstreifen</h3></div>
+    </div>
     <p class="smart-light-copy">Für indirektes Licht hinter einem Regal oder Sideboard. Der fünf Meter lange Streifen lässt sich farblich steuern, zeigt aber jeweils eine Farbe über die gesamte Länge. 2,4-GHz-WLAN; keine separate Bridge nötig.</p>
     <p class="smart-light-check"><strong>Vor dem Kauf:</strong> Montagefläche, Steckdose und erforderliche Länge prüfen.</p>
     <p class="smart-light-source"><a href="https://www.tp-link.com/de/home-networking/smart-bulb/tapo-l900-5/" target="_blank" rel="noopener">Herstellerangaben</a></p>
@@ -120,8 +132,11 @@
 </article>
 <article class="product-card product-card--niche" id="produkt-B0CJ9R466Z" data-asin="B0CJ9R466Z">
   <div class="product-card__content">
-    <p class="smart-light-type">Matter · WLAN · Steckdose</p>
-    <h3 class="product-card__title">TP-Link Tapo P110M – smarte Steckdose</h3>
+    <div class="smart-light-heading">
+      <svg class="smart-light-icon" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Symbolgrafik: smarte Steckdose" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="62" height="62" rx="13" fill="#dfe8df"/><g stroke="#234d40" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="14" y="11" width="36" height="42" rx="9" fill="#fffdf8"/><circle cx="32" cy="31" r="13" fill="#f3ddb0"/><circle cx="27" cy="31" r="1.5" fill="#234d40"/><circle cx="37" cy="31" r="1.5" fill="#234d40"/><path d="M32 18v4m0 18v4M25 57h14M21 5q11-5 22 0" /></g></svg>
+      <div class="smart-light-name"><p class="smart-light-type">Matter · WLAN · Steckdose</p>
+      <h3 class="product-card__title">TP-Link Tapo P110M – smarte Steckdose</h3></div>
+    </div>
     <p class="smart-light-copy">Für eine vorhandene Stehleuchte, die nach dem Einschalten der Stromzufuhr ohne weitere Bedienung leuchtet. Schaltet die Leuchte ein oder aus; dimmt sie nicht. Matter über WLAN für ein kompatibles Smart-Home-System.</p>
     <p class="smart-light-check"><strong>Vor dem Kauf:</strong> Verhalten der Leuchte nach Stromunterbrechung und zulässige Last prüfen.</p>
     <p class="smart-light-source"><a href="https://www.tp-link.com/de/home-networking/smart-plug/tapo-p110m/" target="_blank" rel="noopener">Herstellerangaben</a></p>
