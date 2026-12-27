@@ -14,7 +14,7 @@ import time
 from html.parser import HTMLParser
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlsplit
-from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 import xml.etree.ElementTree as ET
 
 BASE = "https://balu1705.github.io/andreasstehmann-links/"
@@ -148,7 +148,11 @@ def verify_deployment(key_url, key_data, pages, fetcher=fetch, attempts=ATTEMPTS
     raise RuntimeError("Public deployment does not match this revision; no notification sent")
 
 
-def submit(key, key_url, urls, opener=urlopen):
+def submit(key, key_url, urls, opener=None):
+    if not urls or len(urls) > LIMIT or not scope(key_url) or not all(scope(u) for u in urls):
+        raise ValueError("Invalid IndexNow submission scope")
+    if opener is None:
+        opener = build_opener(NoRedirect()).open
     body = json.dumps({
         "host": HOST, "key": key, "keyLocation": key_url,
         "urlList": sorted(urls),
