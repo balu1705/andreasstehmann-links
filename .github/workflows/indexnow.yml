@@ -1,0 +1,30 @@
+name: IndexNow nach Website-Änderung
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - '.github/workflows/indexnow.yml'
+      - 'tools/indexnow.py'
+      - 'c85875e0ea4bb4b555eb1191885ea059.txt'
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    # Automatic submission once per push, never on a rerun or from a pull request.
+    if: github.repository == 'balu1705/andreasstehmann-links' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Geänderte kanonische Live-URLs prüfen und melden
+        env:
+          BEFORE: ${{ github.event.before }}
+          HEAD: ${{ github.sha }}
+        run: python tools/indexnow.py --key-file 'c85875e0ea4bb4b555eb1191885ea059.txt' --before "$BEFORE" --head "$HEAD"
