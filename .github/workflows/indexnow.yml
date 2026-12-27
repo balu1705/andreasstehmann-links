@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: IndexNow Offline-Sicherheitstests
+        run: python tools/test_indexnow.py
       - name: Geänderte kanonische Live-URLs prüfen und melden
         env:
           BEFORE: ${{ github.event.before }}
