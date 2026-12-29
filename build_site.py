@@ -519,7 +519,16 @@ NICHE_NAMES = {
 def load_products():
     """Load product data from JSON file."""
     with open(DATA_FILE, 'r', encoding='utf-8') as f:
-        return json.load(f)
+        data = json.load(f)
+    # TZ80003A is cleaning/descaling accessory for compatible bean-to-cup
+    # machines, not a Moka pot. Guard against stale imported product data.
+    # Do not exclude the ASIN from other, suitable niches.
+    if isinstance(data.get('kaffee-genuss'), list):
+        data['kaffee-genuss'] = [
+            p for p in data['kaffee-genuss']
+            if not (isinstance(p, dict) and p.get('asin') == 'B09T38YNCZ')
+        ]
+    return data
 
 def get_amazon_image_url(asin):
     """Generate Amazon CDN high-res image URL."""
@@ -931,8 +940,20 @@ def generate_topic_world_card(topic: dict) -> str:
     name = topic.get('name', topic.get('title', ''))
     description = topic.get('description', '')
     image = topic.get('image', '')
-    niche_count = topic.get('niche_count', 0)
-    product_count = topic.get('product_count', 0)
+    niche_count = topic.get('niche_count')
+    product_count = topic.get('product_count')
+    count_parts = []
+    # Related topics do not carry inventory counts. Unknown is not zero.
+    if type(niche_count) is int and niche_count >= 0:
+        label = "Kategorie" if niche_count == 1 else "Kategorien"
+        count_parts.append(f'<span class="topic-card__count">{niche_count} {label}</span>')
+    if type(product_count) is int and product_count >= 0:
+        label = "Produkt" if product_count == 1 else "Produkte"
+        count_parts.append(f'<span class="topic-card__count">{product_count} {label}</span>')
+    count_html = (
+        '<div class="topic-card__meta">' + ''.join(count_parts) + '</div>'
+        if count_parts else ''
+    )
 
     hi_res_url = image.replace('._AC_SL160_.', '._AC_SL1500_.').replace('._AC_SL300_.', '._AC_SL1500_.') if image else ''
 
@@ -954,10 +975,7 @@ def generate_topic_world_card(topic: dict) -> str:
             <a href="/andreasstehmann-links/{slug}/">{name}</a>
         </h3>
         <p class="topic-card__description">{description}</p>
-        <div class="topic-card__meta">
-            <span class="topic-card__count">{niche_count} Kategorien</span>
-            <span class="topic-card__count">{product_count} Produkte</span>
-        </div>
+        {count_html}
         <a href="/andreasstehmann-links/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
 </article>'''
@@ -1676,8 +1694,9 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
                 'name': NICHE_NAMES.get(n, n.replace('-', ' ').title()),
                 'description': f"Entdecke {NICHE_NAMES.get(n, n.replace('-', ' ').title()).lower()}.",
                 'image': '',
-                'niche_count': 1,
-                'product_count': 0
+                # Related cards are navigational; inventory is not available here.
+                'niche_count': None,
+                'product_count': None
             }) for n in related_niches[:4]
         )
         related_html = f'''
@@ -5317,8 +5336,20 @@ def generate_topic_world_card(topic: dict) -> str:
     name = topic.get('name', topic.get('title', ''))
     description = topic.get('description', '')
     image = topic.get('image', '')
-    niche_count = topic.get('niche_count', 0)
-    product_count = topic.get('product_count', 0)
+    niche_count = topic.get('niche_count')
+    product_count = topic.get('product_count')
+    count_parts = []
+    # Related topics do not carry inventory counts. Unknown is not zero.
+    if type(niche_count) is int and niche_count >= 0:
+        label = "Kategorie" if niche_count == 1 else "Kategorien"
+        count_parts.append(f'<span class="topic-card__count">{niche_count} {label}</span>')
+    if type(product_count) is int and product_count >= 0:
+        label = "Produkt" if product_count == 1 else "Produkte"
+        count_parts.append(f'<span class="topic-card__count">{product_count} {label}</span>')
+    count_html = (
+        '<div class="topic-card__meta">' + ''.join(count_parts) + '</div>'
+        if count_parts else ''
+    )
 
     hi_res_url = image.replace('._AC_SL160_.', '._AC_SL1500_.').replace('._AC_SL300_.', '._AC_SL1500_.') if image else ''
 
@@ -5340,10 +5371,7 @@ def generate_topic_world_card(topic: dict) -> str:
             <a href="/andreasstehmann-links/{slug}/">{name}</a>
         </h3>
         <p class="topic-card__description">{description}</p>
-        <div class="topic-card__meta">
-            <span class="topic-card__count">{niche_count} Kategorien</span>
-            <span class="topic-card__count">{product_count} Produkte</span>
-        </div>
+        {count_html}
         <a href="/andreasstehmann-links/{slug}/" class="topic-card__link">Themenwelt entdecken →</a>
     </div>
 </article>'''
@@ -6065,8 +6093,9 @@ def generate_niche_page_new(niche_data: dict, products: list, related_niches: li
                 'name': NICHE_NAMES.get(n, n.replace('-', ' ').title()),
                 'description': f"Entdecke {NICHE_NAMES.get(n, n.replace('-', ' ').title()).lower()}.",
                 'image': '',
-                'niche_count': 1,
-                'product_count': 0
+                # Related cards are navigational; inventory is not available here.
+                'niche_count': None,
+                'product_count': None
             }) for n in related_niches[:4]
         )
         related_html = f'''
