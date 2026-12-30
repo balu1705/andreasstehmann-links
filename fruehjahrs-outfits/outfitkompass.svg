@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">OutfitKompass</title>
+  <desc id="desc">Cremefarbener Kleiderbügel in einem Kompassring auf dunkelgrünem Grund, mit terrakottafarbener Kompassnadel.</desc>
+  <rect width="512" height="512" fill="#16392f"/>
+  <circle cx="256" cy="256" r="205" fill="#234d40"/>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#f5f2eb" stroke-width="3" opacity=".8"/>
+  <path d="M256 80v23M256 409v23M80 256h23M409 256h23" stroke="#f5f2eb" stroke-width="6" stroke-linecap="round"/>
+  <path d="M194 198c0-30 23-53 53-53 28 0 49 19 49 45 0 19-9 31-26 41l-14 8v16" fill="none" stroke="#fffdf8" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 249 373 326c12 8 7 28-8 28H147c-15 0-20-20-8-28L256 249Z" fill="none" stroke="#fffdf8" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M315 150l43-24-15 46-13-15-15-7Z" fill="#bd7659"/>
+  <circle cx="256" cy="249" r="8" fill="#fffdf8"/>
+</svg>
