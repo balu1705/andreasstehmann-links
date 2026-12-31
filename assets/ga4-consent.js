@@ -21,6 +21,21 @@ function loadAnalytics(){
   window.gtag('config',ID,{allow_google_signals:false,allow_ad_personalization_signals:false,cookie_prefix:PREFIX,cookie_path:BASE,cookie_expires:15552000,cookie_update:false,cookie_flags:'SameSite=Lax;Secure',page_location:cleaned(location.href),page_referrer:cleaned(document.referrer)});
   const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(ID);document.head.appendChild(script);
 }
+function recordAmazonOutbound(e){
+  if(onlySettings||choice!=='yes'||!loaded||window['ga-disable-'+ID]||typeof window.gtag!=='function'||!e.isTrusted||e.defaultPrevented)return;
+  if((e.type==='click'&&e.button!==0)||(e.type==='auxclick'&&e.button!==1))return;
+  const anchor=(e.target?.closest?e.target:e.target?.parentElement)?.closest('a[href]');
+  if(!anchor)return;
+  let u;try{u=new URL(anchor.href,location.href);}catch{return;}
+  if(u.protocol!=='https:'||!['amazon.de','www.amazon.de','amzn.to','amzn.eu'].includes(u.hostname))return;
+  const fields={send_to:ID,outbound:true,link_domain:u.hostname,page_location:cleaned(location.href)};
+  // Only known public product/Storefront paths; never send link query strings, tracking IDs or fragments.
+  if((u.hostname==='amazon.de'||u.hostname==='www.amazon.de')&&/^\/(?:dp\/[A-Z0-9]{10}|gp\/product\/[A-Z0-9]{10}|shop\/[A-Za-z0-9_-]+(?:\/(?:list|curation)\/[A-Za-z0-9_-]+)?)(?:\/)?$/i.test(u.pathname))fields.link_url=u.origin+u.pathname;
+  // Record only the public OutfitKompass card slug, where available.
+  const card=anchor.closest('[id]');
+  if(card&&/^(damen|herren|maedchen|jungen)-[a-z0-9-]{1,60}$/.test(card.id))fields.content_id=card.id;
+  window.gtag('event','amazon_outbound_click',fields);
+}
 function clearAnalyticsCookies(){try{const names=document.cookie.split(';').map(x=>x.split('=')[0].trim()).filter(x=>x.startsWith(PREFIX+'_ga'));for(const name of names)for(const path of [BASE,'/'])for(const domain of ['', '; Domain='+location.hostname])document.cookie=name+'=; Max-Age=0; Path='+path+domain+'; SameSite=Lax';}catch{}}
 function approve(){save('yes');panel.hidden=true;loadAnalytics();linkButton.focus();}
 function deny(){save('no');window['ga-disable-'+ID]=true;clearAnalyticsCookies();panel.hidden=true;if(loaded){location.reload();return;}linkButton.focus();}
@@ -36,6 +51,8 @@ function init(){
   document.body.append(panel,linkButton);
   if(choice==='no')clearAnalyticsCookies();
   window.addEventListener('storage',e=>{if(e.key!==KEY)return;let v=null;try{const c=JSON.parse(e.newValue||'null');if(c&&['yes','no'].includes(c.choice)&&c.expires>Date.now())v=c.choice;}catch{}if(v!==choice){choice=v;window['ga-disable-'+ID]=true;if(v!=='yes')clearAnalyticsCookies();location.reload();}});
+  document.addEventListener('click',recordAmazonOutbound);
+  document.addEventListener('auxclick',recordAmazonOutbound);
   loadAnalytics();
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
